@@ -7,6 +7,7 @@ import re
 from functools import lru_cache
 from typing import Optional
 
+from .. import settings
 from .html_pages import block_text
 
 ARABIC_SCRIPT = re.compile(r"[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿]")
@@ -14,11 +15,16 @@ LATIN = re.compile(r"[A-Za-z]")
 
 
 def kind_of(content_type: str) -> str:
+    """html | pdf | image | office | data | other."""
     ct = (content_type or "").lower()
     if "pdf" in ct:
         return "pdf"
     if ct.startswith("image/"):
         return "image"
+    if ct.split(";")[0].strip() in settings.OFFICE_TYPES:     # before "xml": docx/xlsx/pptx types contain it
+        return "office"
+    if "json" in ct:
+        return "data"
     if "html" in ct or "xml" in ct or ct.startswith("text/"):
         return "html"
     return "other"

@@ -23,13 +23,18 @@ Run from `backend/`. `quality-test-output/` and `tests/fixtures/` are resolved r
 cd backend
 py -3.12 -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt       # requirements-embeddings.txt adds bge-m3 (large)
-$env:BU_BOT_CONTACT = "you@example.com"                        # required; goes into the User-Agent
+# settings live in ../.env (copy ../.env.example); BU_BOT_CONTACT goes into the User-Agent
+cd ..; docker compose up -d; cd backend                        # PostgreSQL (port 5433), Redis, MinIO
+.venv\Scripts\python -m alembic upgrade head
 
-.venv\Scripts\python -m pytest                                 # all tests (offline)
-.venv\Scripts\python -m pytest tests/test_pipeline_steps.py -k fee
+.venv\Scripts\python -m pytest                                 # all tests (offline, no Docker needed)
+.venv\Scripts\python -m pytest tests/test_crawl_resuming.py
 .venv\Scripts\python -m pytest tests/test_polite_fetcher.py::test_503_is_retried
 
-# Extraction-quality run against live URLs (makes real, rate-limited requests to BU)
+# The crawl (real, rate-limited requests to BU): --max-pages, --resume, --url, --stop-at HH:MM
+.venv\Scripts\python -m data_collection crawl --max-pages 200
+.venv\Scripts\python -m data_collection crawl-status | crawl-stop | crawl-report | export
+# Extraction-quality run on a few URLs (local disk store; no Docker)
 .venv\Scripts\python -m data_collection test-extract <url> [<url> ...] [--follow N] [--js] [--embed] [--refetch] [--no-stability] [--out quality-test-output/]
 ```
 
@@ -51,11 +56,13 @@ Steps and where they live (under `data_collection/`):
 - **A7 chunk/embed** (set aside): `search_indexing/chunking.py` and `search_indexing/embeddings.py`. Only the quality test uses them; the crawl must not.
 - A8 (publish) and A9 are not built and are out of scope.
 
-**Storage** goes through the `Store` protocol in `storage/store_interface.py`. `storage/local_disk_store.py::LocalStore` keeps everything under `quality-test-output/local-store/`: raw snapshots addressed by content hash, `fetch-index.json`, per-key version history, `block-index.json` and rate-limit state. The production backend is PostgreSQL + MinIO + Redis, so pipeline code must use only the `Store` interface. A re-run reuses the saved raw file unless `--refetch`. The fetch-stability check (a second fetch 5 s later, comparing fingerprints) only runs on fresh downloads.
+**The crawl** (`data_collection/crawling/full_crawl.py`, command `crawl`) starts at the homepage only, finds links on the whole page (`link_finder.py`: a/area/iframe/embed/object/option/onclick/meta refresh/scripts/PDF links, each with a location header|main|footer|script|pdf), decides each link (follow / external / blocked / other_subdomain / depth_limit / trap / robots), queues URLs by their normalised form (`page_keys.normalise_url`) in Redis, and sends each through `process_url` with `Options(stop_when_unchanged=True, chunk=False, stability=False, js=True)`. The page, its URLs, the new version, its facts and its links are written in one transaction (`storage/postgres_database.py::save_page`); raw files go to MinIO under readable paths (`storage/readable_paths.py`) only after the page is committed, and never for `pii_blocked` pages. `--resume` continues from Redis or rebuilds the queue from `fetch_log` + `link` (`crawl_resuming.py`). Page status (orphan/removed) changes only after a complete full sweep. The crawl is tested offline in `tests/test_crawl_resuming.py` with `tests/in_memory_stores.py`.
+
+**Storage** goes through the `Store` protocol in `storage/store_interface.py`. `storage/local_disk_store.py::LocalStore` keeps everything under `quality-test-output/local-store/`: raw snapshots addressed by content hash, `fetch-index.json`, per-key version history, `block-index.json` and rate-limit state. The crawl uses `storage/production_store.py::ProductionStore` (PostgreSQL + MinIO + Redis) through the same interface, so pipeline code must use only the `Store` interface. A re-run reuses the saved raw file unless `--refetch`. The fetch-stability check (a second fetch 5 s later, comparing fingerprints) only runs on fresh downloads.
 
 **Settings**: every threshold, host rule, template selector and term window is in `data_collection/settings.py`, shared by every command. Change values there rather than hard-coding them.
 
-**Quality-test report**: `data_collection/quality_test_report/` (`page_analysis.py` finds problems, `html_rendering.py` renders them). It writes `quality-test-output/<run-id>/` with `summary.md`, `report.html` and one folder per key (`raw.*`, `extracted.json/.md`, `removed.md`, `facts.json`, `validation.json`, `chunks.jsonl`).
+**Reports**: the crawl report is `data_collection/crawl_report/` (writes `reports/crawl-<date>_<run-id>/crawl-report.html|.md`); the readable export is `data_collection/readable_export.py` (`exports/<date>/`). The **quality-test report**: `data_collection/quality_test_report/` (`page_analysis.py` finds problems, `html_rendering.py` renders them). It writes `quality-test-output/<run-id>/` with `summary.md`, `report.html` and one folder per key (`raw.*`, `extracted.json/.md`, `removed.md`, `facts.json`, `validation.json`, `chunks.jsonl`).
 
 **Naming** (user rule): full plain-English names, no `utils`/`misc`/`common`/`helpers`. Python packages and modules use `lowercase_with_underscores`; data folders and data files use `lowercase-with-hyphens`.
 

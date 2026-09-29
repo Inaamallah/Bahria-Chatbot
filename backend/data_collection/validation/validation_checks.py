@@ -53,6 +53,14 @@ def _row_label(f: dict) -> str:
         return f"{f['programme_label_raw']} · {f.get('campus_label_raw') or '(no campus)'}"
     if k == "charge_row":
         return f"{f['fee_head']} = {f.get('amount_raw')}"
+    if k == "programme_row":
+        return f"{f['programme_label_raw']} · {f.get('campus') or '(no campus)'} · {f.get('department') or ''}"
+    if k == "eligibility_row":
+        return f"{f.get('programme_label_raw') or ''}: {f['qualification'][:60]}"
+    if k == "faculty_row":
+        return f"{f['name']} · {f.get('campus') or f.get('campus_label_raw') or '(no campus)'}"
+    if k == "contact_row":
+        return f"{f.get('office') or ''} · {f.get('email') or f.get('phone') or ''}"
     return f"{f.get('activity', '')[:60]} · {f.get('term') or ''} · {f.get('campus') or ''}"
 
 

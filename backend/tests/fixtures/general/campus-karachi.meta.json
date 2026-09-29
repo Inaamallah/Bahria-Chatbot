@@ -1,0 +1,14 @@
+{
+  "canonical_key": "campus:karachi",
+  "url": "https://www.bahria.edu.pk/home/campus?campus=karachi",
+  "final_url": "https://www.bahria.edu.pk/home/campus?campus=karachi",
+  "content_type": "text/html",
+  "today": "2026-09-29",
+  "page_type": "general",
+  "terms": [
+    "Fall 2026"
+  ],
+  "raw_file": "campus-karachi.html",
+  "generated_by_run": "20260929-120509",
+  "review": "Check these rows by hand. When correct, rename this file to campus-karachi.expected.json so pytest guards it."
+}

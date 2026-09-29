@@ -6,6 +6,9 @@
   the last request is persisted so back-to-back runs stay under the limit too
 - 429 / 503 / timeouts retried with a growing delay
 - files over 50 MB and video/audio skipped
+- optional hooks for the crawl: `on_request` sees every HTTP request (fetch_log, slow-down
+  monitor); a store with `reserve_request_slot` shares the 1 request/second budget between
+  processes (Redis); `slow_down` halves the speed when BU answers slowly
 """
 from __future__ import annotations
 
@@ -13,7 +16,7 @@ import asyncio
 import time
 from dataclasses import asdict, dataclass, field
 from datetime import datetime
-from typing import Optional
+from typing import Callable, Optional
 from urllib.parse import urljoin, urlsplit
 
 import httpx
@@ -46,7 +49,8 @@ class RateLimiter:
 
     def __init__(self, store=None, rps: float = settings.REQUESTS_PER_SECOND,
                  concurrency: int = settings.MAX_CONCURRENCY):
-        self.interval = 1.0 / rps
+        self.base_interval = 1.0 / rps
+        self.interval = self.base_interval
         self.sem = asyncio.Semaphore(concurrency)
         self.lock = asyncio.Lock()
         self.store = store
@@ -54,8 +58,21 @@ class RateLimiter:
         self.next_at = max(time.time(), float(last) + self.interval)
         self.count = 0
 
+    def slow_down(self, factor: float) -> None:
+        """factor 2.0 = half the speed; 1.0 = back to normal. Never faster than the base rate."""
+        self.interval = self.base_interval * max(1.0, factor)
+
     async def _wait_turn(self) -> None:
         async with self.lock:
+            reserve = getattr(self.store, "reserve_request_slot", None)
+            if reserve is not None:
+                # shared with every other process using the same store: one slot per interval
+                start_at = reserve(self.interval)
+                delay = start_at - time.time()
+                if delay > 0:
+                    await asyncio.sleep(delay)
+                self.count += 1
+                return
             now = time.time()
             if now < self.next_at:
                 await asyncio.sleep(self.next_at - now)
@@ -122,9 +139,14 @@ def sniff_content_type(header_ct: Optional[str], body: bytes, url: str) -> str:
         return "image/gif"
     if head[:4] == b"RIFF" and body[8:12] == b"WEBP":
         return "image/webp"
+    path = urlsplit(url).path.lower()
+    ext = path.rsplit(".", 1)[-1] if "." in path.rsplit("/", 1)[-1] else ""
+    if (head.startswith(b"PK\x03\x04") or head.startswith(b"\xd0\xcf\x11\xe0")) and ct not in settings.OFFICE_TYPES:
+        office = {v: k for k, v in settings.OFFICE_TYPES.items()}.get(ext)
+        if office:                          # office file sent as application/octet-stream or zip
+            return office
     if ct:
         return ct
-    path = urlsplit(url).path.lower()
     if path.endswith(".pdf"):
         return "application/pdf"
     return "text/html"
@@ -135,8 +157,10 @@ def now_pkt() -> str:
 
 
 class Fetcher:
-    def __init__(self, store=None, limiter: Optional[RateLimiter] = None):
+    def __init__(self, store=None, limiter: Optional[RateLimiter] = None,
+                 on_request: Optional[Callable[[dict], None]] = None):
         self.limiter = limiter or RateLimiter(store)
+        self.on_request = on_request
         self.ua = settings.user_agent()
         self.client = httpx.AsyncClient(
             headers={"User-Agent": self.ua, "Accept-Language": "en,ur;q=0.8"},
@@ -158,34 +182,72 @@ class Fetcher:
         attempt = 0
         while True:
             attempt += 1
+            t0 = time.monotonic()
             try:
                 async with self.limiter.slot():
+                    t0 = time.monotonic()
                     async with self.client.stream("GET", url) as resp:
+                        resp = _Logged(resp, self, url, attempt, t0)
                         if resp.status_code in (429, 503) and attempt <= settings.MAX_RETRIES:
                             retry_after = resp.headers.get("retry-after", "")
                             delay = float(retry_after) if retry_after.isdigit() else settings.BACKOFF_BASE_S * 2 ** (attempt - 1)
+                            resp.log(error=f"retry:http_{resp.status_code}")
                             await resp.aclose()
                             await asyncio.sleep(min(delay, 60))
                             continue
                         if resp.is_redirect:
-                            return resp, None, None, attempt
+                            resp.log()
+                            return resp.inner, None, None, attempt
                         ct = resp.headers.get("content-type", "").lower()
                         if ct.startswith(("video/", "audio/")):
-                            return resp, None, "skipped:video_or_audio", attempt
+                            resp.log(error="skipped:video_or_audio")
+                            return resp.inner, None, "skipped:video_or_audio", attempt
                         clen = resp.headers.get("content-length")
                         if clen and clen.isdigit() and int(clen) > settings.MAX_BYTES:
-                            return resp, None, f"skipped:over_50mb ({int(clen)} bytes)", attempt
+                            resp.log(error="skipped:over_50mb")
+                            return resp.inner, None, f"skipped:over_50mb ({int(clen)} bytes)", attempt
                         buf = bytearray()
                         async for chunk in resp.aiter_bytes():
                             buf.extend(chunk)
                             if len(buf) > settings.MAX_BYTES:
-                                return resp, None, "skipped:over_50mb", attempt
-                        return resp, bytes(buf), None, attempt
+                                resp.log(nbytes=len(buf), error="skipped:over_50mb")
+                                return resp.inner, None, "skipped:over_50mb", attempt
+                        resp.log(nbytes=len(buf))
+                        return resp.inner, bytes(buf), None, attempt
             except (httpx.TimeoutException, httpx.TransportError) as e:
+                self._log(url, None, None, t0, f"error:{type(e).__name__}", attempt, None)
                 if attempt <= settings.MAX_RETRIES:
                     await asyncio.sleep(settings.BACKOFF_BASE_S * 2 ** (attempt - 1))
                     continue
                 return None, None, f"error:{type(e).__name__}", attempt
+
+    def _log(self, url, status, nbytes, t0, error, attempt, content_type) -> None:
+        if self.on_request is None:
+            return
+        self.on_request({"url": url, "method": "http", "status_code": status, "bytes": nbytes,
+                         "elapsed_ms": int((time.monotonic() - t0) * 1000), "error": error,
+                         "attempt": attempt, "content_type": content_type})
+
+    async def head_size(self, url: str) -> tuple[Optional[int], Optional[int], Optional[str]]:
+        """(status, size in bytes, content type) from one polite HEAD request, without downloading.
+
+        Used for video and audio files, which are never downloaded but are recorded with their size.
+        """
+        why = url_refusal(url)
+        if why and not why.startswith("video_or_audio"):
+            return None, None, None
+        t0 = time.monotonic()
+        try:
+            async with self.limiter.slot():
+                t0 = time.monotonic()
+                resp = await self.client.head(url)
+        except (httpx.TimeoutException, httpx.TransportError) as e:
+            self._log(url, None, None, t0, f"error:{type(e).__name__}", 1, None)
+            return None, None, None
+        clen = resp.headers.get("content-length")
+        size = int(clen) if clen and clen.isdigit() else None
+        self._log(url, resp.status_code, 0, t0, "head_only", 1, resp.headers.get("content-type"))
+        return resp.status_code, size, resp.headers.get("content-type")
 
     async def fetch(self, url: str) -> FetchResult:
         res = FetchResult(requested_url=url)
@@ -235,18 +297,68 @@ class Fetcher:
         return res
 
 
+class _Logged:
+    """A streamed response that reports itself to `Fetcher.on_request` once."""
+
+    def __init__(self, inner: httpx.Response, fetcher: "Fetcher", url: str, attempt: int, t0: float):
+        self.inner, self.fetcher, self.url, self.attempt, self.t0 = inner, fetcher, url, attempt, t0
+        self.logged = False
+
+    def __getattr__(self, name):
+        return getattr(self.inner, name)
+
+    def log(self, nbytes: Optional[int] = None, error: Optional[str] = None) -> None:
+        if not self.logged:
+            self.logged = True
+            clen = self.inner.headers.get("content-length")
+            size = nbytes if nbytes is not None else (int(clen) if clen and clen.isdigit() else None)
+            self.fetcher._log(self.url, self.inner.status_code, size, self.t0, error, self.attempt,
+                              self.inner.headers.get("content-type"))
+
+
 # --- Playwright (pages that load content with JavaScript) -------------------
 
-async def render_with_playwright(url: str, limiter: RateLimiter, ua: str) -> tuple[Optional[str], Optional[str]]:
+async def render_with_playwright(url: str, limiter: RateLimiter, ua: str,
+                                 captured: Optional[list] = None,
+                                 on_request: Optional[Callable[[dict], None]] = None,
+                                 ) -> tuple[Optional[str], Optional[str]]:
     """Render `url` in headless Chromium. Returns (html, problem).
 
     Every request the browser makes goes through the same rate limiter; images,
-    fonts and media are not loaded, and other hosts are refused.
+    fonts, media and stylesheets are not loaded (they do not change the page content),
+    and other hosts are refused.
+    If `captured` is a list, each data response (XHR / fetch) from an allowed host is appended
+    as {"url", "method", "status", "content_type", "body"}; `on_request` sees every response.
     """
     try:
         from playwright.async_api import async_playwright
     except ImportError:
         return None, "not tested: playwright missing (pip install playwright)"
+    pending: list = []
+
+    async def on_response(resp) -> None:
+        req = resp.request
+        body = None
+        if captured is not None and req.resource_type in ("xhr", "fetch") and not url_refusal(req.url):
+            try:
+                body = await resp.body()
+            except Exception:  # noqa: BLE001
+                body = None
+            captured.append({"url": req.url, "method": req.method, "status": resp.status,
+                             "content_type": resp.headers.get("content-type"), "body": body})
+        if on_request is not None:
+            clen = resp.headers.get("content-length")
+            on_request({"url": req.url, "method": "playwright", "status_code": resp.status,
+                        "bytes": len(body) if body is not None else (int(clen) if clen and clen.isdigit() else None),
+                        "elapsed_ms": None, "error": None, "attempt": 1,
+                        "content_type": resp.headers.get("content-type")})
+
+    def on_failed(req) -> None:
+        if on_request is not None and not url_refusal(req.url) \
+                and req.resource_type not in ("image", "media", "font", "stylesheet"):
+            on_request({"url": req.url, "method": "playwright", "status_code": None, "bytes": None,
+                        "elapsed_ms": None, "error": f"error:{req.failure}", "attempt": 1, "content_type": None})
+
     try:
         async with async_playwright() as p:
             try:
@@ -260,15 +372,19 @@ async def render_with_playwright(url: str, limiter: RateLimiter, ua: str) -> tup
 
             async def route(r):
                 req = r.request
-                if req.resource_type in ("image", "media", "font") or url_refusal(req.url):
+                if req.resource_type in ("image", "media", "font", "stylesheet") or url_refusal(req.url):
                     await r.abort()
                     return
                 async with limiter.slot():
                     await r.continue_()
 
             await page.route("**/*", route)
+            page.on("response", lambda resp: pending.append(asyncio.ensure_future(on_response(resp))))
+            page.on("requestfailed", on_failed)
             await page.goto(url, wait_until="networkidle", timeout=60_000)
             html = await page.content()
+            if pending:
+                await asyncio.gather(*pending, return_exceptions=True)
             await browser.close()
             return html, None
     except Exception as e:  # noqa: BLE001

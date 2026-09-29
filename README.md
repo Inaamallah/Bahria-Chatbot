@@ -21,9 +21,14 @@ scheduled lanes are not part of the current scope.
 ## Quick start (Windows)
 
 ```powershell
+copy .env.example .env               # fill in BU_BOT_CONTACT and the passwords
+docker compose up -d                 # PostgreSQL 16, Redis, MinIO (see docker-compose.yml)
 cd backend
 py -3.12 -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
-$env:BU_BOT_CONTACT = "you@example.com"      # goes into the User-Agent
+.venv\Scripts\python -m alembic upgrade head
 .venv\Scripts\python -m pytest
+.venv\Scripts\python -m data_collection crawl --max-pages 200
 ```
+
+Every command is described in [backend/README.md](backend/README.md).

@@ -19,7 +19,10 @@ BLOCKED_HOST_RE = re.compile(
     r"wa\.me|t\.me|pinterest\.com)$|(^|\.)(webmail|mail|outlook)\.",
     re.I,
 )
-BLOCKED_PATH_RE = re.compile(r"/logins?/|/webmail", re.I)
+# /Logins/ paths, webmail, and login / logout / sign-in links (never fetched)
+BLOCKED_PATH_RE = re.compile(r"/logins?/|/webmail|/log-?(in|out|off)(\.aspx?)?(/|$)|/sign-?(in|out)(/|$)", re.I)
+# link text that marks a login or logout link, whatever the URL
+LOGIN_LINK_TEXT_RE = re.compile(r"^\s*(log\s*-?\s*(in|out|off)|sign\s*-?\s*(in|out))\s*$", re.I)
 MEDIA_EXT_RE = re.compile(
     r"\.(mp4|m4v|mov|avi|wmv|flv|mkv|webm|mpe?g|3gp|mp3|wav|ogg|oga|m4a|aac|wma|flac)$", re.I
 )
@@ -89,3 +92,36 @@ BIG_JUMP_RATIO = 0.30
 CHUNK_MIN_WORDS = 300
 CHUNK_MAX_WORDS = 500
 EMBED_MODEL = "BAAI/bge-m3"
+
+# --- Crawl: finding every page (guide §6.3, §6.4; limits set by the project owner) ----------
+START_URL = "https://www.bahria.edu.pk/home/index"     # the only starting point
+MAX_LINK_DEPTH = 12                  # links deeper than this from the homepage are not followed
+MAX_PAGES_PER_RUN = 20_000           # safety cap; the real site is about 10,000+ pages
+MAX_URLS_PER_PATTERN = 2_000         # one URL pattern producing more than this is a trap
+MAX_URL_LENGTH = 500
+MAX_REPEATED_PATH_SEGMENTS = 3       # /a/b/a/b/a/b... is a trap
+# Query parameters that name a page (kept in the trap pattern); every other value is a wildcard,
+# so endless ?page=N, ?date=..., ?sort=... variations of one page count as one pattern.
+PAGE_ID_PARAM_RE = re.compile(r"id$|^programtype$|^campus$", re.I)
+BAHRIA_DOMAIN_RE = re.compile(r"(^|\.)bahria\.edu\.pk$", re.I)
+MIN_REQUESTS_BEFORE_FAILURE_STOP = 50   # the 20% failure rule is checked after this many requests
+# Automatic slow-down: if the median response time of the last SLOWDOWN_WINDOW requests is more
+# than SLOWDOWN_FACTOR x "normal" (median of the first SLOWDOWN_BASELINE requests), halve the speed;
+# go back to full speed when it falls under SLOWDOWN_RECOVER_FACTOR x normal.
+SLOWDOWN_BASELINE = 30
+SLOWDOWN_WINDOW = 20
+SLOWDOWN_FACTOR = 2.0
+SLOWDOWN_RECOVER_FACTOR = 1.5
+# File types (guide §5.2 plus office files). Old binary .doc/.ppt have no simple reader.
+OFFICE_TYPES = {
+    "application/vnd.openxmlformats-officedocument.wordprocessingml.document": "docx",
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": "xlsx",
+    "application/vnd.openxmlformats-officedocument.presentationml.presentation": "pptx",
+    "application/vnd.ms-excel": "xls",
+    "application/msword": "doc",
+    "application/vnd.ms-powerpoint": "ppt",
+}
+OFFICE_EXTENSIONS = {"docx", "xlsx", "pptx", "xls", "doc", "ppt"}
+OFFICE_NOT_SUPPORTED_YET = {"doc", "ppt"}
+# Big crawls run at night in Pakistan (guide §6.4): 23:00-07:00 Asia/Karachi.
+NIGHT_START, NIGHT_END = "23:00", "07:00"

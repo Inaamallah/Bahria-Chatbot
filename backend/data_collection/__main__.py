@@ -11,6 +11,11 @@ import importlib
 import sys
 
 COMMANDS = {
+    "crawl": ("data_collection.commands.crawl", "crawl the BU website from the homepage (--resume, --max-pages, --url)"),
+    "crawl-status": ("data_collection.commands.crawl_status", "show the running crawl, recent runs and alerts"),
+    "crawl-stop": ("data_collection.commands.crawl_stop", "pause the running crawl (continue with crawl --resume)"),
+    "crawl-report": ("data_collection.commands.crawl_report", "write the crawl report for a run again"),
+    "export": ("data_collection.commands.export", "write the readable export (exports/<date>/)"),
     "test-extract": ("data_collection.commands.test_extract", "check extraction quality on a few URLs"),
 }
 

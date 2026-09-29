@@ -23,6 +23,8 @@ from .extraction import content_hash, detect_language, kind_of, plain_text
 from .extraction.html_pages import HtmlResult, block_hash, block_text, extract_html, strip_private
 from .extraction.image_ocr import ImageResult, ocr_image, tesseract_available, INSTALL_HINT
 from .extraction.pdf_files import PdfResult, extract_pdf
+from .extraction.data_url_responses import json_to_blocks
+from .extraction.office_documents import OfficeResult, extract_office, office_type
 from .crawling.polite_fetcher import FetchResult, Fetcher, render_with_playwright, url_refusal
 from .extraction.extracted_document import ExtractedDoc, Extraction, Source
 from .fact_parsers import run_parser
@@ -30,7 +32,8 @@ from storage.store_interface import Store
 from .validation.validation_checks import Validation, validate
 
 EXT = {"html": ".html", "pdf": ".pdf", "image/png": ".png", "image/jpeg": ".jpg", "image/gif": ".gif",
-       "image/webp": ".webp"}
+       "image/webp": ".webp", "data": ".json",
+       **{ct: "." + ext for ct, ext in settings.OFFICE_TYPES.items()}}
 DECORATIVE_IMG = ("logo", "icon", "spacer", "bullet", "arrow", "loader", "favicon")
 
 
@@ -40,6 +43,8 @@ class Options:
     embed: bool = False
     refetch: bool = False
     stability: bool = True
+    chunk: bool = True                  # the crawl sets False: chunking is set aside (quality test only)
+    stop_when_unchanged: bool = False   # the crawl sets True: stop at A2 when the fingerprint is unchanged
 
 
 @dataclass
@@ -78,6 +83,9 @@ class PageResult:
     rendered_html: Optional[str] = None
     follow_links: list[str] = field(default_factory=list)
     repetition: dict = field(default_factory=dict)
+    office: Optional[OfficeResult] = None
+    data_responses: list[dict] = field(default_factory=list)   # captured while rendering with Playwright
+    unchanged: bool = False                                    # stopped at A2: same fingerprint as last time
 
 
 def ext_for(content_type: str) -> str:
@@ -230,7 +238,9 @@ async def process_url(url: str, ctx: Context) -> PageResult:
         if res.needs_js:
             pr.js = {"needs_js": True, "signals": res.js_signals, "data_urls": res.data_urls}
             if ctx.options.js:
-                html2, problem = await render_with_playwright(fr.final_url, ctx.fetcher.limiter, ctx.fetcher.ua)
+                html2, problem = await render_with_playwright(fr.final_url, ctx.fetcher.limiter, ctx.fetcher.ua,
+                                                              captured=pr.data_responses,
+                                                              on_request=getattr(ctx.fetcher, "on_request", None))
                 if problem:
                     pr.not_tested.append(problem)
                     pr.js["problem"] = problem
@@ -246,6 +256,8 @@ async def process_url(url: str, ctx: Context) -> PageResult:
                     warnings.append("rendered_with_playwright")
             else:
                 pr.js["note"] = "run with --js to render with Playwright and compare"
+        if _stop_unchanged(pr, fp, ctx):
+            return pr
         pr.repetition = apply_repetition_check(res.blocks, key, ctx.store)
         pr.embedded_images = await _embedded_images(res, key, ctx, pr)
         for im in pr.embedded_images:
@@ -263,6 +275,28 @@ async def process_url(url: str, ctx: Context) -> PageResult:
         warnings = list(res.warnings)
         fp = content_hash(blocks)
         pr.stability = {"tested": False, "note": "stability test runs on HTML pages only"}
+        if _stop_unchanged(pr, fp, ctx):
+            return pr
+    elif pr.kind == "office":
+        name = urlsplit(fr.final_url).path.rsplit("/", 1)[-1]
+        r = await asyncio.to_thread(extract_office, fr.body, office_type(fr.content_type, fr.final_url) or "")
+        pr.office = r
+        if not r.supported:
+            pr.error = r.warnings[0] if r.warnings else "type_not_supported_yet"
+            return pr
+        blocks, title, method, text_source = r.blocks, r.title or name, r.method, "office"
+        warnings = list(r.warnings)
+        fp = content_hash(blocks)
+        pr.stability = {"tested": False, "note": "stability test runs on HTML pages only"}
+        if _stop_unchanged(pr, fp, ctx):
+            return pr
+    elif pr.kind == "data":
+        blocks, warnings = json_to_blocks(fr.body)
+        title, method, text_source = urlsplit(fr.final_url).path.rsplit("/", 1)[-1] or fr.final_url, "data:json", "data_url"
+        fp = content_hash(blocks)
+        pr.stability = {"tested": False, "note": "stability test runs on HTML pages only"}
+        if _stop_unchanged(pr, fp, ctx):
+            return pr
     elif pr.kind == "image":
         name = urlsplit(fr.final_url).path.rsplit("/", 1)[-1]
         r = await asyncio.to_thread(ocr_image, fr.body, fr.final_url)
@@ -273,6 +307,8 @@ async def process_url(url: str, ctx: Context) -> PageResult:
         warnings = list(r.warnings) + ([r.note] if r.note and r.status != "ocr" else [])
         fp = content_hash(blocks) if blocks else "sha256:" + __import__("hashlib").sha256(fr.body).hexdigest()
         pr.stability = {"tested": False, "note": "stability test runs on HTML pages only"}
+        if _stop_unchanged(pr, fp, ctx):
+            return pr
     else:
         pr.error = f"unsupported content type {fr.content_type}"
         return pr
@@ -316,7 +352,10 @@ async def process_url(url: str, ctx: Context) -> PageResult:
     # A7 chunk (+ embed)
     meta = {"page_type": cl.page_type, "terms": terms, "term_status": cl.term_status, "ocr": ocr,
             "source_key": key, "last_checked": fr.fetched_at, "language": lang}
-    pr.chunks, pr.chunk_notes = make_chunks(pr.doc, meta, pr.parse, cl.pii_blocked)
+    if ctx.options.chunk:
+        pr.chunks, pr.chunk_notes = make_chunks(pr.doc, meta, pr.parse, cl.pii_blocked)
+    else:
+        pr.chunk_notes = ["chunking set aside: not part of the crawl"]
     if ctx.options.embed and pr.chunks:
         problem = await asyncio.to_thread(embed, pr.chunks)
         if problem:
@@ -348,6 +387,15 @@ async def process_url(url: str, ctx: Context) -> PageResult:
     return pr
 
 
+def _stop_unchanged(pr: PageResult, fp: str, ctx: Context) -> bool:
+    """A2: same fingerprint as the latest version -> nothing to do (only when the caller asks)."""
+    if ctx.options.stop_when_unchanged and pr.previous and pr.previous.get("content_hash") == fp:
+        pr.fingerprint_changed = False
+        pr.unchanged = True
+        return True
+    return False
+
+
 def extract_classify_parse(body: bytes, content_type: str, final_url: str, today: date,
                            requested_url: Optional[str] = None) -> dict[str, Any]:
     """A3-A5 from a saved raw file, no network (golden parser tests, re-parsing from storage).
@@ -364,6 +412,12 @@ def extract_classify_parse(body: bytes, content_type: str, final_url: str, today
     elif kind == "pdf":
         res = extract_pdf(body)
         blocks, title, method, text_source, ocr, warnings = res.blocks, res.title, res.method, res.text_source, res.ocr, res.warnings
+    elif kind == "office":
+        r = extract_office(body, office_type(content_type, final_url) or "")
+        blocks, title, method, text_source, warnings = r.blocks, r.title, r.method, "office", r.warnings
+    elif kind == "data":
+        blocks, warnings = json_to_blocks(body)
+        title, method, text_source = final_url.rsplit("/", 1)[-1], "data:json", "data_url"
     else:
         r = ocr_image(body, final_url)
         blocks, title, method, text_source, ocr, warnings = r.blocks, final_url.rsplit("/", 1)[-1], "image:tesseract", "ocr", True, r.warnings

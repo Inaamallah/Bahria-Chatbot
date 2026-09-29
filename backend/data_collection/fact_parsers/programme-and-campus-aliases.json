@@ -21,5 +21,15 @@
     {"pattern": "\\bBUKC\\b|\\bKHI\\b|Karachi", "code": "KHI"},
     {"pattern": "\\bBULC\\b|\\bLHR\\b|Lahore", "code": "LHR"},
     {"pattern": "\\bISB\\b|Islamabad", "code": "ISB", "note": "ISB probably means E-8 (the fee table also writes H-11 separately); confirm with Admissions"}
-  ]
+  ],
+  "faculty_campus_codes": {
+    "_comment": "Campus column of the faculty directory (/Home/Faculty), as seen on 29 Sep 2026.",
+    "BUIC_E8": "E8",
+    "BUIC_H11": "H11",
+    "BUKC": "KHI",
+    "BUKC_IPP": "IPP",
+    "BULC": "LHR",
+    "BUHS_KCH": "HSK",
+    "BUHS_ISB": "HSI"
+  }
 }

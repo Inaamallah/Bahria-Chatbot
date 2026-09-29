@@ -101,3 +101,61 @@ class AdmissionPlanRow(BaseModel):
     table_block: str
     row_index: int
     flags: list[str] = Field(default_factory=list)
+
+
+class OfferingRow(BaseModel):
+    """One programme at one campus, from a programme list (Undergraduate / Graduate / Doctorate)."""
+    programme_label_raw: str
+    level: Optional[str]                             # undergraduate | graduate | doctorate
+    campus: Optional[str]
+    campus_label_raw: Optional[str]
+    department: Optional[str]
+    duration_years: Optional[float]
+    credit_hours: Optional[int]
+    roadmap_id: Optional[int]
+    detail_url: Optional[str]
+    source_key: str
+    table_block: str
+    row_index: int
+    flags: list[str] = Field(default_factory=list)
+
+
+class EligibilityRow(BaseModel):
+    """One minimum requirement from a programme detail page ("Minimum 50% marks in HSSC ...")."""
+    programme_label_raw: Optional[str]
+    roadmap_id: Optional[int]
+    qualification: str                               # the requirement as written
+    minimum_percent: Optional[float]
+    note: Optional[str]
+    source_key: str
+    table_block: str
+    row_index: int
+    flags: list[str] = Field(default_factory=list)
+
+
+class FacultyRow(BaseModel):
+    name: str
+    normalised_name: str
+    designation: Optional[str]
+    department: Optional[str]
+    campus: Optional[str]
+    campus_label_raw: Optional[str]
+    profile_url: Optional[str]
+    source_key: str
+    table_block: str
+    row_index: int
+    flags: list[str] = Field(default_factory=list)
+
+
+class ContactRow(BaseModel):
+    """An office's or campus's phone, email or address (no person names are kept)."""
+    office: Optional[str]
+    campus: Optional[str]
+    campus_label_raw: Optional[str]
+    phone: Optional[str]
+    email: Optional[str]
+    address: Optional[str]
+    source_key: str
+    table_block: str
+    row_index: int
+    flags: list[str] = Field(default_factory=list)

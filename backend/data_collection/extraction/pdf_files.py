@@ -28,6 +28,7 @@ class PdfResult:
     table_comparison: list[dict] = field(default_factory=list)
     not_tested: list[str] = field(default_factory=list)
     main_text: str = ""
+    ocr_pdf: Optional[bytes] = None     # the PDF with the text layer ocrmypdf added (kept as a raw file)
 
 
 def _ocrmypdf(data: bytes) -> tuple[Optional[bytes], Optional[str]]:
@@ -158,7 +159,8 @@ def extract_pdf(data: bytes) -> PdfResult:
         for b in blocks:
             b["ocr"] = True
     return PdfResult(method, title, blocks, warnings, ocr, text_source, meta, page_count,
-                     pages_with_text, comparison, not_tested, clean_text("\n".join(all_text)))
+                     pages_with_text, comparison, not_tested, clean_text("\n".join(all_text)),
+                     ocr_pdf=data if method == "pdf:ocrmypdf+pymupdf" else None)
 
 
 def _compare_tables(pno: int, mu: list, pl: list) -> dict:

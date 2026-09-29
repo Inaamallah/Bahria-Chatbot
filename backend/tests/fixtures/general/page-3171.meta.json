@@ -1,0 +1,12 @@
+{
+  "canonical_key": "page:3171",
+  "url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=3171&websiteId=1",
+  "final_url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=3171&websiteId=1",
+  "content_type": "text/html",
+  "today": "2026-09-29",
+  "page_type": "general",
+  "terms": [],
+  "raw_file": "page-3171.html",
+  "generated_by_run": "20260929-120509",
+  "review": "Check these rows by hand. When correct, rename this file to page-3171.expected.json so pytest guards it."
+}

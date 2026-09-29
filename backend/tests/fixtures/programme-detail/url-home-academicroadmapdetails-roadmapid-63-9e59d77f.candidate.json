@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "canonical_key": "url:/home/academicroadmapdetails?roadmapid=63",
+    "url": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=63",
+    "final_url": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=63",
+    "content_type": "text/html",
+    "today": "2026-09-29",
+    "page_type": "programme_detail",
+    "terms": [],
+    "raw_file": "url-home-academicroadmapdetails-roadmapid-63-9e59d77f.html",
+    "generated_by_run": "20260929-122407",
+    "review": "Check these rows by hand. When correct, rename this file to url-home-academicroadmapdetails-roadmapid-63-9e59d77f.expected.json so pytest guards it."
+  },
+  "facts": [
+    {
+      "programme_label_raw": "BS Public Health (BSPH)",
+      "roadmap_id": 63,
+      "qualification": "Minimum 50% marks in HSSC or an IBCC equivalent qualification in Pre-Medical.",
+      "minimum_percent": 50.0,
+      "note": null,
+      "source_key": "url:/home/academicroadmapdetails?roadmapid=63",
+      "table_block": "b5",
+      "row_index": 0,
+      "flags": [],
+      "_kind": "eligibility_row"
+    }
+  ],
+  "page_flags": [],
+  "tables_parsed": [
+    "b5"
+  ],
+  "footnotes": {}
+}

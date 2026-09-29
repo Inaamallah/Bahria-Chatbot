@@ -1,0 +1,66 @@
+# The three stores of guide §7.1 for the data collection pipeline.
+#   docker compose up -d        start PostgreSQL, Redis and MinIO
+#   docker compose ps           check they are healthy
+#   docker compose down         stop them (data stays in the named volumes)
+# Every password comes from .env (copy .env.example to .env first). Ports listen on 127.0.0.1 only.
+
+services:
+  postgres:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_ADMIN_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_ADMIN_PASSWORD}
+      DATA_COLLECTION_DB_USER: ${DATA_COLLECTION_DB_USER}
+      DATA_COLLECTION_DB_PASSWORD: ${DATA_COLLECTION_DB_PASSWORD}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT}:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      # runs once, when the data volume is first created: makes the data_collection login
+      - ./backend/database_migrations/first-start:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_ADMIN_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:7
+    restart: unless-stopped
+    # append-only file + snapshots, so a restart does not lose the crawl queue
+    command: >
+      redis-server --requirepass ${REDIS_PASSWORD}
+      --appendonly yes --appendfsync everysec
+      --save 60 1 --save 300 10
+    ports:
+      - "127.0.0.1:${REDIS_PORT}:6379"
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli -a ${REDIS_PASSWORD} --no-auth-warning ping | grep PONG"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  minio:
+    # MinIO no longer publishes images on Docker Hub; Chainguard's build is maintained and free.
+    # It has no shell or curl, so there is no healthcheck here; the backend creates the bucket
+    # (MINIO_BUCKET) on first connect.
+    image: cgr.dev/chainguard/minio:latest
+    restart: unless-stopped
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+    ports:
+      - "127.0.0.1:${MINIO_API_PORT}:9000"
+      - "127.0.0.1:${MINIO_CONSOLE_PORT}:9001"
+    volumes:
+      - minio-data:/data
+
+volumes:
+  postgres-data:
+  redis-data:
+  minio-data:
