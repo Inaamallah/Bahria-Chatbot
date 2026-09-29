@@ -8,10 +8,7 @@ __pycache__/
 .venv/
 
 # Run outputs (never committed)
-backend/out/
-reports/
-exports/
-logs/
+backend/quality-test-output/
 backend/reports/
 backend/exports/
 backend/logs/
