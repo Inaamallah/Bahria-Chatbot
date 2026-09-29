@@ -3,7 +3,6 @@ from __future__ import annotations
 
 import html
 import json
-from datetime import datetime
 from pathlib import Path
 
 from .. import settings
@@ -74,6 +73,8 @@ def render_html(R: dict) -> str:
             ("Failed / skipped", f"{run['pages_failed']:,} / {run['pages_skipped']:,}"),
             ("Pages and files seen in this run", f"{len(R['pages']):,}"),
             ("Data downloaded", _mb(rq["bytes"])),
+            ("URLs downloaded more than once", f"{len(R['repeat_downloads']):,} (a redirect and a direct link to the same "
+                                               "page handled at the same moment)" if R["repeat_downloads"] else "none"),
             ("Average response time", f"{rq['avg_ms']} ms (median {rq['median_ms']} ms)" if rq["avg_ms"] else "—"),
             ("Max pages", f"{run['max_pages']:,}" if run["max_pages"] else "—")]
     h.append("".join(f"<dt>{E(k)}</dt><dd>{E(v)}</dd>" for k, v in rows) + "</dl></div><div class='card'>")
@@ -212,6 +213,7 @@ def render_md(R: dict) -> str:
            f"- Pages new / changed / unchanged / failed / skipped: {run['pages_new']:,} / {run['pages_changed']:,} / "
            f"{run['pages_unchanged']:,} / {run['pages_failed']:,} / {run['pages_skipped']:,}",
            f"- Pages and files seen: {len(R['pages']):,}",
+           f"- URLs downloaded more than once: {len(R['repeat_downloads']):,}",
            f"- Data downloaded: {_mb(rq['bytes'])} · average response {rq['avg_ms']} ms (median {rq['median_ms']} ms)"]
     m = R["minio"]
     if "error" not in m:

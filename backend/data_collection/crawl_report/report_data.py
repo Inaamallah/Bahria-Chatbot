@@ -51,6 +51,8 @@ def gather(db, files, run_id: int) -> dict:
                      "avg_ms": round(statistics.mean(times)) if times else None,
                      "median_ms": round(statistics.median(times)) if times else None}
     R["duration"] = (run["ended_at"] - run["started_at"]) if run["ended_at"] else None
+    R["repeat_downloads"] = q("SELECT url, count(*) AS n FROM fetch_log WHERE crawl_run_id = %s AND method = 'http' "
+                              "AND status_code = 200 GROUP BY url HAVING count(*) > 1 ORDER BY count(*) DESC", (run_id,))
     R["tables"] = db.table_counts()
     try:
         R["minio"] = files.usage()
@@ -117,27 +119,7 @@ def gather(db, files, run_id: int) -> dict:
     R["external_hosts"] = external_hosts.most_common(30)
 
     # --- 5 errors -----------------------------------------------------------------------------------
-    last = q("SELECT DISTINCT ON (url) url, status_code, error, method FROM fetch_log WHERE crawl_run_id = %s "
-             "AND method = 'http' ORDER BY url, id DESC", (run_id,))
-    errors = defaultdict(list)
-    for r in last:
-        s, e = r["status_code"], r["error"] or ""
-        if s in (404, 410):
-            errors[str(s)].append(r)
-        elif s is not None and s >= 500:
-            errors["5xx"].append(r)
-        elif "Timeout" in e:
-            errors["timeout"].append(r)
-        elif e.startswith("error:"):
-            errors["connection"].append(r)
-        elif s is not None and s >= 400:
-            errors[str(s)].append(r)
-    for kind, lst in errors.items():
-        for r in lst:
-            norm = normalise_url(r["url"])
-            r["linked_from"] = [x["from_page_key"] for x in q(
-                "SELECT DISTINCT from_page_key FROM link WHERE to_url = %s LIMIT 5", (norm,))] if norm else []
-    R["errors"] = dict(errors)
+    R["errors"] = errors_of_run(db, run_id)
     R["processing_errors"] = q("SELECT message, url, details->>'traceback' AS tb FROM alert WHERE crawl_run_id = %s "
                                "AND kind = 'page_processing_error' ORDER BY id", (run_id,))
 
@@ -173,6 +155,60 @@ def gather(db, files, run_id: int) -> dict:
                               if ":" in n else n for p in pages for n in (p["not_tested"] or []))
     R["problems"] = problems(R)
     return R
+
+
+def _error_kind(status, error: str) -> str:
+    error = error or ""
+    if status in (404, 410):
+        return str(status)
+    if error.startswith("http_"):
+        code = error[5:]
+        return "5xx" if code.startswith("5") else code
+    if status is not None and status >= 500:
+        return "5xx"
+    if "Timeout" in error:
+        return "timeout"
+    if error.startswith("redirect_refused"):
+        return "redirect to a refused host"
+    if error.startswith("error:"):
+        return "connection"
+    if error == "too_many_redirects":
+        return "too many redirects"
+    if status is not None and status >= 400:
+        return str(status)
+    return "no page recorded"
+
+
+def errors_of_run(db, run_id: int) -> dict[str, list[dict]]:
+    """Every followed link that was downloaded in this run but gave no page, and why.
+
+    The reason comes from the run's `fetch_failed` alerts, or else from the request log. robots.txt
+    and sitemap.xml answering 404 is normal (BU has neither) and is not an error.
+    """
+    q = db.q
+    last = {}
+    for r in q("SELECT DISTINCT ON (url) url, status_code, error FROM fetch_log WHERE crawl_run_id = %s "
+               "AND method = 'http' ORDER BY url, id DESC", (run_id,)):
+        n = normalise_url(r["url"])
+        if n and not n.endswith(("/robots.txt", "/sitemap.xml")):
+            last[n] = r
+    reasons = {}
+    for a in q("SELECT url, details FROM alert WHERE crawl_run_id = %s AND kind = 'fetch_failed'", (run_id,)):
+        d = a["details"] or {}
+        reasons[d.get("norm") or normalise_url(a["url"])] = d
+    known = {r["url"] for r in q("SELECT url FROM page_url")}
+    targets = {r["to_url"] for r in q("SELECT DISTINCT to_url FROM link WHERE last_seen_in_sweep = %s "
+                                      "AND decision = 'follow'", (run_id,))}
+    errors: dict[str, list[dict]] = defaultdict(list)
+    for norm in sorted((targets & set(last)) - known | set(reasons)):
+        d, r = reasons.get(norm, {}), last.get(norm, {})
+        status = d.get("status", r.get("status_code"))
+        error = d.get("error") or r.get("error") or (f"http_{status}" if status and status >= 400 else "")
+        kind = _error_kind(status, error)
+        errors[kind].append({"url": (r.get("url") or norm), "status_code": status, "error": error or None,
+                             "linked_from": [x["from_page_key"] for x in q(
+                                 "SELECT DISTINCT from_page_key FROM link WHERE to_url = %s LIMIT 5", (norm,))]})
+    return dict(errors)
 
 
 def chain(by_key: dict, key: str) -> list[dict]:
@@ -280,9 +316,10 @@ def problems(R: dict) -> list[dict]:
     n404 = len(R["errors"].get("404", [])) + len(R["errors"].get("410", []))
     if n404:
         add(2, f"{n404} linked URL(s) answer 404/410 (broken links on the BU site)", "Send the list to the BU web team.")
-    for k in ("5xx", "timeout", "connection"):
-        if R["errors"].get(k):
-            add(2, f"{len(R['errors'][k])} URL(s) failed with {k}", "Re-crawl them with crawl --url later.")
+    for k, lst in R["errors"].items():
+        if k not in ("404", "410"):
+            add(2, f"{len(lst)} linked URL(s) failed: {k}", "See section 5; re-crawl with crawl --url later if it was a "
+                                                            "server problem.")
     fb = sum(len(v) for _, v in R["fallback_by_layout"])
     if fb:
         add(2, f"{fb} page(s) in {len(R['fallback_by_layout'])} layout(s) had no template rule (fallback used)",

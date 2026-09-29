@@ -26,7 +26,8 @@ SITE = {
                                                    "/page/RedirectToPageTemplate?pageContentId=8895&websiteId=1",
                                                    "mailto:info@bahria.edu.pk", "https://example.com/x",
                                                    "https://cms.bahria.edu.pk/Logins/Student"]),
-    "/page/pagetemplate4?pagecontentid=1": site_page("Page one", ["/page/PageTemplate4?pageContentId=3#top"]),
+    "/page/pagetemplate4?pagecontentid=1": site_page("Page one", ["/page/PageTemplate4?pageContentId=3#top",
+                                                                  "/page/PageTemplate4?pageContentId=5546"]),
     "/page/pagetemplate4?pagecontentid=2": site_page("Page two", ["/page/pagetemplate4?PAGECONTENTID=1",
                                                                   "/page/PageTemplate4?pageContentId=4"]),
     "/page/pagetemplate4?pagecontentid=3": site_page("Page three", []),
@@ -51,7 +52,7 @@ class FakeSite:
         return httpx.Response(404, content=b"not found")
 
 
-def make_crawl(db, queues, site, monkeypatch, **opts):
+def make_crawl(db, queues, site, monkeypatch, pool=False, **opts):
     monkeypatch.setenv("BU_BOT_CONTACT", "test@example.com")
     monkeypatch.setattr(settings, "BACKOFF_BASE_S", 0.01)
 
@@ -65,11 +66,18 @@ def make_crawl(db, queues, site, monkeypatch, **opts):
         return queues.setdefault(run_id, MemoryCrawlQueue(run_id))
 
     return FullCrawl(db, MemoryFiles(), MemoryState(), make_queue, CrawlOptions(render_js=False, **opts),
-                     fetcher_factory=fetcher_factory, log=lambda s: None)
+                     fetcher_factory=fetcher_factory, log=lambda s: None, use_process_pool=pool)
 
 
 def page_hits(site: FakeSite) -> Counter:
     return Counter({k: v for k, v in site.hits.items() if not k.endswith(("robots.txt", "sitemap.xml"))})
+
+
+def downloaded_once(site: FakeSite) -> bool:
+    """Every URL once; the one exception is a redirect target (5546) whose direct link was processed at
+    the same moment as the redirect (the crawl cannot know where a redirect leads before fetching it)."""
+    hits = page_hits(site)
+    return all(v == 1 for k, v in hits.items() if not k.endswith("pagecontentid=5546"))         and hits["/page/pagetemplate4?pagecontentid=5546"] <= 2
 
 
 def test_one_start_url_finds_every_page_once(monkeypatch):
@@ -77,7 +85,7 @@ def test_one_start_url_finds_every_page_once(monkeypatch):
     run_id = asyncio.run(make_crawl(db, {}, site, monkeypatch).run())
     assert db.runs[run_id]["status"] == "completed"
     assert EXPECTED_KEYS <= set(db.pages)
-    assert max(page_hits(site).values()) == 1                     # no URL downloaded twice
+    assert downloaded_once(site)
     assert db.urls["https://www.bahria.edu.pk/page/redirecttopagetemplate?pagecontentid=8895"] == "page:5546"
     decisions = {l["to_url"]: l["decision"] for l in db.links.values()}
     assert decisions["https://example.com/x"] == "external"
@@ -95,7 +103,7 @@ def test_resume_after_page_limit_keeps_queue(monkeypatch):
     again = asyncio.run(make_crawl(db, queues, site, monkeypatch, resume=True).run())
     assert again == run_id and db.runs[run_id]["status"] == "completed"
     assert EXPECTED_KEYS <= set(db.pages)
-    assert max(page_hits(site).values()) == 1
+    assert downloaded_once(site)
 
 
 def test_resume_rebuilds_the_queue_when_redis_was_lost(monkeypatch):
@@ -105,7 +113,7 @@ def test_resume_rebuilds_the_queue_when_redis_was_lost(monkeypatch):
     asyncio.run(make_crawl(db, lost, site, monkeypatch, resume=True).run())
     assert db.runs[run_id]["status"] == "completed"
     assert EXPECTED_KEYS <= set(db.pages)
-    assert max(page_hits(site).values()) == 1
+    assert downloaded_once(site)
     assert any(a["kind"] == "queue_rebuilt" for a in db.alerts)
 
 
@@ -127,3 +135,38 @@ def test_depth_limit(monkeypatch, limit, depth_hit):
     asyncio.run(make_crawl(db, {}, site, monkeypatch).run())
     assert ("page:3" not in db.pages) == depth_hit
     assert any(l["decision"] == "depth_limit" for l in db.links.values()) == depth_hit
+
+
+def _pdf_with_link() -> bytes:
+    import pymupdf
+    doc = pymupdf.open()
+    page = doc.new_page()
+    page.insert_text((72, 72), "Admission Policy 2026. Applicants must meet the rules below.")
+    page.insert_link({"kind": pymupdf.LINK_URI, "from": pymupdf.Rect(70, 60, 300, 80),
+                      "uri": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=77"})
+    return doc.tobytes()
+
+
+def test_pdf_is_extracted_in_a_worker_process_and_its_links_followed(monkeypatch):
+    class PdfSite(FakeSite):
+        def handler(self, req):
+            path = req.url.path.lower()
+            if path.endswith("/policy.pdf"):
+                self.hits[path] += 1
+                return httpx.Response(200, headers={"content-type": "application/pdf"}, content=_pdf_with_link())
+            if "pagecontentid=77" in str(req.url).lower():
+                self.hits["77"] += 1
+                return httpx.Response(200, headers={"content-type": "text/html"}, content=site_page("Linked from a PDF", []))
+            if path == "/home/index":
+                self.hits[path] += 1
+                return httpx.Response(200, headers={"content-type": "text/html"},
+                                      content=site_page("Home", ["/content/Downloads/Policy.pdf"]))
+            return httpx.Response(404)
+
+    db, site = MemoryDatabase(), PdfSite()
+    asyncio.run(make_crawl(db, {}, site, monkeypatch, pool=True).run())
+    assert db.pages["file:policy"]["section"] == "downloads"
+    v = db.versions["file:policy"][-1]
+    assert v["extraction_method"] == "pdf:pymupdf" and v["raw_location"].endswith("__version-1.pdf")
+    assert "page:77" in db.pages
+    assert any(l["location"] == "pdf" and l["source_tag"] == "pdf_link" for l in db.links.values())

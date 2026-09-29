@@ -116,6 +116,11 @@ class PostgresDatabase:
             "LEFT JOIN LATERAL (SELECT final_url AS url FROM page_version v WHERE v.page_key = p.key AND v.is_latest) fu ON true "
             "WHERE l.last_seen_in_sweep = %s AND l.decision = 'follow' ORDER BY l.id", (run_id,))
 
+    def reached_urls(self, run_id: int) -> dict[str, str]:
+        """URLs this run passed through as redirect hops or final URLs -> their page key."""
+        return {r["url"]: r["page_key"] for r in self.q(
+            "SELECT url, page_key FROM page_url WHERE last_seen_in_sweep = %s AND how IN ('final', 'redirect')", (run_id,))}
+
     def done_keys(self, run_id: int) -> set[str]:
         return {r["key"] for r in self.q("SELECT key FROM page WHERE last_seen_in_sweep = %s", (run_id,))}
 

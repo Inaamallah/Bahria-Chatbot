@@ -54,6 +54,7 @@ class Context:
     today: date
     run_id: str
     options: Options = field(default_factory=Options)
+    cpu_pool: Any = None        # a process pool for heavy PDF extraction (the crawl); None = a thread
 
 
 @dataclass
@@ -268,7 +269,10 @@ async def process_url(url: str, ctx: Context) -> PageResult:
         if any(im.get("blocks") for im in pr.embedded_images):
             text_source = "html+ocr"
     elif pr.kind == "pdf":
-        res = await asyncio.to_thread(extract_pdf, fr.body)
+        if ctx.cpu_pool is not None:        # same function, run in another process (uses another CPU core)
+            res = await asyncio.get_running_loop().run_in_executor(ctx.cpu_pool, extract_pdf, fr.body)
+        else:
+            res = await asyncio.to_thread(extract_pdf, fr.body)
         pr.pdf = res
         pr.not_tested.extend(res.not_tested)
         blocks, title, method, text_source, ocr = res.blocks, res.title, res.method, res.text_source, res.ocr

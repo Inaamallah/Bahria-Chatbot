@@ -16,6 +16,7 @@ def main(argv: Optional[list[str]] = None) -> int:
         except Exception:  # noqa: BLE001
             pass
     from storage.postgres_database import PostgresDatabase
+    from .. import settings
     from storage.redis_queue import RedisCrawlQueue, connect
 
     db, client = PostgresDatabase(), connect()
@@ -26,7 +27,7 @@ def main(argv: Optional[list[str]] = None) -> int:
     print("Recent runs:")
     for r in runs:
         took = (r["ended_at"] - r["started_at"]) if r["ended_at"] else None
-        print(f"  run {r['id']} {r['lane']:<11} {r['status']:<9} started {r['started_at']:%Y-%m-%d %H:%M}"
+        print(f"  run {r['id']} {r['lane']:<11} {r['status']:<9} started {r['started_at'].astimezone(settings.TZ):%Y-%m-%d %H:%M} PKT"
               f"{' took ' + str(took).split('.')[0] if took else ''} · fetched {r['pages_fetched']} new {r['pages_new']} "
               f"changed {r['pages_changed']} unchanged {r['pages_unchanged']} failed {r['pages_failed']} "
               f"skipped {r['pages_skipped']} · requests {r['requests_made']}"
@@ -42,7 +43,7 @@ def main(argv: Optional[list[str]] = None) -> int:
     if alerts:
         print("\nRecent alerts:")
         for a in alerts:
-            print(f"  {a['created_at']:%H:%M} [{a['severity']}] {a['kind']}: {a['message'][:150]}")
+            print(f"  {a['created_at'].astimezone(settings.TZ):%H:%M} [{a['severity']}] {a['kind']}: {a['message'][:150]}")
     logs = sorted(Path("logs").glob(f"crawl-*_{live['id']}.log"))
     if logs:
         lines = logs[-1].read_text(encoding="utf-8").splitlines()[-5:]

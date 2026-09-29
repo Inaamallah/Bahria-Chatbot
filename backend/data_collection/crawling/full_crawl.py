@@ -105,7 +105,7 @@ def _link_key(l: FoundLink) -> str:
 class FullCrawl:
     def __init__(self, db, files, state, make_queue, options: CrawlOptions, *,
                  fetcher_factory: Optional[Callable] = None, log: Callable[[str], None] = print,
-                 on_run_id: Optional[Callable[[int], None]] = None, today=None):
+                 on_run_id: Optional[Callable[[int], None]] = None, today=None, use_process_pool: bool = True):
         self.db, self.files, self.state, self.make_queue = db, files, state, make_queue
         self.options = options
         self.fetcher_factory = fetcher_factory or (lambda store, on_request: Fetcher(store, on_request=on_request))
@@ -118,6 +118,10 @@ class FullCrawl:
         self.trap = TrapDetector()
         self.alerted: set[str] = set()
         self.footer_contacts_done = False
+        self.saved_keys: set[str] = set()                   # pages written in this run
+        self.waiting_aliases: dict[str, list] = {}           # alias URLs for pages not written yet
+        self.reached: dict[str, str] = {}                    # URL passed through by a redirect -> its page key
+        self.use_process_pool = use_process_pool
         self.lane = "single-url" if options.single_url else "full-sweep"
         self.deadline: Optional[datetime] = None
 
@@ -128,9 +132,12 @@ class FullCrawl:
         self.store = ProductionStore(self.db, self.files, self.state)
         self.fetcher = self.fetcher_factory(self.store, self._on_request)
         self.speed = SpeedMonitor(self.fetcher, lambda msg: self._alert("speed_change", msg, "info"))
+        from concurrent.futures import ProcessPoolExecutor
+        self.cpu_pool = (ProcessPoolExecutor(max_workers=settings.PDF_WORKER_PROCESSES)
+                         if self.use_process_pool else None)
         self.ctx = Context(self.store, self.fetcher, self.today, str(self.run_id),
                            Options(js=self.options.render_js, embed=False, refetch=False, stability=False,
-                                   chunk=False, stop_when_unchanged=True))
+                                   chunk=False, stop_when_unchanged=True), cpu_pool=self.cpu_pool)
         status, reason = "failed", "crashed"
         try:
             await self._begin()
@@ -145,6 +152,8 @@ class FullCrawl:
         finally:
             self._finish(status, reason)
             await self.fetcher.aclose()
+            if self.cpu_pool is not None:
+                self.cpu_pool.shutdown(cancel_futures=True)
         return self.run_id
 
     def _open_run(self) -> None:
@@ -158,6 +167,8 @@ class FullCrawl:
             self.counters.update({k: v for k, v in self._progress_from_redis().items() if k in COUNTERS})
             self.queue = self.make_queue(self.run_id)
             self.done_keys = self.db.done_keys(self.run_id)
+            self.saved_keys = set(self.done_keys)
+            self.reached = self.db.reached_urls(self.run_id)
             if self.queue.exists():
                 back = self.queue.requeue_in_progress()
                 self.log(f"resuming run {self.run_id}: {self.queue.size()} URLs queued ({back} put back from "
@@ -237,7 +248,7 @@ class FullCrawl:
         max_pages = self.options.max_pages
         while True:
             stop = self._stop_reason()
-            while stop is None and len(in_flight) < settings.MAX_CONCURRENCY \
+            while stop is None and len(in_flight) < settings.PAGES_IN_PROGRESS \
                     and self.counters["items_done"] + len(in_flight) < max_pages:
                 item = self.queue.pop()
                 if item is None:
@@ -314,12 +325,25 @@ class FullCrawl:
         if item.get("kind") == "media":
             await self._record_media(item)
             return
+        reached = self.reached.get(item.get("norm") or "")
+        if reached and item.get("kind") == "page":
+            # already downloaded in this run as a redirect target: record the alias, no new request
+            self.counters["alias_urls"] += 1
+            if reached in self.saved_keys:
+                self.db.add_page_urls(self.run_id, reached, [(item["norm"], "requested")])
+            else:
+                self.waiting_aliases.setdefault(reached, []).append((item["norm"], "requested"))
+            return
         fr = await acquire(url, self.ctx)
         if not fr.ok:
             self._fetch_failed(item, fr)
             return
         self.counters["pages_fetched"] += 1
         key = canonical_key(fr.final_url)
+        passed = [n for n in (normalise_url(h["url"]) for h in fr.hops) if n and n != item.get("norm")]
+        for n in passed:                                     # redirect hops and the final URL: never download again
+            self.reached.setdefault(n, key)
+        self.queue.mark_seen(passed)
         requested_key = canonical_key(url)
         if requested_key != key and requested_key.startswith(("page:", "int:page:")) and key.startswith(("page:", "int:page:")):
             self._alert("redirect_to_different_page", f"{requested_key} redirects to {key}", "info",
@@ -530,7 +554,7 @@ class FullCrawl:
         if pr.unchanged:
             self.store.drop(fr.raw_location)
             self.counters["pages_unchanged"] += 1
-            self.db.save_page(self.run_id, {"page": self._page_row(key, ident, item, needs_js=needs_js,
+            self._save({"page": self._page_row(key, ident, item, needs_js=needs_js,
                                                                    content_type=fr.content_type, size_bytes=size),
                                             "urls": self._urls(item, fr, key), "links": link_rows})
             return
@@ -547,7 +571,7 @@ class FullCrawl:
             self.store.drop(fr.raw_location)
             self.store.take_version_record(key)
             self.counters["duplicates"] += 1
-            self.db.save_page(self.run_id, {"page": page, "urls": [(u, "same_content") for u, _ in self._urls(item, fr, key)],
+            self._save({"page": page, "urls": [(u, "same_content") for u, _ in self._urls(item, fr, key)],
                                             "url_key": duplicate_of, "links": link_rows})
             return
         fetched_at = fr.fetched_at or now_pkt()
@@ -596,7 +620,7 @@ class FullCrawl:
             "removed_report_md": None if pii or pr.html is None else removed_md(pr),
             "version_record": record}
         facts = {} if pii else fact_rows(pr, key, version, self.db.programme_id, extra_facts)
-        self.db.save_page(self.run_id, {"page": page, "urls": self._urls(item, fr, key), "version": version_row,
+        self._save({"page": page, "urls": self._urls(item, fr, key), "version": version_row,
                                         "facts": facts, "links": link_rows})
         self.store.note_saved_version(key, page_type, {**record, "version": version, "content_hash": fp,
                                                        "page_type": page_type,
@@ -612,10 +636,23 @@ class FullCrawl:
             self._alert("pii_blocked_page", f"Personal data: {title} ({'; '.join(cl.pii_reasons)[:200]})", "info",
                         page_key=key, url=fr.final_url)
 
+    def _save(self, rec: dict) -> None:
+        """Write one page; then any alias URLs that arrived while it was still being processed."""
+        self.db.save_page(self.run_id, rec)
+        key = rec["page"]["key"]
+        self.saved_keys.add(key)
+        waiting = self.waiting_aliases.pop(key, [])
+        if waiting:
+            self.db.add_page_urls(self.run_id, key, waiting)
+
     def _save_alias(self, item: dict, fr: FetchResult, key: str) -> None:
         self.counters["alias_urls"] += 1
-        self.store.drop(fr.raw_location)                     # the page itself is already saved from another URL
-        self.db.add_page_urls(self.run_id, key, self._urls(item, fr, key))
+        self.store.drop(fr.raw_location)                     # the page itself is saved from another URL
+        urls = self._urls(item, fr, key)
+        if key in self.saved_keys:
+            self.db.add_page_urls(self.run_id, key, urls)
+        else:                                                # the other URL is still being processed
+            self.waiting_aliases.setdefault(key, []).extend(urls)
 
     def _save_unsupported(self, item: dict, fr: FetchResult, pr: PageResult, key: str) -> None:
         """A file with no reader: stored as is, marked type_not_supported_yet (guide §5.2 + owner's rule)."""
@@ -630,7 +667,7 @@ class FullCrawl:
         if prev and prev.get("content_hash") == fp:
             self.store.drop(fr.raw_location)
             self.counters["pages_unchanged"] += 1
-            self.db.save_page(self.run_id, {"page": self._page_row(key, ident, item, fetch_outcome=outcome,
+            self._save({"page": self._page_row(key, ident, item, fetch_outcome=outcome,
                                                                    content_type=fr.content_type, size_bytes=len(body)),
                                             "urls": self._urls(item, fr, key)})
             return
@@ -647,7 +684,7 @@ class FullCrawl:
                        "raw_location": raw_loc, "raw_sha256": fp[7:], "raw_bytes": len(body),
                        "extraction_method": None, "warnings": [outcome], "parser_note": pr.error,
                        "version_record": {"raw_location": raw_loc}}
-        self.db.save_page(self.run_id, {"page": page, "urls": self._urls(item, fr, key), "version": version_row})
+        self._save({"page": page, "urls": self._urls(item, fr, key), "version": version_row})
 
     def _save_embedded_images(self, pr: PageResult, item: dict, page_key: str) -> None:
         """Images read inside a page's main box are files too: page row + raw file + OCR result."""
@@ -672,7 +709,7 @@ class FullCrawl:
                         page_type="image")
             if prev and prev.get("content_hash") == fp:
                 self.store.drop(rec["raw_location"])
-                self.db.save_page(self.run_id, {"page": self._page_row(key, ident, img_item, **base),
+                self._save({"page": self._page_row(key, ident, img_item, **base),
                                                 "urls": [(img_item["norm"], "requested")] if img_item["norm"] else []})
                 continue
             version = (prev["version"] + 1) if prev else 1
@@ -695,7 +732,7 @@ class FullCrawl:
                            "extracted_document": doc, "warnings": doc["warnings"],
                            "parser_note": f"image inside {page_key}: {im.get('status')}",
                            "version_record": {"raw_location": raw_loc}}
-            self.db.save_page(self.run_id, {"page": self._page_row(key, ident, img_item, **base, content_hash=fp,
+            self._save({"page": self._page_row(key, ident, img_item, **base, content_hash=fp,
                                                                    latest_version=version,
                                                                    changed_at=datetime.now(settings.TZ)),
                                             "urls": [(img_item["norm"], "requested")] if img_item["norm"] else [],
@@ -715,10 +752,13 @@ class FullCrawl:
             ident = self._identity(key, None, item, final, "other")
             page = self._page_row(key, ident, item, fetch_outcome=f"skipped:{fr.skipped.split(' ')[0]}",
                                   size_bytes=int(m.group(1)) if m else None, title=item.get("anchor") or None)
-            self.db.save_page(self.run_id, {"page": page, "urls": self._urls(item, fr, key)})
+            self._save({"page": page, "urls": self._urls(item, fr, key)})
             return
         self.counters["pages_failed" if not fr.skipped else "pages_skipped"] += 1
         status = fr.status or next((h.get("status") for h in reversed(fr.hops) if h.get("status")), None)
+        self._alert("fetch_failed", f"{item['url']}: {fr.error or fr.skipped}", "info", url=item["url"],
+                    details={"error": fr.error or fr.skipped, "status": status, "from_key": item.get("from_key"),
+                             "final_url": fr.final_url, "norm": item.get("norm")})
         if status in (404, 410) and item.get("norm"):
             known = self.db.page_key_for_url(item["norm"])
             if known:
@@ -736,7 +776,7 @@ class FullCrawl:
         page = self._page_row(key, ident, item, fetch_outcome="skipped:video_or_audio" if status and status < 400
                               else f"skipped:video_or_audio (HEAD {status})", size_bytes=size, content_type=ctype,
                               title=item.get("anchor") or None)
-        self.db.save_page(self.run_id, {"page": page, "urls": [(item["norm"], "requested")]})
+        self._save({"page": page, "urls": [(item["norm"], "requested")]})
 
     # --- requests, counters, alerts ------------------------------------------------------------
 

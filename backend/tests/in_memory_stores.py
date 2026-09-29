@@ -15,6 +15,7 @@ class MemoryDatabase:
         self.runs: dict[int, dict] = {}
         self.pages: dict[str, dict] = {}
         self.urls: dict[str, str] = {}
+        self.url_rows: dict[str, tuple] = {}
         self.versions: dict[str, list[dict]] = {}
         self.facts: dict[str, list[dict]] = {}
         self.links: dict[tuple, dict] = {}
@@ -117,8 +118,13 @@ class MemoryDatabase:
                 **l, "from_page_key": p["key"], "last_seen_in_sweep": rid}
 
     def add_page_urls(self, rid, key, urls):
-        for u, _how in urls:
+        assert key in self.pages, f"page_url for {key} before the page exists (PostgreSQL's foreign key)"
+        for u, how in urls:
             self.urls[u] = key
+            self.url_rows[u] = (key, how, rid)
+
+    def reached_urls(self, rid):
+        return {u: k for u, (k, how, r) in self.url_rows.items() if r == rid and how in ("final", "redirect")}
 
     def resolve_link_targets(self):
         pass

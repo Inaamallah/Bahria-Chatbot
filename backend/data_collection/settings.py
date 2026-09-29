@@ -28,7 +28,9 @@ MEDIA_EXT_RE = re.compile(
 )
 
 REQUESTS_PER_SECOND = 1.0       # in total, across all workers
-MAX_CONCURRENCY = 2
+MAX_CONCURRENCY = 2             # requests in flight at once, in total
+PAGES_IN_PROGRESS = 4           # pages the crawl processes at once (CPU work); requests stay at MAX_CONCURRENCY
+PDF_WORKER_PROCESSES = 3        # processes for PDF extraction during the crawl (4-core machine)
 MAX_BYTES = 50 * 1024 * 1024    # skip files over 50 MB
 REQUEST_TIMEOUT_S = 30.0
 MAX_RETRIES = 4                 # on 429 / 503 / timeouts
