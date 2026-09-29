@@ -1,0 +1,2310 @@
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <title>Bahria University</title>
+    <link href="/Content/css?v=fON0QGbm5qoDpOdppLAY56nNJzrjfmAYuQVXtcodh-w1" rel="stylesheet"/>
+
+    <script src="/bundles/modernizr?v=wBEWDufH_8Md-Pbioxomt90vm6tJN2Pyy9u9zHtWsPo1"></script>
+
+    <link href="/Content/common?v=up1eOvLcRCZYjFKEadGthms6UiiHqwv5MJXi0kRECpg1" rel="stylesheet"/>
+
+    <link href="/Content/content_page?v=NeKFmkYLplbq39496ko40oUiLAQQrRr9Cipjq9M3oDk1" rel="stylesheet"/>
+
+
+    <link href="/flickitycss?v=BzUYqASf-7gyO956QpoDmmxhX2vQdwizFwPZKw4m1Z01" rel="stylesheet"/>
+
+
+    
+    <link href="/Content/common?v=up1eOvLcRCZYjFKEadGthms6UiiHqwv5MJXi0kRECpg1" rel="stylesheet"/>
+
+    <style>
+        .jobsContainer {
+            margin: 0 auto;
+            padding: 20px;
+            max-width: 1200px;
+        }
+
+        .jobContainerin h1 {
+            font-size: 24px;
+            text-transform: uppercase;
+            font-weight: 800;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+            .jobContainerin h1 a {
+                font-size: 16px;
+                margin-top: 10px;
+                white-space: nowrap;
+            }
+
+        .department-card {
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .department-header {
+            background-color: #0a1c44;
+            color: #fff;
+            padding: 15px 20px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .programs-container {
+            display: none;
+            padding: 15px;
+            background-color: #f9f9f9;
+        }
+
+        .program-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            margin-top: 15px;
+            background-color: #fff;
+            transition: box-shadow 0.3s;
+        }
+
+            .program-card:hover {
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            }
+
+        .program-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #0a1c44;
+            margin-bottom: 10px;
+        }
+
+            .program-title a {
+                text-decoration: none;
+                color: #0a1c44;
+            }
+
+                .program-title a:hover {
+                    text-decoration: underline;
+                }
+
+        .btn-group-responsive {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+            .btn-group-responsive a {
+                flex: 1 1 200px;
+                white-space: nowrap;
+            }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            overflow-x: auto;
+        }
+
+        th, td {
+            padding: 8px;
+            text-align: left;
+            font-size: 14px;
+        }
+
+        thead tr {
+            background: #e0e0e0;
+        }
+
+        @media (max-width: 768px) {
+            .jobContainerin h1 {
+                font-size: 20px;
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .jobsContainer {
+                margin: 0px;
+                padding: 0px;
+                max-width: 1200px;
+            }
+                .jobContainerin h1 a {
+                    margin-top: 5px;
+                }
+
+            th, td {
+                font-size: 13px;
+            }
+            .department-header {
+                background-color: #0a1c44;
+                color: #fff;
+                padding: 5px 10px;
+                font-size: 14px;
+                font-weight: bold;
+                cursor: pointer;
+            }
+            .program-card {
+                border: 1px solid #ddd;
+                border-radius: 8px;
+                padding: 0px;
+                margin-top: 15px;
+                background-color: #fff;
+                transition: box-shadow 0.3s;
+            }
+            .program-title {
+                font-size: 15px;
+            }
+
+            .programs-container {
+                display: none;
+                padding: 0px;
+                background-color: #f9f9f9;
+            }
+        }
+
+        @media (max-width: 480px) {
+            th, td {
+                font-size: 12px;
+            }
+
+            .btn-group-responsive a {
+                flex: 1 1 100%;
+            }
+        }
+        /* Accordion toggle icon */
+        .toggle-icon {
+            float: right;
+            font-size: 18px;
+            transition: transform 0.3s;
+        }
+
+        /* Rotate icon on open */
+        .toggle-open .toggle-icon {
+            transform: rotate(45deg);
+        }
+
+        /* Make table container scrollable */
+        .table-responsive {
+            overflow-x: auto;
+        }
+
+        /* Hide by default for accordion content */
+        .accordion-content {
+            display: none;
+            transition: all 0.3s ease-in-out;
+        }
+    </style>
+
+    <link rel="stylesheet" href="https://cdn.datatables.net/2.2.1/css/dataTables.dataTables.css" />
+</head>
+<body>
+    <div class="contentpage">
+        <div class="headerrow">
+            <a href="/home/index" class="logocontainer">
+                <div class="logobox">
+                    <img src="/Content/images/bu_logo.png" />
+                </div>
+                <div class="logoboxtxt">
+                    <h1>Bahria University</h1>
+                    <h4>Discovering Knowledge</h4>
+                </div>
+            </a>
+            <div class="topmenucontainer">
+                
+                <div class="burightlogo">
+                    <img src="/Content/images/bu_logo_small_1.png" />
+                </div>
+            </div>
+        </div>
+        <div class="mainmenucontainer">
+            
+            <div class="mainmenucontainer_in">
+                <a href="/home/index#welcome_page">About</a>
+                <a href="/home/index#academics_page">Academics</a>
+                <a href="/home/index#admissions_page">Admissions</a>
+                <a href="/home/index#research_innovation_page">Research &amp; Innovations</a>
+                <a href="/home/index#scholorships_page">International</a>
+                <a href="/home/index#bu_campuses_page">Campus</a>
+            </div>
+        </div>
+    </div>
+    
+
+    <div class="container-fluid">
+        
+
+
+
+
+
+
+<div class="jobsContainer">
+    <div class="jobContainerin">
+        <h1>
+                        Undergraduate Programmes
+                        <a href="https://cms.bahria.edu.pk/Logins/candidate/Login.aspx" style="float:right"><b>Apply Now</b></a>
+        </h1>
+
+
+
+            <div class="department-card">
+                <div class="department-header" onclick="toggleAccordion('BUHS_ISB')">
+                    Health Sciences Islamabad Campus
+                    <span class="toggle-icon" id="icon-BUHS_ISB">+</span>
+                </div>
+                <div class="programs-container accordion-content" id="BUHS_ISB">
+
+                    <div class="btn-group-responsive">
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5550&WebsiteID=1">How to apply</a>
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4663&WebsiteID=1">BUET / Admission Test Subjects</a>
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4664&WebsiteID=1">Test Exemption</a>
+                                    <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4666&WebsiteID=1">Fee Structure Undergraduate</a>
+                                    <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5038&WebsiteID=1">BUET Sample/Mock papers</a>
+                    </div>
+
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUHS_ISBCommunityMedicineandpublichealth')">
+                                Community Medicine and public health
+                                <span class="toggle-icon" id="icon-BUHS_ISBCommunityMedicineandpublichealth">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUHS_ISBCommunityMedicineandpublichealth">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=63" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Public Health (BSPH)
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>133</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            </div>
+            <div class="department-card">
+                <div class="department-header" onclick="toggleAccordion('BUHS_KCH')">
+                    Health Sciences Karachi Campus
+                    <span class="toggle-icon" id="icon-BUHS_KCH">+</span>
+                </div>
+                <div class="programs-container accordion-content" id="BUHS_KCH">
+
+                    <div class="btn-group-responsive">
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5550&WebsiteID=1">How to apply</a>
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4663&WebsiteID=1">BUET / Admission Test Subjects</a>
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4664&WebsiteID=1">Test Exemption</a>
+                                    <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4666&WebsiteID=1">Fee Structure Undergraduate</a>
+                                    <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5038&WebsiteID=1">BUET Sample/Mock papers</a>
+                    </div>
+
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUHS_KCHAlliedHealthSciences')">
+                                Allied Health Sciences
+                                <span class="toggle-icon" id="icon-BUHS_KCHAlliedHealthSciences">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUHS_KCHAlliedHealthSciences">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=255" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor of Science in Human Nutrition and Dietetics
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>141</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=254" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Molecular Medicine
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>134</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=252" style="text-decoration: none; color: #0a1c44;">
+                                                            Post Graduate Diploma (PGD) in Thalassemia Management &amp; Care
+                                                        </a>
+                                                    </td>
+                                                    <td>1 Year</td>
+                                                    <td>24</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUHS_KCHCommunityMedicineandPublicHealth')">
+                                Community Medicine and Public Health
+                                <span class="toggle-icon" id="icon-BUHS_KCHCommunityMedicineandPublicHealth">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUHS_KCHCommunityMedicineandPublicHealth">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=64" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Public Health (BSPH)
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>133</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUHS_KCHDentalEducation')">
+                                Dental Education 
+                                <span class="toggle-icon" id="icon-BUHS_KCHDentalEducation">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUHS_KCHDentalEducation">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=72" style="text-decoration: none; color: #0a1c44;">
+                                                            BDS
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>4</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUHS_KCHDPT')">
+                                DPT
+                                <span class="toggle-icon" id="icon-BUHS_KCHDPT">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUHS_KCHDPT">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=73" style="text-decoration: none; color: #0a1c44;">
+                                                            DPT – Doctor in Physical Therapy
+                                                        </a>
+                                                    </td>
+                                                    <td>5 Years</td>
+                                                    <td>188</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUHS_KCHMedicalDentalSciences')">
+                                Medical &amp; Dental Sciences
+                                <span class="toggle-icon" id="icon-BUHS_KCHMedicalDentalSciences">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUHS_KCHMedicalDentalSciences">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=71" style="text-decoration: none; color: #0a1c44;">
+                                                            MBBS
+                                                        </a>
+                                                    </td>
+                                                    <td>5 Years</td>
+                                                    <td>5</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUHS_KCHMedicalLabTechnology')">
+                                Medical Lab Technology
+                                <span class="toggle-icon" id="icon-BUHS_KCHMedicalLabTechnology">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUHS_KCHMedicalLabTechnology">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=75" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Medical Laboratory Technology
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Year</td>
+                                                    <td>4</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUHS_KCHNursing')">
+                                Nursing
+                                <span class="toggle-icon" id="icon-BUHS_KCHNursing">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUHS_KCHNursing">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=74" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Nursing
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>4</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            </div>
+            <div class="department-card">
+                <div class="department-header" onclick="toggleAccordion('BUIC_E8')">
+                    Islamabad E-8 Campus
+                    <span class="toggle-icon" id="icon-BUIC_E8">+</span>
+                </div>
+                <div class="programs-container accordion-content" id="BUIC_E8">
+
+                    <div class="btn-group-responsive">
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5550&WebsiteID=1">How to apply</a>
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4663&WebsiteID=1">BUET / Admission Test Subjects</a>
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4664&WebsiteID=1">Test Exemption</a>
+                                    <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4666&WebsiteID=1">Fee Structure Undergraduate</a>
+                                    <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5038&WebsiteID=1">BUET Sample/Mock papers</a>
+                    </div>
+
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUIC_E8AccountingFinance')">
+                                Accounting &amp; Finance
+                                <span class="toggle-icon" id="icon-BUIC_E8AccountingFinance">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUIC_E8AccountingFinance">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=18" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Accounting and Finance
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>138</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUIC_E8ComputerScience')">
+                                Computer Science
+                                <span class="toggle-icon" id="icon-BUIC_E8ComputerScience">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUIC_E8ComputerScience">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=44" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Artificial Intelligence
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>136</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=234" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Computational Mathematics with Artificial Intelligence
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>140</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=41" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Computer Science
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>132</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=46" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Information Technology
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>136</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=239" style="text-decoration: none; color: #0a1c44;">
+                                                            Post Graduate Diploma in Artificial General Intelligence (PGD-AGI)
+                                                        </a>
+                                                    </td>
+                                                    <td>1 Year</td>
+                                                    <td>18</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=240" style="text-decoration: none; color: #0a1c44;">
+                                                            Post Graduate Diploma in Data Engineering and Predictive Analytics
+                                                        </a>
+                                                    </td>
+                                                    <td>1 Year</td>
+                                                    <td>18</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUIC_E8Economics')">
+                                Economics
+                                <span class="toggle-icon" id="icon-BUIC_E8Economics">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUIC_E8Economics">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=20" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Economics
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>133</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUIC_E8HospitalityandTourismManagement(BU-HashooSchoolofHospitalityManagement)')">
+                                Hospitality and Tourism Management (BU-Hashoo School of Hospitality Management)
+                                <span class="toggle-icon" id="icon-BUIC_E8HospitalityandTourismManagement(BU-HashooSchoolofHospitalityManagement)">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUIC_E8HospitalityandTourismManagement(BU-HashooSchoolofHospitalityManagement)">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=188" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Hospitality and Tourism Management
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>138</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUIC_E8HumanitiesSocialSciences')">
+                                Humanities &amp; Social Sciences
+                                <span class="toggle-icon" id="icon-BUIC_E8HumanitiesSocialSciences">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUIC_E8HumanitiesSocialSciences">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=57" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor in Social Sciences
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>138</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=61" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor of Studies in English
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>136</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=67" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Development Studies
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>131</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=66" style="text-decoration: none; color: #0a1c44;">
+                                                            BS International Relations
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>131</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUIC_E8IslamicStudies')">
+                                Islamic Studies
+                                <span class="toggle-icon" id="icon-BUIC_E8IslamicStudies">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUIC_E8IslamicStudies">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=81" style="text-decoration: none; color: #0a1c44;">
+                                                            BS (Islamic Studies)
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>4</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUIC_E8Law')">
+                                Law
+                                <span class="toggle-icon" id="icon-BUIC_E8Law">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUIC_E8Law">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=77" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor of Laws
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>146</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUIC_E8ManagementStudies')">
+                                Management Studies
+                                <span class="toggle-icon" id="icon-BUIC_E8ManagementStudies">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUIC_E8ManagementStudies">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=233" style="text-decoration: none; color: #0a1c44;">
+                                                            BS in Business Analytics
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>139</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUIC_E8MarketingBusiness')">
+                                Marketing &amp; Business
+                                <span class="toggle-icon" id="icon-BUIC_E8MarketingBusiness">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUIC_E8MarketingBusiness">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=27" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor in Business Administration
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>135</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=29" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor in Business Administration
+                                                        </a>
+                                                    </td>
+                                                    <td>2 Years</td>
+                                                    <td>76</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUIC_E8MediaStudies')">
+                                Media Studies
+                                <span class="toggle-icon" id="icon-BUIC_E8MediaStudies">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUIC_E8MediaStudies">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=78" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor of Studies in Media &amp; Communication Studies
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>136</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=80" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Television Broadcasting &amp; Digital Media
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>4</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUIC_E8ProjectManagementSupplyChainManagement')">
+                                Project Management &amp; Supply Chain Management
+                                <span class="toggle-icon" id="icon-BUIC_E8ProjectManagementSupplyChainManagement">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUIC_E8ProjectManagementSupplyChainManagement">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=23" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Supply Chain Management
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>135</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUIC_E8Psychology')">
+                                Psychology
+                                <span class="toggle-icon" id="icon-BUIC_E8Psychology">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUIC_E8Psychology">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=257" style="text-decoration: none; color: #0a1c44;">
+                                                            Advance Diploma in Clinical Psychology (ADCP)
+                                                        </a>
+                                                    </td>
+                                                    <td>1 Year</td>
+                                                    <td>30</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=56" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Psychology
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>134</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=225" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Psychology (Clinical Psychology)
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>134</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            </div>
+            <div class="department-card">
+                <div class="department-header" onclick="toggleAccordion('BUIC_H11')">
+                    Islamabad H-11 Campus
+                    <span class="toggle-icon" id="icon-BUIC_H11">+</span>
+                </div>
+                <div class="programs-container accordion-content" id="BUIC_H11">
+
+                    <div class="btn-group-responsive">
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5550&WebsiteID=1">How to apply</a>
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4663&WebsiteID=1">BUET / Admission Test Subjects</a>
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4664&WebsiteID=1">Test Exemption</a>
+                                    <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4666&WebsiteID=1">Fee Structure Undergraduate</a>
+                                    <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5038&WebsiteID=1">BUET Sample/Mock papers</a>
+                    </div>
+
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUIC_H11ComputerEngineering')">
+                                Computer Engineering
+                                <span class="toggle-icon" id="icon-BUIC_H11ComputerEngineering">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUIC_H11ComputerEngineering">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=39" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor of Computer Engineering (BCE)
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>140</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=246" style="text-decoration: none; color: #0a1c44;">
+                                                            Post Graduate Diploma in IC Design
+                                                        </a>
+                                                    </td>
+                                                    <td>1 Year</td>
+                                                    <td>18</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUIC_H11ComputerScience')">
+                                Computer Science
+                                <span class="toggle-icon" id="icon-BUIC_H11ComputerScience">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUIC_H11ComputerScience">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=183" style="text-decoration: none; color: #0a1c44;">
+                                                            Associate Degree - Computing
+                                                        </a>
+                                                    </td>
+                                                    <td>2 Years</td>
+                                                    <td>74</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=184" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Artificial Intelligence
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>136</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=181" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Computer Science
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>132</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=241" style="text-decoration: none; color: #0a1c44;">
+                                                            Post Graduate Diploma in Generative Artificial Intelligence
+                                                        </a>
+                                                    </td>
+                                                    <td>1 Year</td>
+                                                    <td>18</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUIC_H11EarthEnvironmentalSciences')">
+                                Earth &amp; Environmental Sciences
+                                <span class="toggle-icon" id="icon-BUIC_H11EarthEnvironmentalSciences">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUIC_H11EarthEnvironmentalSciences">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=50" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Environmental Science
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>138</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=53" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Geology
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>141</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=52" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Geophysics
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>141</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=182" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Remote Sensing &amp; GIS
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>137</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=250" style="text-decoration: none; color: #0a1c44;">
+                                                            Post Graduate Diploma in Applied Geospatial Technologies
+                                                        </a>
+                                                    </td>
+                                                    <td>1 Year</td>
+                                                    <td>18</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUIC_H11ElectricalEngineering')">
+                                Electrical Engineering
+                                <span class="toggle-icon" id="icon-BUIC_H11ElectricalEngineering">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUIC_H11ElectricalEngineering">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=33" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor of Electrical Engineering (BEE)
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>140</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=36" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Robotics and Intelligent Systems
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>137</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=248" style="text-decoration: none; color: #0a1c44;">
+                                                            Post Graduate Diploma in Electrical Power Systems
+                                                        </a>
+                                                    </td>
+                                                    <td>1 Year</td>
+                                                    <td>18</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUIC_H11Psychology')">
+                                Psychology
+                                <span class="toggle-icon" id="icon-BUIC_H11Psychology">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUIC_H11Psychology">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=258" style="text-decoration: none; color: #0a1c44;">
+                                                            Advance Diploma in Clinical Psychology (ADCP)
+                                                        </a>
+                                                    </td>
+                                                    <td>1 Year</td>
+                                                    <td>30</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=133" style="text-decoration: none; color: #0a1c44;">
+                                                            Advanced Diploma in Infant, Child and Adolescent Mental Health
+                                                        </a>
+                                                    </td>
+                                                    <td>1 Years</td>
+                                                    <td>24</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=179" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Psychology
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>134</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=226" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Psychology (Clinical Psychology)
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>134</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUIC_H11SoftwareEngineering')">
+                                Software Engineering
+                                <span class="toggle-icon" id="icon-BUIC_H11SoftwareEngineering">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUIC_H11SoftwareEngineering">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=37" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor of Software Engineering (BSE)
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>139</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=244" style="text-decoration: none; color: #0a1c44;">
+                                                            Post Graduate Diploma in DevOps
+                                                        </a>
+                                                    </td>
+                                                    <td>1 Year</td>
+                                                    <td>18</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            </div>
+            <div class="department-card">
+                <div class="department-header" onclick="toggleAccordion('BUKC')">
+                    Karachi Campus
+                    <span class="toggle-icon" id="icon-BUKC">+</span>
+                </div>
+                <div class="programs-container accordion-content" id="BUKC">
+
+                    <div class="btn-group-responsive">
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5550&WebsiteID=1">How to apply</a>
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4663&WebsiteID=1">BUET / Admission Test Subjects</a>
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4664&WebsiteID=1">Test Exemption</a>
+                                    <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4666&WebsiteID=1">Fee Structure Undergraduate</a>
+                                    <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5038&WebsiteID=1">BUET Sample/Mock papers</a>
+                    </div>
+
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUKCBusinessStudies')">
+                                Business Studies
+                                <span class="toggle-icon" id="icon-BUKCBusinessStudies">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUKCBusinessStudies">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=224" style="text-decoration: none; color: #0a1c44;">
+                                                            ADP Business Administration
+                                                        </a>
+                                                    </td>
+                                                    <td>2 Years</td>
+                                                    <td>72</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=28" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor in Business Administration
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>135</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUKCComputerEngineering')">
+                                Computer Engineering
+                                <span class="toggle-icon" id="icon-BUKCComputerEngineering">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUKCComputerEngineering">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=40" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor of Computer Engineering (BCE)
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>140</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=247" style="text-decoration: none; color: #0a1c44;">
+                                                            Post Graduate Diploma in IC Design
+                                                        </a>
+                                                    </td>
+                                                    <td>1 Year</td>
+                                                    <td>18</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUKCComputerScience')">
+                                Computer Science
+                                <span class="toggle-icon" id="icon-BUKCComputerScience">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUKCComputerScience">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=238" style="text-decoration: none; color: #0a1c44;">
+                                                            Associate Degree - Computing (Evening)
+                                                        </a>
+                                                    </td>
+                                                    <td>2 years</td>
+                                                    <td>74</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=45" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Artificial Intelligence
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>136</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=42" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Computer Science
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>132</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=47" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Information Technology
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>136</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=242" style="text-decoration: none; color: #0a1c44;">
+                                                            Post Graduate Diploma in Generative Artificial Intelligence
+                                                        </a>
+                                                    </td>
+                                                    <td>1 Year</td>
+                                                    <td>18</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUKCEarthEnvironmentalSciences')">
+                                Earth &amp; Environmental Sciences
+                                <span class="toggle-icon" id="icon-BUKCEarthEnvironmentalSciences">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUKCEarthEnvironmentalSciences">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=51" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Environmental Science
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>138</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=54" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Geosciences
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>135</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=55" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Remote Sensing &amp; GIS
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>137</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=251" style="text-decoration: none; color: #0a1c44;">
+                                                            Post Graduate Diploma in Applied Geospatial Technologies
+                                                        </a>
+                                                    </td>
+                                                    <td>1 Year</td>
+                                                    <td>18</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUKCElectricalEngineering')">
+                                Electrical Engineering
+                                <span class="toggle-icon" id="icon-BUKCElectricalEngineering">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUKCElectricalEngineering">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=35" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor of Electrical Engineering (BEE)
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>140</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=34" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Robotics and Intelligent Systems
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>137</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=249" style="text-decoration: none; color: #0a1c44;">
+                                                            Post Graduate Diploma in Electrical Power Systems
+                                                        </a>
+                                                    </td>
+                                                    <td>1 Year</td>
+                                                    <td>18</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUKCHumanitiesSocialSciences')">
+                                Humanities &amp; Social Sciences
+                                <span class="toggle-icon" id="icon-BUKCHumanitiesSocialSciences">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUKCHumanitiesSocialSciences">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=60" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor in Social Sciences
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>138</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=62" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor of Studies in English
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>136</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUKCIslamicStudies')">
+                                Islamic Studies
+                                <span class="toggle-icon" id="icon-BUKCIslamicStudies">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUKCIslamicStudies">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=82" style="text-decoration: none; color: #0a1c44;">
+                                                            BS (Islamic Studies)
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>4</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUKCManagementStudies')">
+                                Management Studies
+                                <span class="toggle-icon" id="icon-BUKCManagementStudies">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUKCManagementStudies">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=19" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Accounting and Finance
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>138</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=22" style="text-decoration: none; color: #0a1c44;">
+                                                            BS in Business Analytics
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>139</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=21" style="text-decoration: none; color: #0a1c44;">
+                                                            BS in Economics and Finance
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>144</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=24" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Supply Chain Management
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>135</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUKCMaritimeSciences')">
+                                Maritime Sciences
+                                <span class="toggle-icon" id="icon-BUKCMaritimeSciences">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUKCMaritimeSciences">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=70" style="text-decoration: none; color: #0a1c44;">
+                                                            BS (Coastal and Marine Sciences)
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>135</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=68" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Maritime Business and Management
+                                                        </a>
+                                                    </td>
+                                                    <td>2 Years</td>
+                                                    <td>78</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=69" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Maritime Business and Management
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>135</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUKCMediaStudies')">
+                                Media Studies
+                                <span class="toggle-icon" id="icon-BUKCMediaStudies">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUKCMediaStudies">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=79" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor of Studies in Media &amp; Communication Studies
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>136</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUKCSoftwareEngineering')">
+                                Software Engineering
+                                <span class="toggle-icon" id="icon-BUKCSoftwareEngineering">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUKCSoftwareEngineering">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=38" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor of Software Engineering (BSE)
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>139</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=245" style="text-decoration: none; color: #0a1c44;">
+                                                            Post Graduate Diploma in DevOps
+                                                        </a>
+                                                    </td>
+                                                    <td>1 Year</td>
+                                                    <td>18</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            </div>
+            <div class="department-card">
+                <div class="department-header" onclick="toggleAccordion('BUKC_IPP')">
+                    Institute of Professional Psychology Karachi Campus
+                    <span class="toggle-icon" id="icon-BUKC_IPP">+</span>
+                </div>
+                <div class="programs-container accordion-content" id="BUKC_IPP">
+
+                    <div class="btn-group-responsive">
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5550&WebsiteID=1">How to apply</a>
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4663&WebsiteID=1">BUET / Admission Test Subjects</a>
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4664&WebsiteID=1">Test Exemption</a>
+                                    <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4666&WebsiteID=1">Fee Structure Undergraduate</a>
+                                    <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5038&WebsiteID=1">BUET Sample/Mock papers</a>
+                    </div>
+
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BUKC_IPPIPP')">
+                                IPP
+                                <span class="toggle-icon" id="icon-BUKC_IPPIPP">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BUKC_IPPIPP">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=58" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Psychology
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>134</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=186" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Psychology (Clinical Psychology)
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>134</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            </div>
+            <div class="department-card">
+                <div class="department-header" onclick="toggleAccordion('BULC')">
+                    Lahore Campus
+                    <span class="toggle-icon" id="icon-BULC">+</span>
+                </div>
+                <div class="programs-container accordion-content" id="BULC">
+
+                    <div class="btn-group-responsive">
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5550&WebsiteID=1">How to apply</a>
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4663&WebsiteID=1">BUET / Admission Test Subjects</a>
+                        <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4664&WebsiteID=1">Test Exemption</a>
+                                    <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4666&WebsiteID=1">Fee Structure Undergraduate</a>
+                                    <a class="btn btn-primary" role="button" href="https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5038&WebsiteID=1">BUET Sample/Mock papers</a>
+                    </div>
+
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BULCDepartmentofComputerScience')">
+                                Department of Computer Science
+                                <span class="toggle-icon" id="icon-BULCDepartmentofComputerScience">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BULCDepartmentofComputerScience">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=49" style="text-decoration: none; color: #0a1c44;">
+                                                            Associate Degree - Computing
+                                                        </a>
+                                                    </td>
+                                                    <td>2 Years</td>
+                                                    <td>74</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=189" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Artificial Intelligence
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>136</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=43" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Computer Science
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>132</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=48" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Information Technology
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>136</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=243" style="text-decoration: none; color: #0a1c44;">
+                                                            Post Graduate Diploma in Generative Artificial Intelligence
+                                                        </a>
+                                                    </td>
+                                                    <td>1 Year</td>
+                                                    <td>18</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BULCDepartmentofManagementScience')">
+                                Department of Management Science
+                                <span class="toggle-icon" id="icon-BULCDepartmentofManagementScience">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BULCDepartmentofManagementScience">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=26" style="text-decoration: none; color: #0a1c44;">
+                                                            ADP Business Administration
+                                                        </a>
+                                                    </td>
+                                                    <td>2 Years</td>
+                                                    <td>72</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=30" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor in Business Administration
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>135</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=31" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor in Business Administration
+                                                        </a>
+                                                    </td>
+                                                    <td>2 Years</td>
+                                                    <td>76</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=32" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor in Business and Information Technology
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>140</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=177" style="text-decoration: none; color: #0a1c44;">
+                                                            Bachelor of Studies in English
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>136</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=232" style="text-decoration: none; color: #0a1c44;">
+                                                            BS in Business Analytics
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>139</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-title" style="cursor:pointer;" onclick="toggleAccordion('BULCDepartmentofProfessionalPsychology')">
+                                Department of Professional Psychology
+                                <span class="toggle-icon" id="icon-BULCDepartmentofProfessionalPsychology">+</span>
+                            </div>
+                            <div class="programs-container accordion-content" id="BULCDepartmentofProfessionalPsychology">
+                                <div class="table-responsive">
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Program Title</th>
+                                                <th>Duration</th>
+                                                <th>Credit Hours</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=259" style="text-decoration: none; color: #0a1c44;">
+                                                            Advance Diploma in Clinical Psychology (ADCP)
+                                                        </a>
+                                                    </td>
+                                                    <td>1 Year</td>
+                                                    <td>30</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=59" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Psychology
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>134</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <a href="/Home/AcademicRoadmapDetails?roadmapId=227" style="text-decoration: none; color: #0a1c44;">
+                                                            BS Psychology (Clinical Psychology)
+                                                        </a>
+                                                    </td>
+                                                    <td>4 Years</td>
+                                                    <td>134</td>
+                                                </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            </div>
+
+    </div>
+</div>
+
+
+    </div>
+    <div class="content_container">
+        <div class="container-fluid footer_page" style="font-family: Poppins, sans-serif">
+            <div class="footer_col1">
+                <div class="links_box_1">
+                    <h2>Bahria University</h2>
+                    <ul class="links_list">
+                                                <li><a href="/Home/Faculty">Faculty Profiles</a></li>
+                        <li><a href="https://heyzine.com/flip-book/2aca274716.html">BU Flagship Magazine - <span>PRODIGY</span></a></li>
+                        <li><a href="https://heyzine.com/flip-book/588bc9a8a6.html">BU Official Newsletter - <span>BUGLE</span></a></li>
+                    </ul>
+                </div>
+                <div class="links_box_2">
+                    <h2 class="small">Expansion &amp; Procurement</h2>
+                    <ul class="links_list">
+                    </ul>
+                </div>
+            </div>
+            <div class="footer_col2">
+                <img src="/Content/images/main/footer/footer_logo.jpg" />
+            </div>
+            <div class="footer_col3">
+                <h2>BU Documentary</h2>
+                <iframe src="https://www.youtube.com/embed/5klgw3YbBVw"
+                        frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                </iframe>
+                <div class="social-icons mt-5">
+                    <a href="https://www.facebook.com/officialBU" class="facebook" target="_blank">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/bahriauniversityofficial" class="instagram" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/school/bahria-university" class="linkedin" target="_blank">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://www.youtube.com/channel/UC30OHoxLmwe4XyTVod84Jrg" class="youtube" target="_blank">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer_col4">
+                <h2>Locations</h2>
+                <div>
+                    <div class="address_item">
+                        <p class="address_title">Head Office</p>
+                        <p class="address_detail">Shangrila Road, Sector E-8, Islamabad, Ph: +92-51-9260002</p>
+                    </div>
+                    <div class="address_item">
+                        <p class="address_title">E-8, Islamabad Campus</p>
+                        <p class="address_detail">Shangrila Road, Sector E-8, Islamabad, Ph: +92-51-9260002</p>
+                    </div>
+                    <div class="address_item">
+                        <p class="address_title">H-11, Islamabad Campus</p>
+                        <p class="address_detail">Plot 83, H-11/4, Islamabad, Ph: 051-9259500, 051-9259493</p>
+                    </div>
+                    <div class="address_item">
+                        <p class="address_title">Lahore Campus</p>
+                        <p class="address_detail">47-C, Civic Center, Johar Town Lahore, Ph: 042-99233404</p>
+                    </div>
+                    <div class="address_item">
+                        <p class="address_title">Karachi Campus</p>
+                        <p class="address_detail">13 National Stadium Road, Karachi, Ph: 021 99240002-6</p>
+                    </div>
+                    <div class="address_item">
+                        <p class="address_title">Institute of Professional Psychology, Karachi</p>
+                        <p class="address_detail">13 National Stadium Road, Karachi, Ph: +92-21-111-111-028</p>
+                    </div>
+                    <div class="address_item">
+                        <p class="address_title">Health Sciences Campus, Karachi</p>
+                        <p class="address_detail">Adjacent to PNS Shifa, Sailor Street, DHA Phase 2, Karachi Ph: +92-21-35319491-6</p>
+                    </div>
+                    <div class="address_item">
+                        <p class="address_title">Health Sciences Campus, Islamabad</p>
+                        <p class="address_detail">Naval Anchorage, Islamabad Phone: +92-51-8855240</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer_last">
+            <p class="footer_last_col1">Copyright &copy; 2026 Bahria University Islamabad</p>
+            <p class="footer_last_col2">
+                UAN: 111-111-028
+            </p>
+        </div>
+    </div>
+    <script src="/bundles/jquery?v=jyist1l_9DURXrnqT9ML2zNlKggLN8u_zVumH4lRjME1"></script>
+
+    <script src="/bundles/bootstrap?v=Be_tdE20qd9VsyWojY-2WqevI35808dBXSTNG9iF1n41"></script>
+
+    <script src="/flickityjs?v=wkRFF5Kwy--4SGh3byAqp7t-3twC_HEMvCutWhWNtXA1"></script>
+
+    
+    <script>
+        function toggleAccordion(id) {
+            var content = document.getElementById(id);
+            var icon = document.getElementById('icon-' + id);
+            if (content.style.display === "none" || content.style.display === "") {
+                content.style.display = "block";
+                if (icon) icon.innerHTML = "−";
+                content.parentElement.querySelector('.department-header, .program-title').classList.add('toggle-open');
+            } else {
+                content.style.display = "none";
+                if (icon) icon.innerHTML = "+";
+                content.parentElement.querySelector('.department-header, .program-title').classList.remove('toggle-open');
+            }
+        }
+    </script>
+
+    <script src="https://cdn.datatables.net/v/dt/dt-2.2.1/datatables.min.js"></script>
+    <script>
+
+        $(document).ready(function () {
+
+            var exampleDataTable = $('.tbl-datatables').DataTable({
+                order: [],
+                columnDefs: [
+                    { orderable: false, targets: 0 },   // Name
+                    { orderable: false, targets: -1 },  // Research Areas
+                    { orderable: false, targets: -2 },  // Designation
+                    { orderable: false, targets: -3 }   // Department
+                ],
+
+                initComplete: function () {
+                    this.api().columns().every(function (index) {
+
+                        if (index == 1 || index == 2) {
+                            var column = this;
+                            var dropdownLabel = "Select Campus";
+                            if (index == 2) {
+                                dropdownLabel = "Select Department";
+                            }
+                            var select = $('<select class="form-control"><option value="">' + dropdownLabel + '</option></select>')
+                                .appendTo($(column.header()).empty())
+                                .on('change', function () {
+                                    var val = $.fn.dataTable.util.escapeRegex(
+                                        $(this).val()
+                                    );
+
+                                    column
+                                        .search(val ? '^' + val + '$' : '', true, false)
+                                        .draw();
+                                });
+
+                            column.data().unique().sort().each(function (d, j) {
+                                select.append('<option value="' + d + '">' + d + '</option>');
+                            });
+                            var sort = '<span class="dt-column-order" role="button" tabindex="0"></span>';
+                            column.data().unique().sort().each(function (d, j) {
+                                sort
+                            });
+                        }
+                    });
+                }
+            });
+        });
+        document.addEventListener('DOMContentLoaded', function () {
+            const hamburger = document.querySelector('.homepage .mainmenucontainer .hamburger-campus');
+            const mainMenu = document.querySelector('.homepage .mainmenucontainer');
+
+            if (hamburger && mainMenu) {
+                hamburger.addEventListener('click', () => {
+                    mainMenu.classList.toggle('active');
+                    const expanded = hamburger.getAttribute('aria-expanded') === 'true';
+                    hamburger.setAttribute('aria-expanded', !expanded);
+                });
+            }
+        });
+    </script>
+</body>
+</html>

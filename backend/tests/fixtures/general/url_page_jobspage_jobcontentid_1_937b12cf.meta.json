@@ -1,0 +1,12 @@
+{
+  "canonical_key": "url:/page/jobspage?jobcontentid=1",
+  "url": "https://www.bahria.edu.pk/page/JobsPage?websiteId=1&jobContentId=1",
+  "final_url": "https://www.bahria.edu.pk/page/JobsPage?websiteId=1&jobContentId=1",
+  "content_type": "text/html",
+  "today": "2026-09-28",
+  "page_type": "general",
+  "terms": [],
+  "raw_file": "url_page_jobspage_jobcontentid_1_937b12cf.html",
+  "generated_by_run": "20260928-165136",
+  "review": "Check these rows by hand. When correct, rename this file to url_page_jobspage_jobcontentid_1_937b12cf.expected.json so pytest guards it."
+}

@@ -1,0 +1,17 @@
+# Settings with real passwords (use .env.example as the template)
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Run outputs (never committed)
+backend/out/
+reports/
+exports/
+logs/
+backend/reports/
+backend/exports/
+backend/logs/

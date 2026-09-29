@@ -1,0 +1,8 @@
+# Code and docs: stored and checked out with LF line endings.
+* text=auto eol=lf
+
+# Saved BU pages, PDFs and images are test evidence: keep their bytes exactly as downloaded.
+backend/tests/fixtures/** -text
+*.pdf binary
+*.png binary
+*.jpg binary
