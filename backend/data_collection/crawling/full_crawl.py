@@ -560,7 +560,9 @@ class FullCrawl:
             return
         version = version_number(pr)
         fp = pr.doc["extraction"]["content_hash"]
-        duplicate_of = None if pii else self.db.same_content_page(fp, key)
+        has_content = any(b.get("type") != "nav" for b in pr.doc.get("blocks") or [])
+        # "exactly the same main content" only counts when there is content (two empty scans are not duplicates)
+        duplicate_of = None if pii or not has_content else self.db.same_content_page(fp, key)
         title, page_type = pr.doc.get("title"), cl.page_type if cl else None
         page = self._page_row(key, ident, item, title=title, page_type=page_type, needs_js=needs_js, pii_blocked=pii,
                               content_type=fr.content_type, size_bytes=size, content_hash=fp,
