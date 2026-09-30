@@ -72,11 +72,16 @@ def export(db, out_root: Path = Path("exports"), today: date | None = None) -> P
         if p["version"] is not None and not p["duplicate_of"]:
             folder.mkdir(parents=True, exist_ok=True)
             doc = p["extracted_document"]
-            if doc and "extraction" in doc and "text_source" not in doc["extraction"]:
-                doc = {**doc, "extraction": {"text_source": "", "ocr": False, **doc["extraction"]}}
-            (folder / "extracted.md").write_text(extracted_md(doc) if doc and doc.get("blocks") is not None
-                                                 else f"# {p['title'] or p['key']}\n\nNo extracted document "
-                                                      f"({p['fetch_outcome']}).\n", encoding="utf-8")
+            if doc:
+                # personal-data pages and images keep a reduced document: fill the fields extracted.md shows
+                doc = {"language": None, "warnings": [], **doc,
+                       "source": {"url": p["found_via_url"], "final_url": p["final_url"], **(doc.get("source") or {})},
+                       "extraction": {"method": "", "text_source": "", "ocr": False, **(doc.get("extraction") or {})}}
+            text = extracted_md(doc) if doc and doc.get("blocks") is not None \
+                else f"# {p['title'] or p['key']}\n\nNo extracted document ({p['fetch_outcome']}).\n"
+            if doc and doc.get("pii_blocked"):
+                text += "\n" + doc.get("note", "Personal data: only the title, link and fingerprint are kept.") + "\n"
+            (folder / "extracted.md").write_text(text, encoding="utf-8")
             (folder / "facts.json").write_text(_dump({"parser_note": p["parser_note"], **(p["parse_summary"] or {}),
                                                       "facts": facts.get((p["key"], p["version"]), {})}), encoding="utf-8")
             (folder / "validation.json").write_text(_dump(p["validation"] or {"note": "not validated (no extracted document)"}),
