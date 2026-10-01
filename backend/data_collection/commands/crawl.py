@@ -91,7 +91,7 @@ def main(argv: Optional[list[str]] = None) -> int:
         return 130
     if not args.no_report:
         from ..crawl_report.write_report import write_crawl_report
-        folder = write_crawl_report(db, files, run_id)
+        folder = write_crawl_report(db, run_id)
         log.write(f"crawl report: {(folder / 'crawl-report.html').resolve()}")
     return 0
 

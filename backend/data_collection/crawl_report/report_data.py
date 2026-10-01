@@ -1,159 +1,245 @@
-"""Everything the crawl report shows, gathered from PostgreSQL (and MinIO usage) for one run.
+"""Everything the crawl report shows, gathered from PostgreSQL for one run.
 
-Sections (owner's list, minus the dropped quarantine section):
-1 summary · 2 coverage · 3 key pages checklist · 4 not fetched, by reason · 5 errors ·
-6 validation flags · 7 how each page was found · 8 problems and suggestions
+The report answers, in plain words: which links did the crawl visit, and was each one parsed (facts
+read out into tables) or not, and if not, why. Sections: 1 summary · 2 facts collected ·
+3 every link visited.
 """
 from __future__ import annotations
 
-import statistics
-from collections import Counter, defaultdict
+from collections import Counter
 from typing import Optional
 
 from data_collection.crawling.page_keys import normalise_url
 
-NOT_FETCHED_REASONS = {
-    "external": "external website", "blocked": "blocked (portal, logins, webmail, heyzine, social media, YouTube)",
-    "blocked_scheme": "not a web link (mailto:, tel:, javascript:)", "login_link": "login / logout link",
-    "other_subdomain": "other *.bahria.edu.pk subdomain", "video_or_audio": "video / audio",
-    "depth_limit": "deeper than the depth limit", "robots": "disallowed by robots.txt",
-    "trap:pattern_over_limit": "trap: URL pattern over 2,000 URLs", "trap:repeating_path": "trap: repeating path",
-    "trap:url_too_long": "trap: URL too long", "invalid": "invalid URL",
-    "not_followed_single_page": "single-page re-crawl (links recorded, not followed)",
+# Every visited link gets one of these, in this order in the report:
+# (short answer to "Parsed?", filter label, what it means)
+STATUSES = {
+    "parsed": ("Yes", "Parsed", "Facts were read out of the page into tables (fees, dates, programmes, people, contacts)."),
+    "parsed_nothing_found": ("Yes, but empty", "Parsed, nothing found",
+                             "The page looked like a fee, contact or faculty page, so a parser ran, but it found no rows."),
+    "text_only": ("No", "Text saved only",
+                  "The text was saved, but there is no parser for this kind of page (news, general information, policies)."),
+    "personal_data": ("No", "Personal data",
+                      "The page lists personal data (e.g. enrolment numbers or merit lists). Only its title and link were kept."),
+    "duplicate": ("No", "Duplicate", "Exactly the same content as another page, so it was not read again."),
+    "same_page": ("No", "Same page, other link", "This link leads to a page already visited through another link."),
+    "not_downloaded": ("No", "Not downloaded",
+                       "Skipped on purpose: it redirects to a site the crawl does not visit, is too big, is video or "
+                       "audio, or is a file type that cannot be read yet."),
+    "failed": ("Failed", "Failed", "The page could not be downloaded."),
 }
-FACT_TABLES = ["fee_row", "allied_charge", "calendar_event", "offering", "eligibility_rule", "faculty_member", "contact"]
+
+NOT_FOLLOWED_REASONS = {
+    "blocked_scheme": "email, phone and script links", "other_subdomain": "other *.bahria.edu.pk sites",
+    "external": "external websites", "blocked": "portals, logins, social media and YouTube",
+    "login_link": "login / logout links", "video_or_audio": "video or audio", "depth_limit": "too many clicks deep",
+    "robots": "disallowed by robots.txt", "trap:pattern_over_limit": "endless URL patterns (traps)",
+    "trap:repeating_path": "repeating paths (traps)", "trap:url_too_long": "URLs too long (traps)",
+    "invalid": "invalid URLs", "not_followed_single_page": "not followed (single-page re-crawl)",
+}
+
+PAGE_KINDS = {
+    "general": "General", "fee_structure": "Fee structure", "academic_calendar": "Academic calendar",
+    "admission_plan": "Admission plan", "scholarship": "Scholarship", "merit_list": "Merit list",
+    "faculty_directory": "Faculty directory", "programme_detail": "Programme details",
+    "programme_catalogue": "Programme list", "contact": "Contacts", "news_event": "News / event",
+    "policy_document": "Policy", "image": "Image",
+}
+
+PARSER_NAMES = {"fees": "fee", "calendar": "academic calendar", "admission_plan": "admission plan",
+                "programmes": "programme", "programme_detail": "programme details", "faculty": "faculty",
+                "contacts": "contacts"}
+
+# fact kind -> (one, many)
+FACT_NAMES = {
+    "fee_row": ("fee row", "fee rows"), "charge_row": ("other charge (fines, service fees)", "other charges (fines, service fees)"),
+    "calendar_row": ("academic calendar event", "academic calendar events"),
+    "admission_plan_row": ("admission plan row", "admission plan rows"), "programme_row": ("programme", "programmes"),
+    "faculty_row": ("faculty member", "faculty members"), "contact_row": ("contact", "contacts"),
+}
+
+FAILURE_TEXT = {
+    "404": "Page not found (404)", "410": "Page removed (410)", "5xx": "Server error", "timeout": "No answer (timed out)",
+    "connection": "Could not connect", "too many redirects": "Too many redirects",
+    "redirected outside the crawl": "Redirects to a site the crawl does not visit",
+    "no page recorded": "No page was saved (reason not recorded)",
+}
+
+# Page checks shown as a note in plain words; None = not shown (publishing is out of scope, and the
+# layout and JavaScript checks are about extraction internals, not about what was read)
+_CHECK_NOTES = {
+    "First version of a new critical page": None,
+    "Page does not need JavaScript": None,
+    "Main content from the template rule (not the fallback)": None,
+    "OCR text: numbers need human approval": "Scanned document: text read by OCR, numbers may be wrong",
+}
+_FALLBACK_ON_IMPORTANT_PAGE = "Unusual layout on an important page: check that the right text was read"
 
 
-def _kind(ct: Optional[str]) -> str:
+def fact_count(kind: str, n: int) -> str:
+    one, many = FACT_NAMES.get(kind, (kind.removesuffix("_row").replace("_", " "),) * 2)
+    return f"{n:,} {one if n == 1 else many}"
+
+
+def file_type(ct: Optional[str]) -> str:
     ct = (ct or "").lower()
-    for k, name in (("pdf", "PDF"), ("image/", "image"), ("json", "JSON (data URL)"), ("wordprocessing", "Word (.docx)"),
-                    ("msword", "Word (.doc)"), ("spreadsheet", "Excel (.xlsx)"), ("ms-excel", "Excel (.xls)"),
-                    ("presentation", "PowerPoint (.pptx)"), ("powerpoint", "PowerPoint (.ppt)"), ("html", "HTML")):
+    for k, name in (("pdf", "PDF"), ("image/", "Image"), ("json", "Data (JSON)"), ("wordprocessing", "Word"),
+                    ("msword", "Word"), ("spreadsheet", "Excel"), ("ms-excel", "Excel"), ("presentation", "PowerPoint"),
+                    ("powerpoint", "PowerPoint"), ("html", "Web page")):
         if k in ct:
             return name
-    return ct.split(";")[0] or "unknown"
+    return ct.split(";")[0] or "—"
 
 
-def gather(db, files, run_id: int) -> dict:
+def type_label(content_type: Optional[str], page_type: Optional[str]) -> str:
+    """'PDF · Fee structure'; just 'Image' for an image."""
+    parts = [file_type(content_type)]
+    kind = PAGE_KINDS.get(page_type)
+    if kind and kind not in parts:
+        parts.append(kind)
+    return " · ".join(parts)
+
+
+def page_status(page: dict) -> tuple[str, str]:
+    """(status, what happened in plain words) for one stored page. `page` holds the page row plus its
+    latest version's parse_summary, parser_note and pii_reasons."""
+    outcome = page.get("fetch_outcome") or "ok"
+    if outcome.startswith("skipped:"):
+        why = {"over_50mb": "file over 50 MB", "video_or_audio": "video or audio"}.get(outcome[8:], outcome[8:])
+        return "not_downloaded", f"Not downloaded: {why}"
+    if outcome.startswith("type_not_supported"):
+        return "not_downloaded", "Saved, but this file type cannot be read yet"
+    if page.get("duplicate_of"):
+        return "duplicate", "Same content as"
+    if page.get("pii_blocked"):
+        why = "; ".join(page.get("pii_reasons") or []) or "personal data"
+        return "personal_data", f"Personal data ({why}): only the title and link were kept"
+    summary = page.get("parse_summary") or {}
+    if summary.get("parser"):
+        kinds = summary.get("fact_kinds") or {}
+        found = [fact_count(k, n) for k, n in kinds.items() if n]
+        if found:
+            return "parsed", ", ".join(found)
+        return "parsed_nothing_found", f"The {PARSER_NAMES.get(summary['parser'], summary['parser'])} parser ran but found nothing"
+    if page.get("page_type") == "image":
+        image_status = (page.get("parser_note") or "").rsplit(": ", 1)[-1]
+        return "text_only", {"ocr": "Image inside a page; its text was read (OCR)",
+                             "no_text_found_skipped": "Image inside a page; no text in it"}.get(
+            image_status, f"Image inside a page; not read ({image_status or 'unknown'})")
+    kind = PAGE_KINDS.get(page.get("page_type"), (page.get("page_type") or "this kind of").replace("_", " "))
+    return "text_only", f"Text saved; no parser for {kind.lower()} pages"
+
+
+def page_notes(page: dict, status: str) -> list[str]:
+    """Warnings worth reading: failed page checks and anything that could not be read."""
+    notes = []
+    for r in ((page.get("validation") or {}).get("page_reasons") or []):
+        check = r.get("check")
+        if r.get("outcome") == "PASS":
+            continue
+        if check == "Main content from the template rule (not the fallback)" and r.get("outcome") == "QUARANTINE":
+            notes.append(_FALLBACK_ON_IMPORTANT_PAGE)
+            continue
+        if check in _CHECK_NOTES:
+            if _CHECK_NOTES[check]:
+                notes.append(_CHECK_NOTES[check])
+            continue
+        detail = (r.get("detail") or check or "").split(" — ")[0]
+        if detail.startswith("empty_page:") and status == "parsed_nothing_found":
+            continue
+        notes.append(detail.split(": ", 1)[1] if detail.startswith("empty_page:") else detail)
+    for n in page.get("not_tested") or []:
+        if n.startswith("ocrmypdf_failed"):
+            notes.append("Scanned PDF: its text could not be read (OCR failed)")
+        else:
+            notes.append("Not fully read: " + n.splitlines()[0].split(" (")[0].removeprefix("not tested: "))
+    return notes
+
+
+def gather(db, run_id: int) -> dict:
     run = db.get_run(run_id)
     if run is None:
         raise SystemExit(f"No crawl run {run_id}.")
-    R = {"run": run}
-    q, one = db.q, db.one
+    q = db.q
+    R = {"run": run, "duration": (run["ended_at"] - run["started_at"]) if run["ended_at"] else None}
 
-    # --- 1 summary -----------------------------------------------------------------------
-    times = [r["elapsed_ms"] for r in q("SELECT elapsed_ms FROM fetch_log WHERE crawl_run_id = %s AND method = 'http' "
-                                        "AND elapsed_ms IS NOT NULL AND status_code < 400", (run_id,))]
-    req = one("SELECT count(*) AS n, coalesce(sum(bytes), 0) AS b, "
-              "count(*) FILTER (WHERE method = 'http') AS http, count(*) FILTER (WHERE method = 'playwright') AS pw "
-              "FROM fetch_log WHERE crawl_run_id = %s", (run_id,))
-    R["requests"] = {"total": req["n"], "http": req["http"], "playwright": req["pw"], "bytes": int(req["b"]),
-                     "avg_ms": round(statistics.mean(times)) if times else None,
-                     "median_ms": round(statistics.median(times)) if times else None}
-    R["duration"] = (run["ended_at"] - run["started_at"]) if run["ended_at"] else None
-    R["repeat_downloads"] = q("SELECT url, count(*) AS n FROM fetch_log WHERE crawl_run_id = %s AND method = 'http' "
-                              "AND status_code = 200 GROUP BY url HAVING count(*) > 1 ORDER BY count(*) DESC", (run_id,))
-    R["tables"] = db.table_counts()
-    try:
-        R["minio"] = files.usage()
-    except Exception as e:  # noqa: BLE001
-        R["minio"] = {"error": str(e)}
+    # the exact URL as requested (original spelling) and when, by normalised URL
+    fetched: dict[str, tuple[str, object]] = {}
+    for r in q("SELECT url, min(fetched_at) AS at FROM fetch_log WHERE crawl_run_id = %s AND method = 'http' "
+               "GROUP BY url ORDER BY 2", (run_id,)):
+        fetched.setdefault(normalise_url(r["url"]) or r["url"], (r["url"], r["at"]))
 
-    # --- 2 coverage ------------------------------------------------------------------------
-    pages = q("SELECT p.*, v.extraction_method, v.validation_outcome, v.rendered_location, v.javascript, "
-              "v.version_record->>'layout' AS layout, v.final_url, v.requested_url, v.warnings, v.not_tested "
+    pages = q("SELECT p.key, p.title, p.page_type, p.content_type, p.fetch_outcome, p.pii_blocked, p.duplicate_of, "
+              "p.found_via_url, p.last_checked, v.requested_url, v.final_url, v.fetched_at, v.parse_summary, "
+              "v.parser_note, v.validation, v.not_tested, v.classification->'pii_reasons' AS pii_reasons "
               "FROM page p LEFT JOIN page_version v ON v.page_key = p.key AND v.is_latest "
               "WHERE p.last_seen_in_sweep = %s", (run_id,))
-    R["pages"] = pages
-    R["by_website"] = Counter(p["website"] for p in pages)
-    R["by_type"] = Counter(p["page_type"] or "(not classified)" for p in pages if not p["duplicate_of"])
-    R["by_status"] = Counter(p["status"] for p in pages)
-    R["by_outcome"] = Counter((p["fetch_outcome"] or "ok").split(" ")[0] for p in pages)
-    R["by_section"] = Counter(f"{p['website']}/{p['section']}" for p in pages)
-    R["files_by_type"] = Counter(_kind(p["content_type"]) for p in pages)
-    R["js_pages"] = [p for p in pages if p["needs_js"] or p["rendered_location"]]
-    fallback = defaultdict(list)
+    by_key = {p["key"]: p for p in pages}
+    others = {p["duplicate_of"] for p in pages if p["duplicate_of"]} - set(by_key)
+    for p in q("SELECT p.key, p.found_via_url, v.requested_url, v.final_url FROM page p LEFT JOIN page_version v "
+               "ON v.page_key = p.key AND v.is_latest WHERE p.key = ANY(%s)", (list(others),)) if others else []:
+        by_key[p["key"]] = p
+
+    def url_of(p: dict) -> str:
+        return p.get("requested_url") or p.get("found_via_url") or p["key"]
+
+    def when(url: str, fallback=None):
+        return fetched.get(normalise_url(url) or url, (None, fallback))[1]
+
+    links = []
     for p in pages:
-        if (p["extraction_method"] or "").startswith("fallback"):
-            fallback[p["layout"] or "(unknown)"].append(p)
-    R["fallback_by_layout"] = sorted(fallback.items(), key=lambda kv: -len(kv[1]))
-    R["redirects_new_id"] = q("SELECT message, url, page_key, details FROM alert WHERE crawl_run_id = %s "
-                              "AND kind = 'redirect_to_different_page' ORDER BY id", (run_id,))
-    R["duplicates"] = [p for p in pages if p["duplicate_of"]]
-    R["pii_pages"] = [p for p in pages if p["pii_blocked"]]
-    R["alias_urls"] = one("SELECT count(*) AS n FROM page_url WHERE last_seen_in_sweep = %s AND how IN ('requested', 'redirect') "
-                          "AND url <> ALL(SELECT u2.url FROM page_url u2 WHERE u2.how = 'final')", (run_id,))["n"]
+        status, result = page_status(p)
+        url = url_of(p)
+        final = p.get("final_url")
+        row = {"key": p["key"], "url": url,
+               "final_url": final if final and normalise_url(final) != normalise_url(url) else None,
+               "title": p["title"], "status": status, "result": result, "result_link": None,
+               "type": type_label(p["content_type"], p["page_type"]), "notes": page_notes(p, status),
+               "at": when(url, p.get("fetched_at") or p.get("last_checked"))}
+        if status == "duplicate":
+            other = by_key.get(p["duplicate_of"])
+            row["result_link"] = (other.get("final_url") or url_of(other)) if other else p["duplicate_of"]
+        links.append(row)
 
-    # --- 3 key pages -----------------------------------------------------------------------------
-    R["key_pages"] = key_pages(db, run_id, pages)
+    # links that led to a page already visited through another link
+    for r in q("SELECT u.url, u.page_key FROM page_url u WHERE u.how = 'requested' AND u.last_seen_in_sweep = %s",
+               (run_id,)):
+        p = by_key.get(r["page_key"])
+        if p is None or normalise_url(url_of(p)) == r["url"]:
+            continue
+        raw, at = fetched.get(r["url"], (r["url"], None))
+        links.append({"key": None, "url": raw, "final_url": None, "title": p["title"], "status": "same_page",
+                      "result": "Leads to the same page as", "result_link": p.get("final_url") or url_of(p),
+                      "type": file_type(p["content_type"]), "notes": [], "at": at})
 
-    # --- 4 not fetched ----------------------------------------------------------------------------
-    rows = q("SELECT decision, to_url, min(anchor_text) AS anchor, min(from_page_key) AS from_key, count(*) AS n "
-             "FROM link WHERE last_seen_in_sweep = %s AND decision <> 'follow' GROUP BY decision, to_url", (run_id,))
-    nf = defaultdict(lambda: {"urls": 0, "links": 0, "examples": []})
-    subdomains = Counter()
-    external_hosts = Counter()
-    for r in rows:
-        d = nf[r["decision"]]
-        d["urls"] += 1
-        d["links"] += r["n"]
-        if len(d["examples"]) < 8:
-            d["examples"].append(r)
-        from urllib.parse import urlsplit
-        host = (urlsplit(r["to_url"]).hostname or "") if "://" in r["to_url"] else ""
-        if r["decision"] == "other_subdomain":
-            subdomains[host] += 1
-        if r["decision"] == "external":
-            external_hosts[host] += 1
-    for outcome, label in (("skipped:over_50mb", "too big (over 50 MB)"), ("skipped:video_or_audio", "video / audio"),
-                           ("type_not_supported_yet", "file type not supported yet")):
-        hit = [p for p in pages if (p["fetch_outcome"] or "").startswith(outcome)]
-        if hit:
-            key = {"skipped:over_50mb": "too_big", "skipped:video_or_audio": "video_or_audio_found",
-                   "type_not_supported_yet": "unsupported_type"}[outcome]
-            nf[key] = {"urls": len(hit), "links": len(hit), "label": label,
-                       "examples": [{"to_url": p["found_via_url"] or p["key"], "anchor": p["title"],
-                                     "from_key": p["found_from_key"], "size": p["size_bytes"]} for p in hit[:8]]}
-    R["not_fetched"] = dict(nf)
-    R["subdomains"] = subdomains.most_common()
-    R["external_hosts"] = external_hosts.most_common(30)
+    for kind, lst in errors_of_run(db, run_id).items():
+        for e in lst:
+            links.append({"key": None, "url": e["url"], "final_url": None, "title": e["link_text"],
+                          "status": "not_downloaded" if kind == "redirected outside the crawl" else "failed",
+                          "result": e.get("message") or FAILURE_TEXT.get(kind, f"Error: {kind}"), "result_link": None,
+                          "type": "", "notes": [], "at": when(e["url"])})
 
-    # --- 5 errors -----------------------------------------------------------------------------------
-    R["errors"] = errors_of_run(db, run_id)
-    R["processing_errors"] = q("SELECT message, url, details->>'traceback' AS tb FROM alert WHERE crawl_run_id = %s "
-                               "AND kind = 'page_processing_error' ORDER BY id", (run_id,))
+    links.sort(key=lambda l: (l["at"] is None, l["at"] or 0, l["url"]))
+    for i, l in enumerate(links, 1):
+        l["n"] = i
+    R["links"] = links
+    R["counts"] = Counter(l["status"] for l in links)
 
-    # --- 6 validation flags ------------------------------------------------------------------------
-    flags = []
-    for t in FACT_TABLES:
-        flags += q(f"SELECT '{t}' AS table_name, r AS reason, count(*) AS n, min(f.page_key) AS example "
-                   f"FROM {t} f JOIN page_version v ON v.page_key = f.page_key AND v.version = f.page_version "
-                   f"CROSS JOIN LATERAL unnest(f.validation_reasons) r "
-                   f"WHERE v.crawl_run_id = %s GROUP BY r ORDER BY count(*) DESC", (run_id,))
-    R["row_flags"] = flags
-    R["row_outcomes"] = {t: q(f"SELECT f.validation_outcome AS outcome, count(*) AS n FROM {t} f JOIN page_version v "
-                              f"ON v.page_key = f.page_key AND v.version = f.page_version WHERE v.crawl_run_id = %s "
-                              f"GROUP BY 1", (run_id,)) for t in FACT_TABLES}
-    R["page_outcomes"] = Counter(p["validation_outcome"] or "(not validated)" for p in pages if not p["duplicate_of"])
-    page_checks = Counter()
-    for r in q("SELECT page_key, validation->'page_reasons' AS reasons FROM page_version WHERE crawl_run_id = %s "
-               "AND validation IS NOT NULL", (run_id,)):
-        for x in r["reasons"] or []:
-            page_checks[(x["check"], x["outcome"])] += 1
-    R["page_checks"] = page_checks.most_common()
+    # facts: what the parsers read out, and from which pages
+    facts: dict[str, dict] = {}
+    for l in links:
+        if l["status"] != "parsed":
+            continue
+        for kind, n in ((by_key[l["key"]].get("parse_summary") or {}).get("fact_kinds") or {}).items():
+            if n:
+                f = facts.setdefault(kind, {"kind": kind, "n": 0, "pages": []})
+                f["n"] += n
+                f["pages"].append({"title": l["title"], "url": l["url"], "n": n})
+    R["facts"] = sorted(facts.values(), key=lambda f: -f["n"])
 
-    # --- 7 how was this found --------------------------------------------------------------------------
-    by_key = {p["key"]: p for p in q("SELECT key, found_from_key, found_via_url, found_via_source, depth, title "
-                                     "FROM page")}
-    R["chains"] = {p["key"]: chain(by_key, p["key"]) for p in pages}
-
-    # --- alerts ------------------------------------------------------------------------------------------
-    R["alerts"] = q("SELECT kind, severity, count(*) AS n, min(message) AS example FROM alert WHERE crawl_run_id = %s "
-                    "GROUP BY kind, severity ORDER BY CASE severity WHEN 'critical' THEN 0 WHEN 'warning' THEN 1 ELSE 2 END, "
-                    "count(*) DESC", (run_id,))
-    R["not_tested"] = Counter(n.split(" (")[0].split(":")[0] + ": " + n.split(":", 1)[1].split("(")[0].strip()
-                              if ":" in n else n for p in pages for n in (p["not_tested"] or []))
-    R["problems"] = problems(R)
+    R["not_followed"] = [(NOT_FOLLOWED_REASONS.get(r["decision"], r["decision"].replace("_", " ")), r["n"]) for r in q(
+        "SELECT decision, count(DISTINCT to_url) AS n FROM link WHERE last_seen_in_sweep = %s AND decision <> 'follow' "
+        "GROUP BY decision ORDER BY 2 DESC", (run_id,))]
     return R
 
 
@@ -168,8 +254,9 @@ def _error_kind(status, error: str) -> str:
         return "5xx"
     if "Timeout" in error:
         return "timeout"
-    if error.startswith("redirect_refused"):
-        return "redirect to a refused host"
+    if error.startswith("redirect_refused") or (status is not None and 300 <= status < 400):
+        # the fetcher only stops on a redirect when the next hop is a host or path it does not visit
+        return "redirected outside the crawl"
     if error.startswith("error:"):
         return "connection"
     if error == "too_many_redirects":
@@ -183,7 +270,8 @@ def errors_of_run(db, run_id: int) -> dict[str, list[dict]]:
     """Every followed link that was downloaded in this run but gave no page, and why.
 
     The reason comes from the run's `fetch_failed` alerts, or else from the request log. robots.txt
-    and sitemap.xml answering 404 is normal (BU has neither) and is not an error.
+    and sitemap.xml answering 404 is normal (BU has neither) and is not an error. Pages that broke
+    inside the pipeline come from the `page_processing_error` alerts.
     """
     q = db.q
     last = {}
@@ -196,148 +284,21 @@ def errors_of_run(db, run_id: int) -> dict[str, list[dict]]:
     for a in q("SELECT url, details FROM alert WHERE crawl_run_id = %s AND kind = 'fetch_failed'", (run_id,)):
         d = a["details"] or {}
         reasons[d.get("norm") or normalise_url(a["url"])] = d
+    broken = {}
+    for a in q("SELECT url, message FROM alert WHERE crawl_run_id = %s AND kind = 'page_processing_error'", (run_id,)):
+        broken[normalise_url(a["url"]) or a["url"]] = a["message"]
     known = {r["url"] for r in q("SELECT url FROM page_url")}
     targets = {r["to_url"] for r in q("SELECT DISTINCT to_url FROM link WHERE last_seen_in_sweep = %s "
                                       "AND decision = 'follow'", (run_id,))}
-    errors: dict[str, list[dict]] = defaultdict(list)
-    for norm in sorted((targets & set(last)) - known | set(reasons)):
+    errors: dict[str, list[dict]] = {}
+    for norm in sorted((targets & set(last)) - known | set(reasons) | set(broken)):
         d, r = reasons.get(norm, {}), last.get(norm, {})
         status = d.get("status", r.get("status_code"))
         error = d.get("error") or r.get("error") or (f"http_{status}" if status and status >= 400 else "")
-        kind = _error_kind(status, error)
-        errors[kind].append({"url": (r.get("url") or norm), "status_code": status, "error": error or None,
-                             "linked_from": [x["from_page_key"] for x in q(
-                                 "SELECT DISTINCT from_page_key FROM link WHERE to_url = %s LIMIT 5", (norm,))]})
-    return dict(errors)
-
-
-def chain(by_key: dict, key: str) -> list[dict]:
-    out, seen = [], set()
-    k = key
-    while k and k not in seen and len(out) < 20:
-        seen.add(k)
-        p = by_key.get(k)
-        if p is None:
-            break
-        out.append({"key": k, "via": p["found_via_url"], "source": p["found_via_source"], "title": p["title"]})
-        k = p["found_from_key"]
-    return list(reversed(out))
-
-
-def key_pages(db, run_id: int, pages: list[dict]) -> list[dict]:
-    q = db.q
-    live = {p["key"]: p for p in pages}
-    out = []
-
-    def add(name, expected, found, detail, ok):
-        out.append({"page": name, "expected": expected, "found": found, "detail": detail,
-                    "result": "found" if ok else ("partly" if found else "NOT FOUND")})
-
-    fees = q("SELECT v.page_key, v.title, v.classification->>'term_status' AS term_status, "
-             "(SELECT count(*) FROM fee_row f WHERE f.page_key = v.page_key AND f.page_version = v.version) AS rows "
-             "FROM page_version v WHERE v.is_latest AND v.page_type = 'fee_structure' AND v.crawl_run_id = %s "
-             "ORDER BY rows DESC", (run_id,))
-    best = next((f for f in fees if f["term_status"] == "current"), fees[0] if fees else None)
-    add("Current fee structure page", "classified fee_structure, about 46 rows", bool(fees),
-        (f"{best['page_key']} '{best['title']}' · {best['rows']} fee rows · term {best['term_status']}" if best else "none")
-        + (f" · {len(fees)} fee_structure page(s) in all: " + ", ".join(f"{f['page_key']} ({f['rows']})" for f in fees[:8])
-           if fees else ""),
-        bool(best) and best["rows"] >= 40)
-    r8895 = db.page_key_for_url(normalise_url("https://www.bahria.edu.pk/page/RedirectToPageTemplate?pageContentId=8895&websiteId=1"))
-    plans = q("SELECT page_key, title FROM page_version WHERE is_latest AND page_type = 'admission_plan' AND crawl_run_id = %s",
-              (run_id,))
-    add("Current admission plan", "reached through a redirect (e.g. 8895 -> page:5546)", bool(plans) or bool(r8895),
-        f"RedirectToPageTemplate 8895 -> {r8895 or 'not crawled'} · admission_plan pages: "
-        + (", ".join(f"{p['page_key']} '{p['title']}'" for p in plans[:6]) or "none"),
-        bool(plans) and r8895 == "page:5546")
-    cals = q("SELECT page_key, title, (SELECT count(*) FROM calendar_event c WHERE c.page_key = v.page_key AND "
-             "c.page_version = v.version) AS rows FROM page_version v WHERE is_latest AND page_type = 'academic_calendar' "
-             "AND crawl_run_id = %s", (run_id,))
-    add("Academic calendar", "classified academic_calendar", bool(cals),
-        ", ".join(f"{c['page_key']} '{c['title']}' ({c['rows']} events)" for c in cals[:6]) or "none", bool(cals))
-    lists = [k for k in live if "programtype=" in k]
-    details = [k for k in live if "roadmapid=" in k or k.startswith("roadmap:")]
-    levels = {lvl: any(lvl in k.lower() for k in lists) for lvl in ("undergraduate", "graduate", "doctorate")}
-    add("Programme lists", "Undergraduate, Graduate and Doctorate lists, plus their roadmapId detail pages",
-        bool(lists), f"{len(lists)} list page(s): {', '.join(sorted(lists))} · {len(details)} programme detail page(s)",
-        all(levels.values()) and bool(details))
-    fac = live.get("faculty:index")
-    fm = db.one("SELECT count(*) AS n FROM faculty_member f JOIN page_version v ON v.page_key = f.page_key "
-                "AND v.version = f.page_version WHERE v.is_latest")["n"]
-    profiles = sum(1 for k in live if "facultydetails" in k)
-    add("Faculty directory", "found", fac is not None, f"faculty:index {'found' if fac else 'not found'} · "
-        f"{fm} faculty_member rows · {profiles} profile page(s) fetched", fac is not None)
-    campuses = sorted(k for k in live if k.startswith("campus:"))
-    add("Campus pages", "one for each of the 7 campuses", bool(campuses), f"{len(campuses)}: {', '.join(campuses)}",
-        len(campuses) >= 7)
-    dl = live.get("downloads:1")
-    dl_links = q("SELECT decision, count(*) AS n FROM link WHERE from_page_key = 'downloads:1' AND last_seen_in_sweep = %s "
-                 "GROUP BY 1", (run_id,))
-    files_found = sum(r["n"] for r in dl_links)
-    files_fetched = db.one("SELECT count(*) AS n FROM page WHERE found_from_key = 'downloads:1' AND last_seen_in_sweep = %s",
-                           (run_id,))["n"]
-    add("Downloads page", "its 140+ files found", dl is not None,
-        f"downloads:1 {'found' if dl else 'not found'} · {files_found} links on it "
-        f"({', '.join(f'{r['decision']} {r['n']}' for r in dl_links)}) · {files_fetched} page(s)/file(s) first found there",
-        dl is not None and files_found >= 140)
-    ints = [k for k in live if k.startswith("int:")]
-    add("International pages", "pages on int.bahria.edu.pk found", bool(ints), f"{len(ints)} page(s) on int.bahria.edu.pk",
-        bool(ints))
-    lib = [p for p in pages if "2113" in p["key"] or "library" in (p["title"] or "").lower()]
-    lib_fb = [p for p in lib if (p["extraction_method"] or "").startswith("fallback")]
-    add("Library page", "handled by the fallback, with an alert", bool(lib),
-        ", ".join(f"{p['key']} '{p['title']}' · {p['extraction_method']}" for p in lib[:4]) or "not found",
-        bool(lib_fb))
-    return out
-
-
-def problems(R: dict) -> list[dict]:
-    """Ranked by how much they would hurt answers: 1 wrong or missing fees and dates, 2 lost content, 3 noise."""
-    P = []
-
-    def add(rank, text, suggestion):
-        P.append({"rank": rank, "problem": text, "suggestion": suggestion})
-    for k in R["key_pages"]:
-        if k["result"] != "found":
-            rank = 1 if any(w in k["page"].lower() for w in ("fee", "calendar", "admission")) else 2
-            add(rank, f"Key page {k['result'].lower()}: {k['page']} — {k['detail']}",
-                "Check the key-pages section; if the page moved, confirm its new link.")
-    quarantine_rows = sum(r["n"] for r in R["row_flags"] if r["table_name"] in ("fee_row", "calendar_event", "allied_charge")
-                          and any(q in r["reason"] for q in ("maths", "range", "not_a_number", "several_numbers",
-                                                             "multiline", "date_unparsed", "weekday")))
-    if quarantine_rows:
-        add(1, f"{quarantine_rows} fee/date row flag(s) that would need a human (maths, ranges, unreadable numbers or dates)",
-            "See section 6; each row lists its reason.")
-    crit_fallback = [p for p in R["pages"] if p["page_type"] in ("fee_structure", "academic_calendar", "admission_plan")
-                     and (p["extraction_method"] or "").startswith("fallback")]
-    if crit_fallback:
-        add(1, f"{len(crit_fallback)} fee/calendar/admission page(s) read by the fallback, not a template rule",
-            "Write a template rule for their layout (section 2).")
-    n404 = len(R["errors"].get("404", [])) + len(R["errors"].get("410", []))
-    if n404:
-        add(2, f"{n404} linked URL(s) answer 404/410 (broken links on the BU site)", "Send the list to the BU web team.")
-    for k, lst in R["errors"].items():
-        if k not in ("404", "410"):
-            add(2, f"{len(lst)} linked URL(s) failed: {k}", "See section 5; re-crawl with crawl --url later if it was a "
-                                                            "server problem.")
-    fb = sum(len(v) for _, v in R["fallback_by_layout"])
-    if fb:
-        add(2, f"{fb} page(s) in {len(R['fallback_by_layout'])} layout(s) had no template rule (fallback used)",
-            "Add template rules for the biggest layouts first (section 2).")
-    if R["processing_errors"]:
-        add(2, f"{len(R['processing_errors'])} page(s) failed inside the pipeline", "See section 5 for the errors.")
-    uns = R["not_fetched"].get("unsupported_type")
-    if uns:
-        add(2, f"{uns['urls']} file(s) of a type with no reader (stored, marked type_not_supported_yet)",
-            "Decide whether .doc/.ppt need a converter.")
-    for label, n in R["not_tested"].most_common(5):
-        add(2, f"Not tested on {n} page(s): {label}", "Install the missing tool (see the backend README).")
-    for kind in ("trap:pattern_over_limit", "trap:repeating_path", "depth_limit"):
-        if R["not_fetched"].get(kind):
-            add(2, f"{R['not_fetched'][kind]['urls']} URL(s) not followed: {NOT_FETCHED_REASONS.get(kind, kind)}",
-                "Check the examples in section 4: real pages or a trap?")
-    if R["duplicates"]:
-        add(3, f"{len(R['duplicates'])} page(s) have exactly the same main content as another page (stored as aliases)",
-            "Usually empty or template pages; see section 2.")
-    P.sort(key=lambda p: p["rank"])
-    return P
+        kind = "error while reading" if norm in broken else _error_kind(status, error)
+        text = q("SELECT min(anchor_text) AS t FROM link WHERE to_url = %s", (norm,))
+        errors.setdefault(kind, []).append({
+            "url": r.get("url") or norm, "status_code": status, "error": error or None,
+            "link_text": (text[0]["t"] if text else None) or None,
+            "message": f"Error while reading the page: {broken[norm]}" if norm in broken else None})
+    return errors

@@ -19,7 +19,6 @@ def main(argv: Optional[list[str]] = None) -> int:
     p = argparse.ArgumentParser(prog="python -m data_collection crawl-report")
     p.add_argument("--run", type=int, help="run id (default: the latest run)")
     args = p.parse_args(argv)
-    from storage.minio_file_store import MinioFileStore
     from storage.postgres_database import PostgresDatabase
     from ..crawl_report.write_report import write_crawl_report
 
@@ -28,7 +27,7 @@ def main(argv: Optional[list[str]] = None) -> int:
     if not run_id:
         print("No crawl run yet.")
         return 1
-    folder = write_crawl_report(db, MinioFileStore(), run_id)
+    folder = write_crawl_report(db, run_id)
     print(f"crawl report: {(folder / 'crawl-report.html').resolve()}\n              {(folder / 'crawl-report.md').resolve()}")
     return 0
 

@@ -1,52 +1,87 @@
-"""Render the crawl report (HTML, self-contained, plus a Markdown version) for one run."""
+"""Render the crawl report for one run: a self-contained HTML page plus a Markdown version.
+
+Written for anyone checking a crawl, not only developers: every visited link in full, whether it was
+parsed, and in plain words why not.
+"""
 from __future__ import annotations
 
 import html
-import json
+from datetime import timedelta
 from pathlib import Path
+from typing import Optional
 
 from .. import settings
-from ..quality_test_report.html_rendering import CSS, pill
-from .report_data import NOT_FETCHED_REASONS, gather
+from .report_data import STATUSES, fact_count, gather
 
 E = lambda s: html.escape("" if s is None else str(s))  # noqa: E731
-SECTIONS = [("summary", "1 Summary"), ("coverage", "2 Coverage"), ("key", "3 Key pages"), ("notfetched", "4 Not fetched"),
-            ("errors", "5 Errors"), ("validation", "6 Validation flags"), ("found", "7 How was this found?"),
-            ("problems", "8 Problems"), ("scope", "Scope and gaps")]
-SCOPE_NOTES = [
-    "Scope (set 29 Sep 2026): data collection only. Chunking, embeddings, publishing, quarantine/approval, scheduled "
-    "lanes and everything for the chatbot are not part of this run.",
-    "Validation runs as flags only: each row's outcome and reasons are stored; nothing is held back. The label "
-    "QUARANTINE means 'serious flag'.",
-    "Page status (orphan / removed) is only updated after a complete full sweep; a run stopped by a limit changes none.",
-    "Links from a page are collected from the whole page (header, main, footer), from PDFs and from rendered pages; "
-    "extraction still keeps only the main content.",
-]
+
+CSS = """
+:root{--bg:#f6f6f3;--card:#fff;--ink:#1c1c1a;--mute:#66665f;--line:#e3e2dc;--accent:#2455c3;--head:#fafaf7;
+--yes:#1a7f37;--yesbg:#e6f4ea;--warn:#8a5a00;--warnbg:#fff3d1;--no:#55554f;--nobg:#eeeee9;--bad:#b42318;--badbg:#fde8e7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#161615;--card:#1f1f1d;--ink:#ecebe6;--mute:#a3a29b;
+--line:#34332f;--accent:#8fb0ff;--head:#252522;--yes:#6fd08c;--yesbg:#16301f;--warn:#f0c060;--warnbg:#3a2f12;--no:#c4c3bb;
+--nobg:#2c2c29;--bad:#ff8a80;--badbg:#3d1a17}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1280px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:26px;margin:0 0 4px}
+h2{font-size:19px;margin:36px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+p{margin:6px 0}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.muted{color:var(--mute)}.small{font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.card .n{font-size:28px;font-weight:650;line-height:1.1}
+.card .l{font-size:13px;color:var(--mute)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:10px 0}
+.box ul{margin:4px 0;padding-left:20px}
+.pill{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12.5px;font-weight:600;white-space:nowrap}
+.pill.yes{background:var(--yesbg);color:var(--yes)}.pill.empty{background:var(--warnbg);color:var(--warn)}
+.pill.no{background:var(--nobg);color:var(--no)}.pill.failed{background:var(--badbg);color:var(--bad)}
+.wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{background:var(--head);font-size:13px;color:var(--mute);font-weight:600;position:sticky;top:0}
+tr:last-child td{border-bottom:none}
+td.url{overflow-wrap:anywhere;min-width:260px;max-width:460px}
+td.num{text-align:right;white-space:nowrap;color:var(--mute)}
+.final{font-size:13px;color:var(--mute)}
+.notes{margin:4px 0 0;padding-left:18px;font-size:13px;color:var(--warn)}
+.legend{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:baseline;font-size:14px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.filters button{font:inherit;font-size:13.5px;border:1px solid var(--line);background:var(--card);color:var(--ink);
+border-radius:999px;padding:4px 12px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.filters input{font:inherit;flex:1 1 220px;min-width:0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;
+background:var(--card);color:var(--ink)}
+.more{display:flex;justify-content:center;margin:10px 0}
+.more button{font:inherit;font-size:14px;font-weight:600;border:1px solid var(--line);background:var(--card);color:var(--accent);
+border-radius:999px;padding:6px 18px;cursor:pointer}
+details.rest summary{cursor:pointer;color:var(--accent);font-size:13.5px;margin-top:2px}
+"""
+
+PILL_CLASS = {"parsed": "yes", "parsed_nothing_found": "empty", "failed": "failed"}
+
+# Long lists start with this many rows; a button (tables) or a drop-down arrow (lists in a cell) shows the rest.
+SHOW_FIRST = 10
+
+FILTER_SCRIPT = """
+const LIMIT=%d,rows=[...document.querySelectorAll('#links tbody tr')],btns=[...document.querySelectorAll('.filters button')],
+q=document.getElementById('search'),shown=document.getElementById('shown'),more=document.getElementById('more');
+let status='all',expanded=false;
+function apply(){const t=q.value.trim().toLowerCase();let n=0;for(const r of rows){const ok=(status==='all'||r.dataset.s===status)
+&&(!t||r.textContent.toLowerCase().includes(t));r.hidden=!ok||(!expanded&&n>=LIMIT);if(ok)n++}
+const v=expanded?n:Math.min(n,LIMIT);shown.textContent=v<n?v+' of '+n:n;more.hidden=n<=LIMIT;
+more.textContent=expanded?'Show fewer \\u25B4':'Show all '+n+' \\u25BE'}
+btns.forEach(b=>b.onclick=()=>{status=b.dataset.s;btns.forEach(x=>x.setAttribute('aria-pressed',x===b));apply()});
+q.oninput=apply;
+more.onclick=()=>{expanded=!expanded;apply();if(!expanded)document.getElementById('links').scrollIntoView({block:'start'})};
+apply();
+""" % SHOW_FIRST
 
 
-def _mb(n) -> str:
-    return f"{(n or 0) / 1e6:,.1f} MB" if (n or 0) < 1e9 else f"{n / 1e9:,.2f} GB"
-
-
-def _table(headers: list[str], rows: list[list]) -> str:
-    h = "<table class='t'><tr>" + "".join(f"<th>{E(x)}</th>" for x in headers) + "</tr>"
-    for r in rows:
-        h += "<tr>" + "".join(f"<td>{c if isinstance(c, _Raw) else E(c)}</td>" for c in r) + "</tr>"
-    return h + "</table>"
-
-
-class _Raw(str):
-    """Already-escaped HTML inside a table cell."""
-
-
-def _md_table(headers: list[str], rows: list[list]) -> str:
-    esc = lambda s: str("" if s is None else s).replace("|", "\\|").replace("\n", " ")  # noqa: E731
-    return "\n".join(["| " + " | ".join(headers) + " |", "|" + "---|" * len(headers)]
-                     + ["| " + " | ".join(esc(c) for c in r) + " |" for r in rows])
-
-
-def write_crawl_report(db, files, run_id: int, out_root: Path = Path("reports")) -> Path:
-    R = gather(db, files, run_id)
+def write_crawl_report(db, run_id: int, out_root: Path = Path("reports")) -> Path:
+    R = gather(db, run_id)
     run = R["run"]
     folder = out_root / f"crawl-{run['started_at'].astimezone(settings.TZ):%Y-%m-%d}_{run_id}"
     folder.mkdir(parents=True, exist_ok=True)
@@ -55,145 +90,131 @@ def write_crawl_report(db, files, run_id: int, out_root: Path = Path("reports"))
     return folder
 
 
-# --- HTML ------------------------------------------------------------------------------------
+# --- words shared by both versions -------------------------------------------------------------------
+
+def _duration(d: Optional[timedelta]) -> str:
+    if d is None:
+        return "not finished"
+    minutes = round(d.total_seconds() / 60)
+    return f"{minutes} min" if minutes < 60 else f"{minutes // 60} h {minutes % 60} min"
+
+
+def run_line(R: dict) -> str:
+    run = R["run"]
+    started = run["started_at"].astimezone(settings.TZ)
+    ended = run["ended_at"].astimezone(settings.TZ) if run["ended_at"] else None
+    when = f"{started:%d %b %Y, %H:%M}" + (f"–{ended:%H:%M}" if ended and ended.date() == started.date()
+                                           else f" – {ended:%d %b %Y, %H:%M}" if ended else "") + " PKT"
+    how = {"completed": "Finished: every link found was visited",
+           "stopped": "Stopped early", "paused": "Paused", "running": "Still running"}.get(run["status"], run["status"])
+    return f"{when} · took {_duration(R['duration'])} · {how}" + (f": {run['stop_reason']}" if run["stop_reason"] else "")
+
+
+def in_short(R: dict) -> str:
+    c, total = R["counts"], len(R["links"])
+    not_parsed = total - c["parsed"] - c["parsed_nothing_found"] - c["failed"]
+    return (f"The crawl visited {total:,} links. {c['parsed']:,} were parsed and gave facts, "
+            f"{c['parsed_nothing_found']:,} were parsed but nothing was found, and {not_parsed:,} were not parsed "
+            f"(text saved only, personal data, duplicates or skipped on purpose)."
+            + (f" {c['failed']:,} could not be downloaded." if c["failed"] else ""))
+
+
+def needs_a_look(R: dict) -> list[str]:
+    c, out = R["counts"], []
+    if c["failed"]:
+        out.append(f"{c['failed']:,} link(s) could not be downloaded (see “Failed”).")
+    if c["parsed_nothing_found"]:
+        out.append(f"{c['parsed_nothing_found']:,} page(s) were parsed but nothing was found in them "
+                   "(see “Parsed, nothing found”).")
+    with_notes = sum(1 for l in R["links"] if l["notes"])
+    if with_notes:
+        out.append(f"{with_notes:,} page(s) have a warning under Details (for example missing values or scanned text).")
+    return out
+
+
+def summary_cards(R: dict) -> list[tuple[str, int]]:
+    c = R["counts"]
+    return [("Links visited", len(R["links"])), ("Parsed, facts found", c["parsed"]),
+            ("Parsed, nothing found", c["parsed_nothing_found"]), ("Text saved only", c["text_only"]),
+            ("Personal data (title and link only)", c["personal_data"]),
+            ("Duplicates and repeat links", c["duplicate"] + c["same_page"]),
+            ("Not downloaded", c["not_downloaded"]), ("Failed", c["failed"])]
+
+
+def not_followed_line(R: dict) -> str:
+    return " · ".join(f"{n:,} {label}" for label, n in R["not_followed"])
+
+
+# --- HTML --------------------------------------------------------------------------------------------
+
+def _a(url: Optional[str]) -> str:
+    if not url:
+        return ""
+    return f"<a href='{E(url)}'>{E(url)}</a>" if url.startswith(("http://", "https://")) else E(url)
+
+
+def _cell_list(items: list[str]) -> str:
+    """Lines in a table cell: the first SHOW_FIRST, the rest behind a drop-down arrow."""
+    rest = items[SHOW_FIRST:]
+    return "<br>".join(items[:SHOW_FIRST]) + (
+        f"<details class='rest'><summary>Show {len(rest):,} more</summary>{'<br>'.join(rest)}</details>" if rest else "")
+
 
 def render_html(R: dict) -> str:
     run, h = R["run"], []
-    h.append(f"<h1>Crawl report · run {run['id']} ({E(run['lane'])})</h1>"
-             f"<p class='muted'>{E(run['started_at'].astimezone(settings.TZ).strftime('%Y-%m-%d %H:%M'))} PKT · status "
-             f"<b>{E(run['status'])}</b>" + (f" · {E(run['stop_reason'])}" if run["stop_reason"] else "") + "</p>")
-    h.append("<nav class='toc'>" + "".join(f"<a href='#{k}'>{E(v)}</a>" for k, v in SECTIONS) + "</nav>")
+    h.append(f"<h1>Crawl report · run {run['id']}</h1><p class='muted'>{E(run_line(R))}</p>")
 
     # 1 summary
-    rq = R["requests"]
-    h.append("<h2 id='summary'>1 · Summary</h2><div class='grid2'><div class='card'><dl class='kv'>")
-    rows = [("Time taken", str(R["duration"]).split(".")[0] if R["duration"] else "still running / not ended"),
-            ("Requests made", f"{rq['total']:,} ({rq['http']:,} plain downloads, {rq['playwright']:,} by the browser)"),
-            ("Pages new / changed / unchanged", f"{run['pages_new']:,} / {run['pages_changed']:,} / {run['pages_unchanged']:,}"),
-            ("Failed / skipped", f"{run['pages_failed']:,} / {run['pages_skipped']:,}"),
-            ("Pages and files seen in this run", f"{len(R['pages']):,}"),
-            ("Data downloaded", _mb(rq["bytes"])),
-            ("URLs downloaded more than once", f"{len(R['repeat_downloads']):,} (a redirect and a direct link to the same "
-                                               "page handled at the same moment)" if R["repeat_downloads"] else "none"),
-            ("Average response time", f"{rq['avg_ms']} ms (median {rq['median_ms']} ms)" if rq["avg_ms"] else "—"),
-            ("Max pages", f"{run['max_pages']:,}" if run["max_pages"] else "—")]
-    h.append("".join(f"<dt>{E(k)}</dt><dd>{E(v)}</dd>" for k, v in rows) + "</dl></div><div class='card'>")
-    m = R["minio"]
-    if "error" in m:
-        h.append(f"<p>MinIO: {E(m['error'])}</p>")
+    h.append("<h2>1 · Summary</h2><div class='cards'>" + "".join(
+        f"<div class='card'><div class='n'>{n:,}</div><div class='l'>{E(label)}</div></div>"
+        for label, n in summary_cards(R) if n or label == "Links visited") + "</div>")
+    h.append(f"<p>{E(in_short(R))}</p>")
+    look = needs_a_look(R)
+    if look:
+        h.append("<div class='box'><b>Needs a look</b><ul>" + "".join(f"<li>{E(x)}</li>" for x in look) + "</ul></div>")
+    if R["not_followed"]:
+        h.append(f"<p class='small muted'>Links found but not followed on purpose (distinct URLs): "
+                 f"{E(not_followed_line(R))}.</p>")
+
+    # 2 facts
+    h.append("<h2>2 · Facts collected</h2>")
+    if R["facts"]:
+        rows = "".join(
+            f"<tr><td>{E(fact_count(f['kind'], f['n']).split(' ', 1)[1].capitalize())}</td><td class='num'>{f['n']:,}</td>"
+            f"<td>" + _cell_list([f"<a href='{E(p['url'])}'>{E(p['title'] or p['url'])}</a> "
+                                  f"<span class='muted'>({p['n']:,})</span>" for p in f["pages"]]) + "</td></tr>"
+            for f in R["facts"])
+        h.append("<div class='wrap'><table><thead><tr><th>What</th><th>How many</th><th>Read from</th></tr></thead>"
+                 f"<tbody>{rows}</tbody></table></div>")
     else:
-        h.append(f"<b>MinIO</b> (bucket bahria-raw-files): {m['files']:,} files, {_mb(m['bytes'])}"
-                 + _table(["folder", "files", "size"], [[k, f"{v[0]:,}", _mb(v[1])] for k, v in sorted(m["by_section"].items())]))
-    h.append("<b>PostgreSQL rows</b>" + _table(["table", "rows"], [[k, f"{v:,}"] for k, v in R["tables"].items()])
-             + "<p class='small muted'>Redis holds only the queue and progress of an unfinished run (deleted when a run completes).</p></div></div>")
-    if R["alerts"]:
-        h.append("<h3>Alerts in this run</h3>" + _table(["severity", "kind", "count", "example"],
-                                                         [[_Raw(pill_sev(a["severity"])), a["kind"], a["n"], a["example"][:200]] for a in R["alerts"]]))
+        h.append("<p>No facts were read out in this run.</p>")
 
-    # 2 coverage
-    h.append("<h2 id='coverage'>2 · Coverage</h2><div class='grid3'>")
-    for title, c in (("By website", R["by_website"]), ("By page type", R["by_type"]), ("By status", R["by_status"]),
-                     ("By fetch outcome", R["by_outcome"]), ("Files by type", R["files_by_type"]),
-                     ("By raw-file folder", R["by_section"])):
-        h.append(f"<div class='card'><b>{E(title)}</b>" + _table(["", "pages"], [[k, f"{v:,}"] for k, v in c.most_common()]) + "</div>")
-    h.append("</div>")
-    js = R["js_pages"]
-    h.append(f"<h3>Pages that needed JavaScript ({len(js)})</h3>")
-    if js:
-        rows = []
-        for p in js[:300]:
-            j = p["javascript"] or {}
-            cmp_ = j.get("link_comparison") or {}
-            rows.append([p["key"], "; ".join(s for s in j.get("signals", []))[:160],
-                         "rendered" if p["rendered_location"] else (j.get("render_problem") or j.get("note") or "not rendered"),
-                         f"{cmp_.get('static_links', '—')} / {cmp_.get('rendered_links', '—')}",
-                         ", ".join(cmp_.get("only_after_rendering", [])[:5]) or "none",
-                         ", ".join(f"{d['url']} ({d.get('status')})" for d in cmp_.get("data_responses", [])[:5]) or "none"])
-        h.append(_table(["page", "why", "rendered?", "links plain / rendered", "links only after rendering",
-                         "data requests captured"], rows))
-    h.append("<h3>Pages read by the fallback (no template rule), by layout</h3>")
-    if R["fallback_by_layout"]:
-        h.append(_table(["layout (top-level boxes of <body>)", "pages", "examples"],
-                        [[lay, len(ps), ", ".join(p["key"] for p in ps[:6])] for lay, ps in R["fallback_by_layout"]]))
-    else:
-        h.append("<p>None.</p>")
-    h.append(f"<h3>Redirects that land on a different page ID ({len(R['redirects_new_id'])})</h3>"
-             + (_table(["redirect", "from URL"], [[r["message"], r["url"]] for r in R["redirects_new_id"][:200]])
-                if R["redirects_new_id"] else "<p>None.</p>"))
-    h.append(f"<h3>Duplicate content stored as aliases ({len(R['duplicates'])})</h3>"
-             + (_table(["page", "same main content as", "title"], [[p["key"], p["duplicate_of"], p["title"]] for p in R["duplicates"][:300]])
-                if R["duplicates"] else "<p>None.</p>"))
-    h.append(f"<h3>Personal data: pii_blocked ({len(R['pii_pages'])})</h3><p class='small muted'>Title, link and fingerprint only; "
-             "the raw file is not kept.</p>" + (_table(["page", "title"], [[p["key"], p["title"]] for p in R["pii_pages"]])
-                                                if R["pii_pages"] else "<p>None.</p>"))
-
-    # 3 key pages
-    h.append("<h2 id='key'>3 · Key pages checklist</h2>" + _table(
-        ["page", "expected", "result", "what was found"],
-        [[k["page"], k["expected"], _Raw(pill({"found": "match", "partly": "n/a"}.get(k["result"], "differs")) + " " + E(k["result"])),
-          k["detail"]] for k in R["key_pages"]]))
-
-    # 4 not fetched
-    h.append("<h2 id='notfetched'>4 · Not fetched, by reason</h2><p class='small muted'>Counts are distinct URLs "
-             "(and how many links pointed at them).</p>")
-    rows = []
-    for k, v in sorted(R["not_fetched"].items(), key=lambda kv: -kv[1]["urls"]):
-        ex = "; ".join(f"{e['to_url']}" + (f" ({e['anchor']})" if e.get("anchor") else "") + (f" {e['size']:,} bytes" if e.get("size") else "")
-                       for e in v["examples"][:5])
-        rows.append([v.get("label") or NOT_FETCHED_REASONS.get(k, k), f"{v['urls']:,}", f"{v['links']:,}", ex[:600]])
-    h.append(_table(["reason", "URLs", "links", "examples"], rows) if rows else "<p>Nothing was refused.</p>")
-    if R["subdomains"]:
-        h.append("<h3>Other *.bahria.edu.pk subdomains (recorded, not fetched)</h3>"
-                 + _table(["subdomain", "URLs"], [[a, b] for a, b in R["subdomains"]]))
-    if R["external_hosts"]:
-        h.append("<h3>External websites (top 30)</h3>" + _table(["host", "URLs"], [[a, b] for a, b in R["external_hosts"]]))
-
-    # 5 errors
-    h.append("<h2 id='errors'>5 · Errors</h2>")
-    if not R["errors"] and not R["processing_errors"]:
-        h.append("<p>No errors.</p>")
-    for kind, lst in sorted(R["errors"].items()):
-        h.append(f"<h3>{E(kind)} ({len(lst)})</h3>" + _table(["URL", "status / error", "linked from"],
-                                                            [[r["url"], r["status_code"] or r["error"], ", ".join(r["linked_from"])] for r in lst[:300]]))
-    if R["processing_errors"]:
-        h.append(f"<h3>Pipeline errors ({len(R['processing_errors'])})</h3>" + _table(
-            ["URL", "error"], [[r["url"], r["message"]] for r in R["processing_errors"][:100]]))
-
-    # 6 validation
-    h.append("<h2 id='validation'>6 · Validation flags (stored as flags; nothing is held back)</h2>")
-    h.append("<div class='grid2'><div class='card'><b>Page outcomes</b>" + _table(["outcome", "pages"], [[k, v] for k, v in R["page_outcomes"].most_common()])
-             + "</div><div class='card'><b>Row outcomes</b>" + _table(
-                 ["table", "outcome", "rows"], [[t, r["outcome"], r["n"]] for t, lst in R["row_outcomes"].items() for r in lst]) + "</div></div>")
-    h.append("<h3>Row flags</h3>" + (_table(["table", "reason", "rows", "example page"],
-                                            [[r["table_name"], r["reason"], r["n"], r["example"]] for r in R["row_flags"][:200]])
-                                     if R["row_flags"] else "<p>No row flags.</p>"))
-    h.append("<h3>Page checks that did not pass</h3>" + (_table(["check", "outcome", "pages"], [[c, o, n] for (c, o), n in R["page_checks"]])
-                                                         if R["page_checks"] else "<p>All passed.</p>"))
-
-    # 7 how was this found
-    chains = {k: [[c["key"], c["source"], c["via"]] for c in v] for k, v in R["chains"].items()}
-    h.append("<h2 id='found'>7 · How was this found?</h2><p class='small muted'>Type part of a page key (e.g. page:5546) "
-             "to see the chain of links from the homepage.</p><input id='q' placeholder='page key…' "
-             "style='width:100%;padding:6px;font-size:14px'><div id='chain' class='card'></div>"
-             f"<script>const C={json.dumps(chains, ensure_ascii=False)};const q=document.getElementById('q'),o=document.getElementById('chain');"
-             "q.oninput=()=>{const v=q.value.trim().toLowerCase();if(!v){o.innerHTML='';return}"
-             "const ks=Object.keys(C).filter(k=>k.toLowerCase().includes(v)).slice(0,20);"
-             "o.innerHTML=ks.map(k=>'<p><b>'+k+'</b></p><ol class=clean>'+C[k].map(s=>'<li><code>'+s[0]+'</code> <span class=muted>via '+(s[1]||'')+' '+((s[2]||'').replace(/</g,'&lt;'))+'</span></li>').join('')+'</ol>').join('')||'no match'}</script>")
-    kp = [k for k in ("home:index", "page:5546", "page:4666", "page:3172", "faculty:index", "downloads:1") if k in R["chains"]]
-    for k in kp:
-        h.append(f"<p><b>{E(k)}</b>: " + " → ".join(E(c["key"]) for c in R["chains"][k]) + "</p>")
-
-    # 8 problems
-    h.append("<h2 id='problems'>8 · Problems and suggestions (worst first)</h2>")
-    h.append(_table(["rank", "problem", "suggestion"],
-                    [[{1: "1 wrong/missing fees or dates", 2: "2 lost content", 3: "3 noise"}[p["rank"]], p["problem"], p["suggestion"]]
-                     for p in R["problems"]]) if R["problems"] else "<p>None found.</p>")
-    h.append("<h2 id='scope'>Scope and gaps</h2><ul class='clean'>" + "".join(f"<li>{E(n)}</li>" for n in SCOPE_NOTES) + "</ul>")
+    # 3 every link
+    h.append(f"<h2>3 · Every link visited ({len(R['links']):,})</h2>")
+    h.append("<div class='box'><b>What “Parsed?” means</b><div class='legend' style='margin-top:8px'>" + "".join(
+        f"<span><span class='pill {PILL_CLASS.get(s, 'no')}'>{E(label)}</span></span><span>{E(meaning)}</span>"
+        for s, (_, label, meaning) in STATUSES.items() if R["counts"][s]) + "</div></div>")
+    h.append("<div class='filters' role='group' aria-label='Filter links'>"
+             f"<button data-s='all' aria-pressed='true'>All ({len(R['links']):,})</button>" + "".join(
+                 f"<button data-s='{s}' aria-pressed='false'>{E(label)} ({R['counts'][s]:,})</button>"
+                 for s, (_, label, _) in STATUSES.items() if R["counts"][s])
+             + "<input id='search' type='search' placeholder='Search links, titles, details…'>"
+             "<span class='small muted'>showing <b id='shown'>" + f"{len(R['links']):,}</b></span></div>")
+    body = []
+    for l in R["links"]:
+        answer = STATUSES[l["status"]][0]
+        final = f"<div class='final'>ended at {_a(l['final_url'])}</div>" if l["final_url"] else ""
+        details = E(l["result"]) + (f" {_a(l['result_link'])}" if l["result_link"] else "")
+        if l["notes"]:
+            details += "<ul class='notes'>" + "".join(f"<li>{E(n)}</li>" for n in l["notes"]) + "</ul>"
+        body.append(f"<tr data-s='{l['status']}'><td class='num'>{l['n']}</td><td class='url'>{_a(l['url'])}{final}</td>"
+                    f"<td>{E(l['title'] or '—')}</td><td>{E(l['type'] or '—')}</td>"
+                    f"<td><span class='pill {PILL_CLASS.get(l['status'], 'no')}'>{E(answer)}</span></td><td>{details}</td></tr>")
+    h.append("<div class='wrap'><table id='links'><thead><tr><th>#</th><th>Link</th><th>Title</th><th>Type</th>"
+             f"<th>Parsed?</th><th>Details</th></tr></thead><tbody>{''.join(body)}</tbody></table></div>"
+             "<div class='more'><button id='more' type='button' hidden></button></div>")
+    h.append(f"<script>{FILTER_SCRIPT}</script>")
     return document(f"Crawl report run {run['id']}", "".join(h))
-
-
-def pill_sev(sev: str) -> str:
-    return f"<span class='pill {'bad' if sev == 'critical' else 'warn' if sev == 'warning' else 'na'}'>{E(sev)}</span>"
 
 
 def document(title: str, body: str) -> str:
@@ -201,61 +222,48 @@ def document(title: str, body: str) -> str:
             f"<title>{E(title)}</title><style>{CSS}</style></head><body><main>{body}</main></body></html>")
 
 
-# --- Markdown --------------------------------------------------------------------------------------
+# --- Markdown ------------------------------------------------------------------------------------------
+
+def _md_table(headers: list[str], rows: list[list]) -> str:
+    esc = lambda s: str("" if s is None else s).replace("|", "\\|").replace("\n", " ")  # noqa: E731
+    return "\n".join(["| " + " | ".join(headers) + " |", "|" + "---|" * len(headers)]
+                     + ["| " + " | ".join(esc(c) for c in r) + " |" for r in rows])
+
 
 def render_md(R: dict) -> str:
-    run, rq = R["run"], R["requests"]
-    out = [f"# Crawl report · run {run['id']} ({run['lane']})", "",
-           f"{run['started_at'].astimezone(settings.TZ):%Y-%m-%d %H:%M} PKT · status **{run['status']}**"
-           + (f" · {run['stop_reason']}" if run["stop_reason"] else ""), "", "## 1 Summary", "",
-           f"- Time taken: {str(R['duration']).split('.')[0] if R['duration'] else 'not ended'}",
-           f"- Requests: {rq['total']:,} ({rq['http']:,} plain, {rq['playwright']:,} browser)",
-           f"- Pages new / changed / unchanged / failed / skipped: {run['pages_new']:,} / {run['pages_changed']:,} / "
-           f"{run['pages_unchanged']:,} / {run['pages_failed']:,} / {run['pages_skipped']:,}",
-           f"- Pages and files seen: {len(R['pages']):,}",
-           f"- URLs downloaded more than once: {len(R['repeat_downloads']):,}",
-           f"- Data downloaded: {_mb(rq['bytes'])} · average response {rq['avg_ms']} ms (median {rq['median_ms']} ms)"]
-    m = R["minio"]
-    if "error" not in m:
-        out.append(f"- MinIO: {m['files']:,} files, {_mb(m['bytes'])}")
-    out.append("- PostgreSQL rows: " + ", ".join(f"{k} {v:,}" for k, v in R["tables"].items()))
-    if R["alerts"]:
-        out += ["", _md_table(["severity", "alert", "count", "example"], [[a["severity"], a["kind"], a["n"], a["example"][:150]] for a in R["alerts"]])]
-    out += ["", "## 2 Coverage", ""]
-    for title, c in (("By website", R["by_website"]), ("By page type", R["by_type"]), ("By status", R["by_status"]),
-                     ("Files by type", R["files_by_type"]), ("By fetch outcome", R["by_outcome"])):
-        out.append(f"**{title}:** " + ", ".join(f"{k} {v:,}" for k, v in c.most_common()))
-        out.append("")
-    out.append(f"**Pages that needed JavaScript:** {len(R['js_pages'])} ({sum(1 for p in R['js_pages'] if p['rendered_location'])} rendered)")
-    out += ["", "**Fallback by layout:**", ""] + ([_md_table(["layout", "pages", "examples"],
-                                                            [[l, len(ps), ", ".join(p["key"] for p in ps[:4])] for l, ps in R["fallback_by_layout"]])]
-                                                 if R["fallback_by_layout"] else ["none"])
-    out += ["", f"**Redirects to a different page ID:** {len(R['redirects_new_id'])} — "
-            + "; ".join(r["message"] for r in R["redirects_new_id"][:15]),
-            f"**Duplicates stored as aliases:** {len(R['duplicates'])} · **pii_blocked:** {len(R['pii_pages'])}"]
-    out += ["", "## 3 Key pages checklist", "", _md_table(["page", "expected", "result", "found"],
-                                                         [[k["page"], k["expected"], k["result"], k["detail"]] for k in R["key_pages"]])]
-    out += ["", "## 4 Not fetched, by reason", "", _md_table(
-        ["reason", "URLs", "links", "examples"],
-        [[v.get("label") or NOT_FETCHED_REASONS.get(k, k), v["urls"], v["links"], "; ".join(e["to_url"] for e in v["examples"][:3])]
-         for k, v in sorted(R["not_fetched"].items(), key=lambda kv: -kv[1]["urls"])])]
-    if R["subdomains"]:
-        out += ["", "Other subdomains: " + ", ".join(f"{a} ({b})" for a, b in R["subdomains"])]
-    out += ["", "## 5 Errors", ""]
-    for kind, lst in sorted(R["errors"].items()):
-        out.append(f"**{kind}** ({len(lst)}): " + "; ".join(f"{r['url']} (from {', '.join(r['linked_from'][:2]) or '?'})" for r in lst[:10]))
-    if R["processing_errors"]:
-        out.append(f"**pipeline errors** ({len(R['processing_errors'])}): " + "; ".join(f"{r['url']}: {r['message'][:100]}" for r in R["processing_errors"][:10]))
-    if not R["errors"] and not R["processing_errors"]:
-        out.append("No errors.")
-    out += ["", "## 6 Validation flags", "", "Page outcomes: " + ", ".join(f"{k} {v}" for k, v in R["page_outcomes"].most_common()), ""]
-    out += [_md_table(["table", "reason", "rows", "example"], [[r["table_name"], r["reason"], r["n"], r["example"]] for r in R["row_flags"][:60]])
-            if R["row_flags"] else "No row flags."]
-    out += ["", "## 7 How was this found?", "", "(Search any page in the HTML report.)", ""]
-    for k in ("page:5546", "page:4666", "page:3172", "faculty:index", "downloads:1"):
-        if k in R["chains"]:
-            out.append(f"- {k}: " + " → ".join(c["key"] for c in R["chains"][k]))
-    out += ["", "## 8 Problems and suggestions", "", _md_table(["rank", "problem", "suggestion"],
-                                                               [[p["rank"], p["problem"], p["suggestion"]] for p in R["problems"]])
-            if R["problems"] else "None found.", "", "## Scope and gaps", ""] + [f"- {n}" for n in SCOPE_NOTES]
+    run = R["run"]
+    out = [f"# Crawl report · run {run['id']}", "", run_line(R), "", "## 1 Summary", "",
+           _md_table(["", "Links"], [[label, f"{n:,}"] for label, n in summary_cards(R) if n or label == "Links visited"]),
+           "", in_short(R)]
+    look = needs_a_look(R)
+    if look:
+        out += ["", "**Needs a look**", ""] + [f"- {x}" for x in look]
+    if R["not_followed"]:
+        out += ["", f"Links found but not followed on purpose (distinct URLs): {not_followed_line(R)}."]
+
+    out += ["", "## 2 Facts collected", ""]
+    out.append(_md_table(["What", "How many", "Read from"], [
+        [fact_count(f["kind"], f["n"]).split(" ", 1)[1].capitalize(), f"{f['n']:,}",
+         _md_cell_list([f"{p['title'] or 'untitled'} ({p['n']:,}) {p['url']}" for p in f["pages"]])] for f in R["facts"]])
+               if R["facts"] else "No facts were read out in this run.")
+
+    out += ["", f"## 3 Every link visited ({len(R['links']):,})", "", "What “Parsed?” means:", ""]
+    out += [f"- **{label}**: {meaning}" for s, (_, label, meaning) in STATUSES.items() if R["counts"][s]]
+    headers = ["#", "Link", "Title", "Type", "Details"]
+    for s, (_, label, _) in STATUSES.items():
+        group = [[l["n"], l["url"] + (f" (ended at {l['final_url']})" if l["final_url"] else ""), l["title"] or "—",
+                  l["type"] or "—", l["result"] + (f" {l['result_link']}" if l["result_link"] else "")
+                  + "".join(f" · ⚠ {n}" for n in l["notes"])] for l in R["links"] if l["status"] == s]
+        if not group:
+            continue
+        out += ["", f"### {label} ({len(group):,})", "", _md_table(headers, group[:SHOW_FIRST])]
+        if group[SHOW_FIRST:]:
+            out += ["", f"<details><summary>Show all {len(group):,} (the other {len(group) - SHOW_FIRST:,})</summary>", "",
+                    _md_table(headers, group[SHOW_FIRST:]), "", "</details>"]
     return "\n".join(out) + "\n"
+
+
+def _md_cell_list(items: list[str]) -> str:
+    rest = items[SHOW_FIRST:]
+    return "; ".join(items[:SHOW_FIRST]) + (
+        f" <details><summary>Show {len(rest):,} more</summary>{'<br>'.join(rest)}</details>" if rest else "")
