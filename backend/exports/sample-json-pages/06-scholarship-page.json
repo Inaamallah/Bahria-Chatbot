@@ -1,0 +1,72 @@
+{
+  "title": "BU Financial Assistance Scholarship Scheme, Fall 2026",
+  "blocks": [
+    {
+      "id": "b1",
+      "text": "BU Financial Assistance Scholarship Scheme, Fall 2026",
+      "type": "heading",
+      "level": 1
+    },
+    {
+      "id": "b2",
+      "text": "Bahria University invites applications from students of all batches, including Fall 2026, who demonstrate good academic standing and require financial assistance to continue their higher education. Eligible students may apply through their CMS Student Profile from 15 to 25 September 2026 and are required to upload all requisite supporting documents with their application.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b3",
+      "text": "Applicants will be evaluated through an initial interview conducted by the Campus Scholarship Committee, using the Candidate Evaluation Report available on CMS. For more details about the eligibility criteria, please click here.",
+      "type": "paragraph",
+      "links": [
+        {
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5316&WebsiteID=0",
+          "text": "click here."
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "text": "Application Details and Deadline",
+      "type": "heading",
+      "level": 2
+    },
+    {
+      "id": "b5",
+      "text": "Application Portal: CMS Student Profile\nApplication Deadline: 25 September 2026",
+      "type": "paragraph",
+      "links": [
+        {
+          "href": "https://cms.bahria.edu.pk/",
+          "text": "CMS Student Profile"
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "text": "Students are advised to submit complete applications within the stipulated timeline. Applications received after the deadline will not be entertained.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b7",
+      "text": "For further information, please refer to the CMS portal and respective CU websites. Need-based scholarship applicant and awardee information will be kept confidential and must not be shared publicly.",
+      "type": "paragraph"
+    }
+  ],
+  "doc_id": "page:10127@v1",
+  "source": {
+    "url": "https://www.bahria.edu.pk/page/RedirectToPageTemplate?pageContentId=10127&websiteId=1",
+    "final_url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=10127&websiteId=1",
+    "fetched_at": "2026-09-29T12:27:13+05:00",
+    "content_type": "text/html",
+    "raw_snapshot": "s3://bahria-raw-files/www.bahria.edu.pk/pages/bu-financial-assistance-scholarship-scheme-fall-2026__page-10127/2026-09-29_12-27__version-1.html",
+    "canonical_key": "page:10127"
+  },
+  "language": "en",
+  "warnings": [],
+  "extraction": {
+    "ocr": false,
+    "method": "template:bu_standard",
+    "warnings": [],
+    "text_source": "html",
+    "content_hash": "sha256:4b4cd1c28b7e0b260d1843a1fcc0ed409e882adefae8c12556061cd75b1d04e4"
+  }
+}

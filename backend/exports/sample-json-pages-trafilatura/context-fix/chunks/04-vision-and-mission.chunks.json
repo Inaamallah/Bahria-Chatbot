@@ -1,0 +1,53 @@
+[
+  {
+    "chunk_id": "page:3460#c1",
+    "position": 1,
+    "kind": "text",
+    "recipe": "whole_page",
+    "breadcrumb": "Karachi Campus > Vision & Mission",
+    "body_words": 133,
+    "blocks": [
+      "b3",
+      "b5",
+      "b6",
+      "b8",
+      "b10"
+    ],
+    "text": "Karachi Campus > Vision & Mission\n\nVision:\nTo become a knowledge and creativity driven international university that contributes towards the development of society.\nMission:\nTo ensure academic excellence through the deliverance of quality education and applied research in a collegiate environment\nhaving strong linkages with industry and international community to meet the social challenges.\nCore Values:\n• Integrity\n• Creativity\n• Excellence\n• Positivity\n• Tolerance\n• Humanity\n• Self Discipline\nCore Values > Mapping of PEOs to university vision and mission: PEOs: PEO 1; University Vision: ✓\nCore Values > Mapping of PEOs to university vision and mission: PEOs: PEO 2; University Vision: ✓\nCore Values > Mapping of PEOs to university vision and mission: PEOs: PEO 3; University Vision: ✓\nCore Values > Mapping of PEOs to university vision and mission: PEOs: PEO 4; University Vision: ✓",
+    "meta": {
+      "ocr": false,
+      "url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=3460&WebsiteID=5",
+      "gaps": [],
+      "part": 1,
+      "parts": 1,
+      "terms": [],
+      "title": "Vision & Mission",
+      "campus": "KHI",
+      "recipe": "whole_page",
+      "clauses": null,
+      "campuses": null,
+      "language": "en",
+      "page_type": "general",
+      "pdf_pages": null,
+      "department": null,
+      "source_key": "page:3460",
+      "table_rows": {
+        "b10": [
+          [
+            1,
+            4
+          ]
+        ]
+      },
+      "title_from": "page",
+      "term_status": null,
+      "content_hash": "sha256:1b19286795f9eebd5743ddbf6a1996eeb7054bf785b57f41309fe2ccece85489",
+      "last_checked": "2026-10-12T18:16:31+00:00",
+      "page_version": 2,
+      "campus_source": "sub-site",
+      "overlap_words": 0,
+      "linked_from_campus": null,
+      "table_titles_repeated": null
+    }
+  }
+]

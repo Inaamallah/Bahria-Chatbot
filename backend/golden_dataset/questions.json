@@ -1,0 +1,496 @@
+{
+  "faculty:index#c60": {
+    "question_type": "factual",
+    "question": "who heads physiology at the islamabad medical campus?",
+    "expected_answer": "Prof. Dr. Ghulam Mustafa Lodhi is HOD Physiology (Health Sciences Islamabad Campus)."
+  },
+  "file:007410a4-3b68-441a-b1b0-3791c99f462f#c71": {
+    "question_type": "yes/no",
+    "question": "is the eye anatomy part of first year BDS module 3 at the karachi dental college?",
+    "expected_answer": "Yes. Module III includes explaining the gross anatomical features of the eye with its neurovascular supply."
+  },
+  "file:0189a3f0-698f-4ce1-8ed0-76f6a2826d02#c177": {
+    "question_type": "factual",
+    "question": "nums private sector mbbs open merit 2025-26, candidate 512570 got what aggregate",
+    "expected_answer": "75.6259242 (S.No 5459, Sanila Sajid)."
+  },
+  "file:0387376f-344c-4169-ba26-cf903c20b474#c30": {
+    "question_type": "yes/no",
+    "question": "2nd year mbbs karachi gut module - do we cover glycolysis and the krebs cycle?",
+    "expected_answer": "Yes. Module IV A (GIT & Carbohydrate Metabolism) includes glycolysis, TCA cycle, gluconeogenesis and the HMP shunt."
+  },
+  "file:0908e499-881e-4a27-9a26-5fe358039c09#c103": {
+    "question_type": "factual",
+    "question": "what's in the chemical pathology course CPT 209 and how many credits",
+    "expected_answer": "3 credit hours (2+1): urea, uric acid, creatinine, blood lipids, hormones, tumour markers, inborn errors and related disorders; practicals on kidney function, lipid profile and hormone/tumour marker tests."
+  },
+  "file:09790bfd-c088-4f6c-9910-632411288fec#c101": {
+    "question_type": "factual",
+    "question": "bahria dental karachi first BDS merit list 2025-26 what score did position 1389 have",
+    "expected_answer": "86.78013636 (Hafeez U Rehman, candidate 538238), list dated 03-Feb-26."
+  },
+  "file:0a1e56e1-939b-435c-ad61-668b03e25df3#c6": {
+    "question_type": "factual",
+    "question": "when is the shipping operations class for BS maritime business 6th semester?",
+    "expected_answer": "Wednesday 11:30-12:30 in E-504, taught by Mr. Moazzam Hassan."
+  },
+  "file:0d8025a9-9c7d-44a0-bf60-49ade01dfabb#c29": {
+    "question_type": "factual",
+    "question": "what type of questions are in the phd comprehensive exam paper",
+    "expected_answer": "Preferably MCQs, SEQs and fill-in-the-blanks (descriptive questions allowed), made from the courses taken in coursework; submitted sealed to the HOD, signed by both examiners."
+  },
+  "file:0dded447-fccb-4f90-a0de-1f10795936e4#c28": {
+    "question_type": "how-to",
+    "question": "my MS thesis involves people as participants, how do i get ethics clearance",
+    "expected_answer": "Fill Ethical Review Form Part-I. If every answer is 'No' approval is automatic; if any answer is 'Yes' you also fill Part-II, which the Ethical Review Committee reviews."
+  },
+  "file:111a4f1b-eb42-4c3a-a804-69b0220424a9#c1": {
+    "question_type": "yes/no",
+    "question": "does bahria publish its finances every year?",
+    "expected_answer": "Yes. It publishes an annual report with a Budget and Finance section where financial reports are presented."
+  },
+  "file:18617d60-a4a1-42d8-b4e8-128151a2a309#c24": {
+    "skipped": "Stationery item list from a procurement tender; no realistic student or visitor question."
+  },
+  "file:1bc48aa1-b0eb-4b70-8d95-3a91b35916c9#c29": {
+    "skipped": "Same blank PhD examiner form text as the PhD form chunk sampled just before it (another copy); a second question would duplicate it."
+  },
+  "file:1bf250e7-3bd5-442d-9c1e-87bd8f6b2e95#c304": {
+    "question_type": "factual",
+    "question": "pm laptop scheme phase 4 provisional list, what's the status for H-11 BS CS 2nd semester students",
+    "expected_answer": "They are marked 'Waiting' on the provisional merit list (Phase IV, Bahria University)."
+  },
+  "file:26052d3a-7fb8-483a-9b6b-164e1e93f8fb#c36": {
+    "question_type": "factual",
+    "question": "which companies are doing r&d at the PMSTP science park with BU",
+    "expected_answer": "M/s Stingray, KESTRAL, Tapsys, Paysys and Crystal Systems group; the space is over 50,000 sq ft and over 80% occupied."
+  },
+  "file:2bfb068d-cbe5-4653-998c-cd63d874b272#c140": {
+    "question_type": "yes/no",
+    "question": "can i pick chinese or french as an elective in the maritime program?",
+    "expected_answer": "Yes. Elective list includes Arabic (HSS 109), Chinese (HSS 163) and French (HSS 160), 2 credit hours each."
+  },
+  "file:3350c02e-e808-42e1-a162-32c94ee45964#c25": {
+    "question_type": "factual",
+    "question": "how early does a campus have to announce its admission schedule",
+    "expected_answer": "By S-10 weeks (ten weeks before the semester starts), following the Admission Plan; the semester start date may not change."
+  },
+  "file:5935f648-7213-49fd-9490-0ab447fad4e2#c155": {
+    "question_type": "factual",
+    "question": "NUMS BDS overall merit private dental colleges, candidate 513251 aggregate?",
+    "expected_answer": "78.64377, merit no 4470 (Syeda Ayesha Mati)."
+  },
+  "file:5c46e155-e2a4-48a0-b412-58fcc44cca88#c57": {
+    "question_type": "reasoning",
+    "question": "what does the disability law say should happen if a disabled person gets abused",
+    "expected_answer": "The agency told about it must investigate immediately and act, and move the victim to a safe place for protected housing at no cost to the victim."
+  },
+  "file:5dac9595-b48f-476a-a6d4-83eaefcedee0#c239": {
+    "question_type": "factual",
+    "question": "bahria medical karachi second MBBS merit list, what aggregate was at no. 5806",
+    "expected_answer": "74.5107727 (Sahal Sohail), list dated 07-Jan-26."
+  },
+  "file:60ab2b86-6488-4362-b1f6-df71d4731160#c5": {
+    "question_type": "factual",
+    "question": "who checks the quality of universities in pakistan",
+    "expected_answer": "The Pakistan Quality Assurance Agency (QAA), set up in 2005 by the Government through HEC."
+  },
+  "file:69821e5a-2be7-4d84-8e6d-61ba18478b57#c4": {
+    "question_type": "how-to",
+    "question": "how do i prove my disability when applying to BU",
+    "expected_answer": "With a disability certificate from the National/Provincial Council for the Rehabilitation of Disabled Persons, a CNIC with the disability logo, or proof of registration."
+  },
+  "file:6dcd82fd-6829-4702-885a-66b95189feb5#c7": {
+    "question_type": "yes/no",
+    "question": "if i already passed a course at another uni do i have to take it again?",
+    "expected_answer": "No. Under Transfer of Credit, a course completed at an HEC-recognised university is credited and need not be repeated."
+  },
+  "file:7492763e-1e79-4b2f-b4c5-3a3b56ca4ce9#c4": {
+    "question_type": "factual",
+    "question": "what's the CHPE course at the karachi health sciences campus",
+    "expected_answer": "Certificate in Health Professions Education: case-based training for healthcare professionals in teaching, learning and assessment; the 2nd batch's first contact session (21-25 Aug) had 38 participants."
+  },
+  "file:769096ae-4bdf-45f8-aa51-2c77eabf0238#c23": {
+    "skipped": "OCR text of a scanned annual report; the words are garbled and cannot be read reliably."
+  },
+  "file:78281edf-4b06-4de2-b039-0e3aa5931ba0#c1": {
+    "question_type": "reasoning",
+    "question": "what happens if i keep breaking the dress code at the karachi medical campus",
+    "expected_answer": "1st time a written warning, 2nd time a Rs 5,000 fine, 3rd time barred from attending classes."
+  },
+  "file:7a3d5c1f-e823-459d-ad80-aa68bd41cbd1#c38": {
+    "question_type": "reasoning",
+    "question": "if i come first in the CS admission merit list do i get any fee off",
+    "expected_answer": "Yes, if you score at least 70%: the 1st position holder gets a 75% tuition fee waiver (2nd 50%, 3rd 30%)."
+  },
+  "file:7ee35795-119a-4591-8c44-f93da14e5044#c46": {
+    "question_type": "how-to",
+    "question": "how do i qualify for the uni's laptop loan",
+    "expected_answer": "Be a UG student in semester 2-6 with CGPA 2.5+ (annual system: 2nd/3rd year with 50%) and show financial need; campus and head office committees review and the Rector approves."
+  },
+  "file:8a20d607-4bfc-4e6b-859f-e8d369dac187#c228": {
+    "question_type": "yes/no",
+    "question": "is there a blockchain elective for engineering students?",
+    "expected_answer": "Yes. CEN 429 Introduction to Block Chain Technologies, 3 credit hours, no prerequisite."
+  },
+  "file:97fa06e0-32b2-4214-90d3-4e737bb1ad71#c120": {
+    "question_type": "factual",
+    "question": "candidate 514302 on bahria dental's second BDS list, what's the position",
+    "expected_answer": "5652 (Mishal Shehzadi), aggregate 75.01077273, list dated 09-Feb-26."
+  },
+  "file:9cf02ff4-b947-44a9-8f38-7ad73bac53ab#c44": {
+    "question_type": "factual",
+    "question": "in 3rd year forensic medicine how do we work out someone's age",
+    "expected_answer": "By examining the teeth and by X-rays of bone ossification."
+  },
+  "file:9e1f9ab0-55cd-4d89-800a-8de75f34b219#c1": {
+    "question_type": "factual",
+    "question": "which books are recommended for forensic medicine in 3rd year mbbs",
+    "expected_answer": "Parikh's Textbook of Medical Jurisprudence, Forensic Medicine & Toxicology; Practical Manual of Forensic Medicine & Toxicology by Dr. Noreen Farid; Principal & Practice of Forensic Medicine & Toxicology by Dr. Nasib R. Awan."
+  },
+  "file:a0e88465-da78-4359-bb30-a56a0b04d341#c186": {
+    "question_type": "factual",
+    "question": "engineering management masters h-11, what's in semester 2",
+    "expected_answer": "EMG 601 Engineering Project Management, EMG 604 Quality Engineering and Elective-1, 9 credits total."
+  },
+  "file:ad80c6fb-2acc-4f4e-9050-c902586ec21c#c6": {
+    "question_type": "factual",
+    "question": "when were single use plastics supposed to get banned on campus",
+    "expected_answer": "Phase 4 (implementation, banning single-use plastics on campuses): 15 Feb - 15 April 2024."
+  },
+  "file:add2c8b4-c266-4351-bd11-c90574d24d23#c137": {
+    "question_type": "yes/no",
+    "question": "does the 8th semester neuro clinical practice in physical therapy cover hip and groin pain screening?",
+    "expected_answer": "Yes. It covers screening the lower quadrant: buttock, hip, groin, thigh and leg."
+  },
+  "file:af60b614-851d-4b9a-be6d-52dfdfce4e32#c5": {
+    "question_type": "factual",
+    "question": "which BUCPT student won badminton gold",
+    "expected_answer": "Sabiha Laghari, women's singles at the AKU Olympiad on April 27, 2025."
+  },
+  "file:b3585135-8254-4fac-883c-b96adb5ad0c9#c298": {
+    "question_type": "yes/no",
+    "question": "did lahore BS CS 3rd semester students get picked in the laptop scheme list of 9 july?",
+    "expected_answer": "No. The listed Lahore BS CS 3rd-semester students are marked 'Not Selected'."
+  },
+  "file:bc6e597b-797e-4524-8ead-6bdf8827bd07#c51": {
+    "question_type": "yes/no",
+    "question": "can i retake a final if i was in hospital",
+    "expected_answer": "Yes. Retakes are allowed only for situations such as the student's own hospitalisation; missing the final otherwise gives an F."
+  },
+  "file:bc86c3b1-9010-485b-a564-d1e9aff95c8d#c27": {
+    "question_type": "how-to",
+    "question": "how do i appeal a harassment committee decision",
+    "expected_answer": "Appeal within 30 days of the decision to a three-member Appellate Body appointed by the VC (or, under the 2010 Act, to the Ombudsman)."
+  },
+  "file:c0772ffa-bdda-4db0-98c2-a50d54cc9cdb#c10": {
+    "question_type": "how-to",
+    "question": "what test score do i need for MS/MPhil and how do i apply",
+    "expected_answer": "GAT/GRE General with 50%, or the BU test with 50%; submit the prescribed form with documents to the campus Admission Office; the department committee checks, interviews and evaluates your research proposal."
+  },
+  "file:c4f236fd-5f24-4673-b366-0110c973ed4c#c541": {
+    "question_type": "factual",
+    "question": "bs nursing final semester in the new roadmap, how many credits",
+    "expected_answer": "15 credit hours under the road map aligned with the new HEC UG policy (14 under the old one)."
+  },
+  "file:c9876742-9aeb-45ca-93b7-9a4513621655#c38": {
+    "question_type": "how-to",
+    "question": "BDS final year karachi, how do i meet my mentor",
+    "expected_answer": "Each group has a mentor teacher; meet them once a month on the third Thursday in their office. Unresolved issues go to the head mentor, then the Principal."
+  },
+  "file:dbf6b893-ea91-4614-8e6c-634381ae88d1#c2": {
+    "question_type": "yes/no",
+    "question": "in 4th year mbbs are exam questions just from one subject?",
+    "expected_answer": "No. Questions integrate several disciplines (surgery, anatomy, physiology, genetics, pathology)."
+  },
+  "file:dde2c45f-8e2b-45a8-86ec-1355a8d80de5#c34": {
+    "question_type": "reasoning",
+    "question": "why does the uni care about students' health",
+    "expected_answer": "Staying healthy reduces the chance of falling behind and missing curriculum targets, and illness also affects family; the aim is a safe, healthy environment at all campuses."
+  },
+  "file:e4a7f617-b267-4072-815b-0c79ef71ad2f#c189": {
+    "question_type": "yes/no",
+    "question": "3rd year BDS islamabad, do we learn about drug interactions in dental practice?",
+    "expected_answer": "Yes. Discussing drug interactions among commonly used drugs in dental practice is a learning objective."
+  },
+  "file:e5ddd717-f116-4c26-bfce-8d41764007a7#c3": {
+    "question_type": "factual",
+    "question": "how many people attended the ob/gyn workshop at pns shifa",
+    "expected_answer": "67 participants, 30-31 August 2024, for MCPS and FCPS residents."
+  },
+  "file:fba5713a-0270-411c-a5c7-2ff96678e727#c18": {
+    "question_type": "yes/no",
+    "question": "is there a quota for overseas pakistanis' kids?",
+    "expected_answer": "Yes. 5% for children of Overseas Pakistanis, undergraduate programmes only."
+  },
+  "file:ffbc502d-985d-42c5-9273-9cbd2e1131f5#c36": {
+    "question_type": "yes/no",
+    "question": "can boys wear sandals at bahria?",
+    "expected_answer": "No. Male students must wear dress/casual shoes or joggers with socks (no sandals)."
+  },
+  "file:images/content_photos/3cbac511-40be-49be-88cf-6842ee097dca.jpg#c1": {
+    "question_type": "how-to",
+    "question": "how do i submit a bid for the telephone exchange tender for the karachi dental college",
+    "expected_answer": "Through E-PADS Version 2 only (ref P125818), with a Rs 5,000 non-refundable pay order to Bahria University Islamabad; also deposit a hard copy and original bid security at the listed offices. Single stage, one envelope."
+  },
+  "page:10079#c3": {
+    "question_type": "yes/no",
+    "question": "if i fill the startup competition form am i guaranteed a spot?",
+    "expected_answer": "No. Registration is complete only with the form plus proof of payment, and it does not guarantee selection."
+  },
+  "page:10085#c1": {
+    "question_type": "yes/no",
+    "question": "my application no is 3559, am i on the BS IT list at E-8",
+    "expected_answer": "Yes. Merit no 791 on the BS(IT) 6th merit list (Fall 2026), interview 07-Sep-2026 at 9:00 AM."
+  },
+  "page:10086#c1": {
+    "question_type": "factual",
+    "question": "who is head of earth and environmental sciences at karachi campus",
+    "expected_answer": "Dr. Shaista Mahmud, Associate Professor."
+  },
+  "page:10135#c1": {
+    "question_type": "how-to",
+    "question": "how do i apply for HEC need based scholarship at IPP karachi",
+    "expected_answer": "Download the form and criteria from the HEC website and submit the completed form with documents to the IPP Admission Office by 25 September 2026."
+  },
+  "page:10137#c1": {
+    "question_type": "how-to",
+    "question": "how do i apply for the financial assistance scholarship for fall 2026",
+    "expected_answer": "Log in to your student profile, open 'Available Scholarship', open the form, fill it and submit; print it and hand it in with documents to the IPP Admission Office by 25 September 2026."
+  },
+  "page:10178#c3": {
+    "question_type": "factual",
+    "question": "media studies conference at E-8, how much do students pay and when are papers due",
+    "expected_answer": "Students (on-site) pay PKR 2,500; submission deadline 25 October 2026; conference 07-08 December 2026."
+  },
+  "page:3172#c4": {
+    "question_type": "factual",
+    "question": "lahore campus fall 2026 - last day to apply and when classes begin",
+    "expected_answer": "Admissions close 3 Sep 2026; regular classes start 31 Aug 2026 (weekend classes 28 Aug 2026)."
+  },
+  "page:3190#c1": {
+    "question_type": "factual",
+    "question": "who's the dean of humanities and social sciences",
+    "expected_answer": "Dr. Farrukh Shahzad."
+  },
+  "page:4577#c8": {
+    "question_type": "factual",
+    "question": "computer engineering karachi final semester how many credit hours",
+    "expected_answer": "16 credit hours (Project-II, CEDE-III, CEDE-IV, MDEE-II, Social Science Elective-II, plus non-credit Seerah-II)."
+  },
+  "page:4663#c2": {
+    "question_type": "reasoning",
+    "question": "i'm a psychology grad applying for MS, how much of the entry test is my own subject",
+    "expected_answer": "Humanities & Social Sciences applicants take MS Test B: 50% relevant subject, 25% verbal, 10% quantitative, 15% analytical (100 MCQs in 120 minutes)."
+  },
+  "page:4667#c1": {
+    "question_type": "factual",
+    "question": "when do i pay the degree fee",
+    "expected_answer": "Rs 10,000 with the last semester fee (1.5-year programmes pay it in the 1st semester); MPhil Rs 30,000 and PhD (Health Sciences) Rs 40,000 per the fee structure."
+  },
+  "page:4734#c6": {
+    "question_type": "factual",
+    "question": "what research areas does the PhD electrical engineering at H-11 cover",
+    "expected_answer": "Digital and analogue electronics, communication, signal processing, multimedia, computer vision, advanced controls for robotics and micro/nano-electronics."
+  },
+  "page:5106#c4": {
+    "question_type": "factual",
+    "question": "BS english E-8 merit list, when is the interview",
+    "expected_answer": "13 August 2026 at 9:30 AM (Fall 2026 merit list)."
+  },
+  "page:5213#c5": {
+    "question_type": "factual",
+    "question": "application 5433 on the BS IR second list, what's my merit number",
+    "expected_answer": "652 (ESHALEMAN); interview 18 August 2026, 9:00 AM."
+  },
+  "page:5237#c3": {
+    "question_type": "yes/no",
+    "question": "is application 3711 on the accounting and finance third merit list at E-8?",
+    "expected_answer": "Yes. Merit no 656 (Nabeeha Faisal), interview 27 August 2026, 9:00 AM."
+  },
+  "page:5334#c1": {
+    "question_type": "reasoning",
+    "question": "i already have a fee concession, can i also apply for a merit scholarship",
+    "expected_answer": "No. Students already receiving a scholarship or fee concession are not eligible for another one (naval wards can avail only one benefit at a time)."
+  },
+  "page:5363#c3": {
+    "question_type": "factual",
+    "question": "when is the second IQC meeting at E-8",
+    "expected_answer": "24 April 2025, held under the HEC revised QA framework with all IQC members."
+  },
+  "page:5411#c1": {
+    "question_type": "factual",
+    "question": "is dr hina shakir in karachi's software engineering dept, what's her rank",
+    "expected_answer": "Yes, Associate Professor."
+  },
+  "page:5562#c3": {
+    "question_type": "factual",
+    "question": "bs geology h-11 first semester, how many credits",
+    "expected_answer": "19 credit hours (Functional English, Physics and lab, Intro to Computers & Programming and lab, Pakistan Studies, Physical & General Geology)."
+  },
+  "page:5636#c2": {
+    "question_type": "factual",
+    "question": "who leads the environmental science research group at h-11",
+    "expected_answer": "Dr. Aansa Rukya Saleem, Senior Associate Professor, Earth and Environmental Sciences."
+  },
+  "page:8023#c2": {
+    "question_type": "factual",
+    "question": "bs economics E-8 phase 2 list interview date",
+    "expected_answer": "28 August 2026 at 9:00 AM."
+  },
+  "page:8049#c1": {
+    "question_type": "factual",
+    "question": "who can supervise a phd in media studies on AI and society",
+    "expected_answer": "Prof. Dr. Shabir Hussain (shabir.buic@bahria.edu.pk), with Dr. Farrukh Shahzad and Dr. Mohsin Hassan Khan as listed supervisors."
+  },
+  "page:8244#c2": {
+    "question_type": "factual",
+    "question": "how many credit hours is the MS environmental policy and management and is an internship required",
+    "expected_answer": "30 credit hours (12 core, 12 electives, 6 thesis); the internship is mandatory."
+  },
+  "page:8400#c5": {
+    "question_type": "yes/no",
+    "question": "is meezan bank one of bahria's corporate partners?",
+    "expected_answer": "Yes, listed among the industrial partners."
+  },
+  "page:8843#c3": {
+    "question_type": "factual",
+    "question": "H-11 electrical engineering merit list, interview date",
+    "expected_answer": "6 August 2026 (Fall 2026, BEE)."
+  },
+  "page:8849#c8": {
+    "question_type": "factual",
+    "question": "where is the BS software engineering interview at H-11",
+    "expected_answer": "H-11/4, Level 4, HOD SE Office, Thursday 6 August 2026."
+  },
+  "page:8949#c2": {
+    "question_type": "factual",
+    "question": "when did the self review team visit karachi campus for MS and PhD programs",
+    "expected_answer": "3 November 2025, with the exit meeting on 6 November 2025."
+  },
+  "roadmap:138#c1": {
+    "question_type": "yes/no",
+    "question": "can i get into masters in government and public policy with a 2.0 cgpa?",
+    "expected_answer": "Yes. 16 years of education with CGPA 2.0/4.0 (or 50% in the annual system) meets the requirement."
+  },
+  "roadmap:148#c3": {
+    "question_type": "factual",
+    "question": "mphil pharmacology which electives can i choose",
+    "expected_answer": "Tissue Processing, Drug Bio-screening & Herbal Medications, Neuropharmacology, Endocrine & GI Pharmacology, Chemotherapy, Toxicology, Pharmacogenetics, Autacoids & Analgesics, Age-specific Pharmacology, Dental Pharmacology."
+  },
+  "roadmap:207#c2": {
+    "question_type": "factual",
+    "question": "phd geology first semester courses",
+    "expected_answer": "GEO 801 Tectonic Evolution of Pakistan, GEO 802 Geosciences Seminar and an elective."
+  },
+  "roadmap:214#c3": {
+    "question_type": "yes/no",
+    "question": "is bahria's phd in law focused on commercial law?",
+    "expected_answer": "Yes. It studies law in the commercial world with specialist commercial and industrial topics."
+  },
+  "roadmap:224#c1": {
+    "question_type": "reasoning",
+    "question": "if i do the ADP in business can i later move to a full BBA",
+    "expected_answer": "Yes. ADP students can be admitted to BBA 5th semester under the university's transfer of credit rules."
+  },
+  "roadmap:236#c2": {
+    "question_type": "factual",
+    "question": "core courses for MS cyber security",
+    "expected_answer": "CYC 701 Data and Software Security, EET 702 Advanced Networks Security, ESC 701 Research Methodology (9 credits)."
+  },
+  "roadmap:27#c8": {
+    "question_type": "yes/no",
+    "question": "does the BBA have an elective on tech entrepreneurship?",
+    "expected_answer": "Yes. ENT 619 Technology Entrepreneurship."
+  },
+  "roadmap:36#c6": {
+    "question_type": "factual",
+    "question": "what do we study in 3rd semester of BS robotics",
+    "expected_answer": "17 credit hours: Linear Algebra & Differential Equations, OOP + lab, Embedded Systems Design + lab, Probability & Statistics, Engineering Workshop, a humanities elective."
+  },
+  "roadmap:37#c8": {
+    "question_type": "factual",
+    "question": "software engineering last semester, how many credits are left",
+    "expected_answer": "14 credit hours: Final Year Project II, Engineering Electives IV and V, MDEE-II."
+  },
+  "roadmap_list:graduate#c3": {
+    "question_type": "reasoning",
+    "question": "which masters at h-11 has the most credit hours",
+    "expected_answer": "MS (Clinical Psychology) with 39 credit hours."
+  },
+  "roadmap_list:undergraduate#c3": {
+    "question_type": "factual",
+    "question": "how many credit hours is BS CS at E-8",
+    "expected_answer": "132 credit hours over 4 years."
+  },
+  "url:/home/academicroadmapdetails?roadmapid=101#c2": {
+    "question_type": "yes/no",
+    "question": "does the MBA marketing track have a digital marketing course?",
+    "expected_answer": "Yes. MKT 689 Digital Marketing (also Social Media Marketing and Digital Analytics)."
+  },
+  "url:/home/facultydetails?facultyid=1092#c2": {
+    "question_type": "yes/no",
+    "question": "has dr khalil ullah mohammad published anything on covid and banks?",
+    "expected_answer": "Yes, e.g. 'Bank Capital Structure Dynamics and Covid-19: Evidence from South Asia'."
+  },
+  "url:/home/facultydetails?facultyid=1149#c1": {
+    "question_type": "factual",
+    "question": "dr huma rao's email and what she researches",
+    "expected_answer": "humarao.buhsck@bahria.edu.pk; biotechnology, molecular biology, genetic diversity analysis, molecular diagnostics, plant tissue culture, mushroom cultivation."
+  },
+  "url:/home/facultydetails?facultyid=125#c2": {
+    "question_type": "reasoning",
+    "question": "which faculty member studied depression in new mothers in pakistan",
+    "expected_answer": "Dr. Urooj Sadiq, e.g. 'Perceived lack of social support and depression among postnatal women in Pakistan'."
+  },
+  "url:/home/facultydetails?facultyid=230#c1": {
+    "question_type": "factual",
+    "question": "when did dr afsheen nazar become assistant professor",
+    "expected_answer": "26 August 2025, at BUHSCK (Senior Lecturer before that)."
+  },
+  "url:/home/facultydetails?facultyid=247#c3": {
+    "question_type": "reasoning",
+    "question": "who wrote about fluoride being harmful in the bahria medical journal",
+    "expected_answer": "Dr. Inayat Hussain Thaver: 'Keep Away from Fluoride: A Toxin for Human Health'."
+  },
+  "url:/home/facultydetails?facultyid=3#c4": {
+    "question_type": "reasoning",
+    "question": "which islamabad teacher presented on spotting plant diseases with deep learning",
+    "expected_answer": "Dr. Muhammad Asfand-e-Yar: 'Image Based Plant Disease Detection - A deep Learning Approach' (Intellisys, Amsterdam)."
+  },
+  "url:/home/facultydetails?facultyid=374#c2": {
+    "question_type": "yes/no",
+    "question": "has dr ghazala jawwad done covid research?",
+    "expected_answer": "Yes, e.g. on obesity and COVID-19 outcomes and on predicting Omicron outcomes."
+  },
+  "url:/home/facultydetails?facultyid=408#c2": {
+    "question_type": "yes/no",
+    "question": "did engineer muhammad saim publish work on detecting eye disease?",
+    "expected_answer": "Yes: 'Fundus Image-Based Detection and Grading of Macular Edema Using Robust Macula Localization' (IEEE Access)."
+  },
+  "url:/home/facultydetails?facultyid=418#c1": {
+    "question_type": "how-to",
+    "question": "how can i contact dr adil ali raja",
+    "expected_answer": "Email adilali.buic@bahria.edu.pk or phone 9259500 ext 3215 (Senior Assistant Professor, Electrical Engineering)."
+  },
+  "url:/home/facultydetails?facultyid=557#c4": {
+    "question_type": "factual",
+    "question": "what has dr bakhtiar ali presented on innovation",
+    "expected_answer": "e.g. 'Impacts of Innovation on organizational resilience and economic growth' (8th South Asian International Conference, Islamabad) and 'Innovation through Knowledge Sharing Process' (hosiery in Faisalabad)."
+  },
+  "url:/home/facultydetails?facultyid=897#c1": {
+    "question_type": "factual",
+    "question": "where did dr noshi iram zaman do her phd and in what",
+    "expected_answer": "Clinical Psychology, 2015, Institute of Clinical Psychology, University of Karachi."
+  },
+  "url:/home/facultydetails?facultyid=947#c1": {
+    "question_type": "factual",
+    "question": "what does bibi amna research",
+    "expected_answer": "AI and deep learning for bioinformatics, agriculture and healthcare; Lecturer at E-8 since 15 Jan 2025."
+  },
+  "url:/home/facultydetails?facultyid=976#c1": {
+    "question_type": "factual",
+    "question": "where did dr asif qureshi get his phd",
+    "expected_answer": "Universiti Utara Malaysia, 2018 (HRM)."
+  }
+}

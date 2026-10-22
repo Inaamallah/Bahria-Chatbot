@@ -1,0 +1,215 @@
+{
+  "run_id": "20260929-122407",
+  "today": "2026-09-29",
+  "options": {
+    "follow": 0,
+    "js": false,
+    "embed": false,
+    "refetch": false
+  },
+  "tools": [
+    "tesseract: C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+    "ocrmypdf: MISSING — pip install ocrmypdf (needs Tesseract + Ghostscript: winget install ArtifexSoftware.GhostScript)"
+  ],
+  "requests_made": 0,
+  "rows": [
+    {
+      "key": "url:/home/academicroadmap?programtype=UnderGraduate",
+      "url": "https://www.bahria.edu.pk/Home/AcademicRoadmap?programType=UnderGraduate",
+      "href": "url-home-academicroadmap-programtype-undergraduate-4601caa9/report.html",
+      "page_type": "programme_catalogue",
+      "method": "template:bu_standard",
+      "blocks": 97,
+      "tables": 41,
+      "rows": 99,
+      "outcome": "PASS",
+      "problems": 21,
+      "worst": "hygiene: Every number in a parsed row appears in the raw text — roadmap_id=63 (BS Public Health (BSPH)); roadmap_id=255 (Bachelor of Science in Human Nutrition and Dietetics); roadmap_id=254 (BS Molecular Medicine); roadmap_id=252 (Post Graduate Diploma (PGD) in Thalassemia Management & Care); roadmap_id=64 (BS Public Health (BSPH)); roadmap_id=73 (DPT – Doctor in Physical Therapy); roadmap_id=71 (MBBS); roadmap_id=75 (BS Medical Laboratory Technology); roadmap_id=44 (BS Artificial Intelligence); roadmap_id=234 (BS Computational Mathematics with Artificial Intelligence)",
+      "fixture": "tests\\fixtures\\programme-catalogue\\url-home-academicroadmap-programtype-undergraduate-4601caa9.candidate.json",
+      "problem_list": [
+        {
+          "rank": 1,
+          "category": "wrong numbers or dates",
+          "problem": "hygiene: Every number in a parsed row appears in the raw text — roadmap_id=63 (BS Public Health (BSPH)); roadmap_id=255 (Bachelor of Science in Human Nutrition and Dietetics); roadmap_id=254 (BS Molecular Medicine); roadmap_id=252 (Post Graduate Diploma (PGD) in Thalassemia Management & Care); roadmap_id=64 (BS Public Health (BSPH)); roadmap_id=73 (DPT – Doctor in Physical Therapy); roadmap_id=71 (MBBS); roadmap_id=75 (BS Medical Laboratory Technology); roadmap_id=44 (BS Artificial Intelligence); roadmap_id=234 (BS Computational Mathematics with Artificial Intelligence)"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "hygiene: No text duplicated inside the document — 7 repeated block(s); How to apply BUET / Admission Test Subjects Test Exemption Fee Structure Undergr; Program Title | Duration | Credit Hours BS Public Health (BSPH) | 4 Years | 133; Program Title | Duration | Credit Hours BS (Islamic Studies) | 4 Years | 4"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: footer text (campus address / links) — Institute of Professional Psychology, Karachi"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b4: Community Medicine and public health +"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b5: Program Title | Duration | Credit Hours BS Public Health (BSPH) | 4 Years | 133"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b10: Community Medicine and Public Health +"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b11: Program Title | Duration | Credit Hours BS Public Health (BSPH) | 4 Years | 133"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b32: Humanities & Social Sciences +"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b35: Program Title | Duration | Credit Hours BS (Islamic Studies) | 4 Years | 4"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b47: Program Title | Duration | Credit Hours Advance Diploma in Clinical Psychology (ADCP) | 1 Year | 30 BS Psychology | 4 Ye"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b51: Program Title | Duration | Credit Hours Bachelor of Computer Engineering (BCE) | 4 Years | 140 Post Graduate Diploma in "
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b54: Earth & Environmental Sciences +"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b57: Program Title | Duration | Credit Hours Bachelor of Electrical Engineering (BEE) | 4 Years | 140 BS Robotics and Intelli"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b61: Program Title | Duration | Credit Hours Bachelor of Software Engineering (BSE) | 4 Years | 139 Post Graduate Diploma in "
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b67: Program Title | Duration | Credit Hours Bachelor of Computer Engineering (BCE) | 4 Years | 140 Post Graduate Diploma in "
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b70: Earth & Environmental Sciences +"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b73: Program Title | Duration | Credit Hours Bachelor of Electrical Engineering (BEE) | 4 Years | 140 BS Robotics and Intelli"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b74: Humanities & Social Sciences +"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b77: Program Title | Duration | Credit Hours BS (Islamic Studies) | 4 Years | 4"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b85: Program Title | Duration | Credit Hours Bachelor of Software Engineering (BSE) | 4 Years | 139 Post Graduate Diploma in "
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b97: Program Title | Duration | Credit Hours Advance Diploma in Clinical Psychology (ADCP) | 1 Year | 30 BS Psychology | 4 Ye"
+        }
+      ],
+      "known": []
+    },
+    {
+      "key": "faculty:index",
+      "url": "https://www.bahria.edu.pk/Home/Faculty",
+      "href": "faculty-index/report.html",
+      "page_type": "faculty_directory",
+      "method": "template:bu_standard",
+      "blocks": 2,
+      "tables": 1,
+      "rows": 1041,
+      "outcome": "PASS",
+      "problems": 2,
+      "worst": "hygiene: No leftover HTML entities (&nbsp;, &amp;) — &amp;",
+      "fixture": "tests\\fixtures\\faculty-directory\\faculty-index.candidate.json",
+      "problem_list": [
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "hygiene: No leftover HTML entities (&nbsp;, &amp;) — &amp;"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "hygiene: No text duplicated inside the document — Assistant Professor | Musculoskeletal, Neurology, Sports, Biomechanics, Orthoped"
+        }
+      ],
+      "known": []
+    },
+    {
+      "key": "url:/home/academicroadmapdetails?roadmapid=63",
+      "url": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=63",
+      "href": "url-home-academicroadmapdetails-roadmapid-63-9e59d77f/report.html",
+      "page_type": "programme_detail",
+      "method": "template:bu_standard",
+      "blocks": 25,
+      "tables": 10,
+      "rows": 1,
+      "outcome": "PASS",
+      "problems": 2,
+      "worst": "hygiene: Every number in a parsed row appears in the raw text — roadmap_id=63 (BS Public Health (BSPH))",
+      "fixture": "tests\\fixtures\\programme-detail\\url-home-academicroadmapdetails-roadmapid-63-9e59d77f.candidate.json",
+      "problem_list": [
+        {
+          "rank": 1,
+          "category": "wrong numbers or dates",
+          "problem": "hygiene: Every number in a parsed row appears in the raw text — roadmap_id=63 (BS Public Health (BSPH))"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "hygiene: No text duplicated inside the document — | * Non-Muslim students shall undertake any University-approved 02 (or more) cre; * Non-Muslim students shall undertake any University-approved 02 (or more) credi; ** Students are Eligible for a 3 Credit Hours internship of 6 – 8 weeks after 4t"
+        }
+      ],
+      "known": []
+    },
+    {
+      "key": "page:3171",
+      "url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=3171&websiteId=1",
+      "href": "page-3171/report.html",
+      "page_type": "general",
+      "method": "template:bu_standard",
+      "blocks": 2,
+      "tables": 1,
+      "rows": 32,
+      "outcome": "PASS",
+      "problems": 1,
+      "worst": "leak: top-menu items — b2: academics · admissions · campus · international",
+      "fixture": "tests\\fixtures\\general\\page-3171.candidate.json",
+      "problem_list": [
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: top-menu items — b2: academics · admissions · campus · international"
+        }
+      ],
+      "known": []
+    }
+  ]
+}

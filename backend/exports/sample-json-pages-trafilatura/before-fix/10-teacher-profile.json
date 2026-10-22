@@ -1,0 +1,195 @@
+{
+  "title": "Bahria University",
+  "blocks": [
+    {
+      "id": "b1",
+      "text": "SADIA SHERAZI",
+      "type": "heading",
+      "level": 2
+    },
+    {
+      "id": "b2",
+      "rows": [
+        [
+          "sadiasherazi.ncmpr@bahria.edu.pk"
+        ],
+        [
+          "Phone Ext.",
+          "+92219924002-6"
+        ],
+        [
+          "Research Areas / Expertise",
+          "Port & Shipping Mgt, Custom Procedures, Coastal Zone Management, Shipping Law"
+        ]
+      ],
+      "type": "table",
+      "header": [
+        "PERSONAL INFORMATION"
+      ],
+      "caption": null,
+      "grid_meta": {
+        "copied": [],
+        "missing": [],
+        "fallback": true,
+        "multiline": [],
+        "title_rows": 0,
+        "header_rows": 1,
+        "cells_written": [
+          1,
+          2,
+          2
+        ],
+        "full_width_rows": []
+      },
+      "title_rows": []
+    },
+    {
+      "id": "b3",
+      "rows": [
+        [
+          "Degree",
+          "Passing Year",
+          "Majors",
+          "University"
+        ],
+        [
+          "MS",
+          "2022",
+          "Maritime Ports & Shipping Management",
+          "Bahria University, Karachi Campus"
+        ],
+        [
+          "Master of Business Administration",
+          "2010",
+          "Maritime Studies",
+          "Bahria University, Karachi Campus"
+        ],
+        [
+          "Bachelors",
+          "1998",
+          "Arts",
+          "Govt College for Women"
+        ],
+        [
+          "TEACHING EXPERIENCE"
+        ],
+        [
+          "Designation",
+          "From",
+          "To",
+          "Organization"
+        ],
+        [
+          "Senior Lecturer",
+          "10-Jun-2010",
+          "Present",
+          "Bahria University"
+        ],
+        [
+          "Assistant Operations Manager",
+          "12-Jan-2007",
+          "30-Jul-2008",
+          "BOML"
+        ],
+        [
+          "Import Data Operator",
+          "01-Sep-2008",
+          "31-Dec-2009",
+          "International Impex"
+        ],
+        [
+          "Import/Export Data Manager",
+          "01-Jan-2006",
+          "31-Dec-2008",
+          "STA International"
+        ]
+      ],
+      "type": "table",
+      "header": [
+        "QUALIFICATION"
+      ],
+      "caption": null,
+      "grid_meta": {
+        "copied": [],
+        "missing": [],
+        "fallback": true,
+        "multiline": [],
+        "title_rows": 0,
+        "header_rows": 1,
+        "cells_written": [
+          4,
+          4,
+          4,
+          4,
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "full_width_rows": []
+      },
+      "title_rows": []
+    },
+    {
+      "id": "b4",
+      "text": "Publications",
+      "type": "heading",
+      "level": 4
+    },
+    {
+      "id": "b5",
+      "text": "Journals",
+      "type": "heading",
+      "level": 5
+    },
+    {
+      "id": "b6",
+      "type": "list",
+      "items": [
+        "Mechanism of Marine Pollution - The Case of Pakistan | Journal of Nautical Eye and Strategic Studies",
+        "The Effectiveness of Public Administration in Maritime Management – The Case Study of Pakistan | Pakistan Journal of Humanities and Social Sciences"
+      ],
+      "ordered": false
+    },
+    {
+      "id": "b7",
+      "text": "Conferences",
+      "type": "heading",
+      "level": 5
+    },
+    {
+      "id": "b8",
+      "type": "list",
+      "items": [
+        "Importance of Marine Industry of Pakistan | 2nd Winter School of Maritime Affairs"
+      ],
+      "ordered": false
+    }
+  ],
+  "doc_id": "url:/home/facultydetails?facultyid=10@v1",
+  "source": {
+    "url": "https://www.bahria.edu.pk/Home/FacultyDetails?facultyId=10",
+    "final_url": "https://www.bahria.edu.pk/Home/FacultyDetails?facultyId=10",
+    "fetched_at": "2026-10-12T20:58:02+05:00",
+    "content_type": "text/html",
+    "raw_snapshot": "s3://bahria-raw-files/www.bahria.edu.pk/pages/bahria-university__url-home-facultydetails-facultyid-10-63186e81/2026-10-12_20-58__version-1.html",
+    "canonical_key": "url:/home/facultydetails?facultyid=10"
+  },
+  "language": "en",
+  "warnings": [
+    "failed_safety_checks: has_h1",
+    "fallback_trafilatura_used"
+  ],
+  "extraction": {
+    "ocr": false,
+    "method": "fallback:trafilatura",
+    "warnings": [
+      "failed_safety_checks: has_h1",
+      "fallback_trafilatura_used"
+    ],
+    "text_source": "html",
+    "content_hash": "sha256:d3279d381f84b432291697e30a8dcc75be077c7ddc517483e0253093ed8710fc"
+  }
+}

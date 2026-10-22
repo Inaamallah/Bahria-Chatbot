@@ -1,0 +1,90 @@
+{
+  "rows": [],
+  "checks": [
+    {
+      "ran": false,
+      "check": "Maths adds up (tuition = rate x credit hours; total = tuition + misc)",
+      "detail": "all fee rows add up",
+      "outcome": null
+    },
+    {
+      "ran": false,
+      "check": "Sensible range (per-credit-hour fee 1,000–50,000)",
+      "detail": "",
+      "outcome": null
+    },
+    {
+      "ran": false,
+      "check": "Big jump (> 30% since last version)",
+      "detail": "no previous version to compare",
+      "outcome": null
+    },
+    {
+      "ran": false,
+      "check": "Empty page (0 rows on a watched page)",
+      "detail": "",
+      "outcome": null
+    },
+    {
+      "ran": false,
+      "check": "Layout changed (expected columns missing / columns differ from last version)",
+      "detail": "",
+      "outcome": null
+    },
+    {
+      "ran": false,
+      "check": "Duplicate term (two pages claim the same term)",
+      "detail": "",
+      "outcome": null
+    },
+    {
+      "ran": true,
+      "check": "Personal data scan",
+      "detail": "pii_blocked: page type is merit_list / name list — never searchable; title and link only",
+      "outcome": "PASS"
+    },
+    {
+      "ran": false,
+      "check": "Missing values",
+      "detail": "",
+      "outcome": null
+    },
+    {
+      "ran": true,
+      "check": "Main content from the template rule (not the fallback)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Page does not need JavaScript",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": false,
+      "check": "OCR text: numbers need human approval",
+      "detail": "text came from OCR",
+      "outcome": null
+    },
+    {
+      "ran": true,
+      "check": "First version of a new critical page",
+      "detail": "no earlier version in the store: one-time human approval before publishing",
+      "outcome": "PASS WITH FLAG"
+    }
+  ],
+  "searchable": false,
+  "page_outcome": "PASS WITH FLAG",
+  "page_reasons": [
+    {
+      "check": "First version of a new critical page",
+      "detail": "no earlier version in the store: one-time human approval before publishing",
+      "outcome": "PASS WITH FLAG"
+    }
+  ],
+  "publish_gate": {
+    "needs_one_time_human_approval": true,
+    "first_version_of_new_critical_page": true
+  }
+}

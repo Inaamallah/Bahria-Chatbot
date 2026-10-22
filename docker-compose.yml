@@ -6,7 +6,8 @@
 
 services:
   postgres:
-    image: postgres:16
+    # PostgreSQL 16 with the pgvector extension (the embedding column of the chunk table)
+    image: pgvector/pgvector:pg16-trixie
     restart: unless-stopped
     environment:
       POSTGRES_DB: ${POSTGRES_DB}
@@ -19,7 +20,7 @@ services:
     volumes:
       - postgres-data:/var/lib/postgresql/data
       # runs once, when the data volume is first created: makes the data_collection login
-      - ./backend/database_migrations/first-start:/docker-entrypoint-initdb.d:ro
+      - ./backend/database/migrations/first-start:/docker-entrypoint-initdb.d:ro
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_ADMIN_USER} -d ${POSTGRES_DB}"]
       interval: 5s

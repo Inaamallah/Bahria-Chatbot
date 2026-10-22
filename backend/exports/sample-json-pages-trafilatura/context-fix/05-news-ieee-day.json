@@ -1,0 +1,77 @@
+{
+  "title": "IEEE Day Celebration on 7th October 2025",
+  "blocks": [
+    {
+      "id": "b1",
+      "text": "IEEE Day Celebration on 7th October 2025",
+      "type": "heading",
+      "level": 1
+    },
+    {
+      "id": "b2",
+      "text": "IEEE Day 2025 Celebration — BUIC Electrical Engineering",
+      "type": "heading",
+      "level": 2
+    },
+    {
+      "id": "b3",
+      "text": "Celebrating innovation, teamwork, and technology for humanity!",
+      "type": "paragraph"
+    },
+    {
+      "id": "b4",
+      "text": "Heartfelt Appreciation",
+      "type": "heading",
+      "level": 3
+    },
+    {
+      "id": "b5",
+      "text": "The Department of Electrical Engineering extends heartfelt appreciation to the IEEE BU Student Body for their enthusiastic and wholehearted participation in the IEEE Day celebrations. Among all the participating groups, IEEE’s representation from Bahria University H11 Campus stood out as one of the largest and most vibrant — a true reflection of teamwork, passion, and dedication to innovation and learning.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b6",
+      "text": "Special thanks to Dr. Maryam Iqbal and Engr. Umair Shahid for their outstanding coordination and efforts in making the event a resounding success.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b7",
+      "text": "A special note of gratitude to Dr. Nowsherwan Shoaib, Chair IEEE Islamabad Section, for gracing the event with his presence and inspiring words. His guidance continues to nurture the spirit of innovation, research, and professional excellence among young engineers.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b8",
+      "text": "Together, We Inspire and Innovate",
+      "type": "heading",
+      "level": 3
+    },
+    {
+      "id": "b9",
+      "text": "Together, we continue to inspire, innovate, and advance technology for humanity!",
+      "type": "paragraph"
+    },
+    {
+      "id": "b10",
+      "text": "#IEEEDay2025 #BahriaUniversity #ElectricalEngineering #IEEEIslamabadSection #Innovation #Leadership #Teamwork #ForHumanity",
+      "type": "paragraph"
+    }
+  ],
+  "doc_id": "page:5524@v2",
+  "source": {
+    "url": "https://www.bahria.edu.pk/page/RedirectToPageTemplate?pageContentId=5524&websiteId=3",
+    "final_url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5524&websiteId=3",
+    "fetched_at": "2026-10-12T18:44:59+05:00",
+    "content_type": "text/html",
+    "raw_snapshot": "s3://bahria-raw-files/www.bahria.edu.pk/pages/bahria-university__page-5524/2026-10-12_18-44__version-2.html",
+    "canonical_key": "page:5524"
+  },
+  "language": "en",
+  "warnings": [],
+  "extraction": {
+    "ocr": false,
+    "method": "template:bu_campus_site",
+    "warnings": [],
+    "text_source": "html",
+    "content_hash": "sha256:3eb4de6f43142af8c3aab3155c2b348258e456ffd82bf06115e90bef0caffa51"
+  }
+}

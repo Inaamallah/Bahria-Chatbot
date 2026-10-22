@@ -1,0 +1,773 @@
+{
+  "rows": [
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 0,
+      "label": "BS Public Health (BSPH) · HSI · Community Medicine and public health",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 1,
+      "label": "Bachelor of Science in Human Nutrition and Dietetics · HSK · Allied Health Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 2,
+      "label": "BS Molecular Medicine · HSK · Allied Health Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 3,
+      "label": "Post Graduate Diploma (PGD) in Thalassemia Management & Care · HSK · Allied Health Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 4,
+      "label": "BS Public Health (BSPH) · HSK · Community Medicine and Public Health",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 5,
+      "label": "DPT – Doctor in Physical Therapy · HSK · DPT",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 6,
+      "label": "BS Medical Laboratory Technology · HSK · Medical Lab Technology",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 7,
+      "label": "BS Nursing · HSK · Nursing",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 8,
+      "label": "BS Accounting and Finance · E8 · Accounting & Finance",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 9,
+      "label": "BS Artificial Intelligence · E8 · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 10,
+      "label": "BS Computational Mathematics with Artificial Intelligence · E8 · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 11,
+      "label": "BS Computer Science · E8 · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 12,
+      "label": "BS Information Technology · E8 · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 13,
+      "label": "Post Graduate Diploma in Artificial General Intelligence (PGD-AGI) · E8 · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 14,
+      "label": "Post Graduate Diploma in Data Engineering and Predictive Analytics · E8 · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 15,
+      "label": "BS Economics · E8 · Economics",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 16,
+      "label": "BS Hospitality and Tourism Management · E8 · Hospitality and Tourism Management (BU-Hashoo School of Hospitality Management)",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 17,
+      "label": "Bachelor of Studies in English · E8 · Humanities & Social Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 18,
+      "label": "BS Development Studies · E8 · Humanities & Social Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 19,
+      "label": "BS International Relations · E8 · Humanities & Social Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 20,
+      "label": "Bachelor of Laws · E8 · Law",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 21,
+      "label": "BS in Business Analytics · E8 · Management Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 22,
+      "label": "Bachelor in Business Administration · E8 · Marketing & Business",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 23,
+      "label": "Bachelor of Studies in Media & Communication Studies · E8 · Media Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 24,
+      "label": "BS Supply Chain Management · E8 · Project Management & Supply Chain Management",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 25,
+      "label": "Advance Diploma in Clinical Psychology (ADCP) · E8 · Psychology",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 26,
+      "label": "BS Psychology · E8 · Psychology",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 27,
+      "label": "BS Psychology (Clinical Psychology) · E8 · Psychology",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 28,
+      "label": "Bachelor of Computer Engineering (BCE) · H11 · Computer Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 29,
+      "label": "Post Graduate Diploma in IC Design · H11 · Computer Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 30,
+      "label": "Associate Degree - Computing · H11 · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 31,
+      "label": "BS Artificial Intelligence · H11 · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 32,
+      "label": "BS Computer Science · H11 · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 33,
+      "label": "Post Graduate Diploma in Generative Artificial Intelligence · H11 · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 34,
+      "label": "BS Environmental Science · H11 · Earth & Environmental Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 35,
+      "label": "BS Geology · H11 · Earth & Environmental Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 36,
+      "label": "BS Geophysics · H11 · Earth & Environmental Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 37,
+      "label": "BS Remote Sensing & GIS · H11 · Earth & Environmental Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 38,
+      "label": "Post Graduate Diploma in Applied Geospatial Technologies · H11 · Earth & Environmental Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 39,
+      "label": "Bachelor of Electrical Engineering (BEE) · H11 · Electrical Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 40,
+      "label": "BS Robotics and Intelligent Systems · H11 · Electrical Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 41,
+      "label": "Post Graduate Diploma in Electrical Power Systems · H11 · Electrical Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 42,
+      "label": "Advance Diploma in Clinical Psychology (ADCP) · H11 · Psychology",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 43,
+      "label": "Advanced Diploma in Infant, Child and Adolescent Mental Health · H11 · Psychology",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 44,
+      "label": "BS Psychology · H11 · Psychology",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 45,
+      "label": "BS Psychology (Clinical Psychology) · H11 · Psychology",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 46,
+      "label": "Bachelor of Software Engineering (BSE) · H11 · Software Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 47,
+      "label": "Post Graduate Diploma in DevOps · H11 · Software Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 48,
+      "label": "ADP Business Administration · KHI · Business Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 49,
+      "label": "Bachelor in Business Administration · KHI · Business Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 50,
+      "label": "Bachelor of Computer Engineering (BCE) · KHI · Computer Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 51,
+      "label": "Post Graduate Diploma in IC Design · KHI · Computer Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 52,
+      "label": "Associate Degree - Computing (Evening) · KHI · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 53,
+      "label": "BS Artificial Intelligence · KHI · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 54,
+      "label": "BS Computer Science · KHI · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 55,
+      "label": "BS Information Technology · KHI · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 56,
+      "label": "Post Graduate Diploma in Generative Artificial Intelligence · KHI · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 57,
+      "label": "BS Environmental Science · KHI · Earth & Environmental Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 58,
+      "label": "BS Remote Sensing & GIS · KHI · Earth & Environmental Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 59,
+      "label": "Post Graduate Diploma in Applied Geospatial Technologies · KHI · Earth & Environmental Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 60,
+      "label": "Bachelor of Electrical Engineering (BEE) · KHI · Electrical Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 61,
+      "label": "BS Robotics and Intelligent Systems · KHI · Electrical Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 62,
+      "label": "Post Graduate Diploma in Electrical Power Systems · KHI · Electrical Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 63,
+      "label": "Bachelor in Social Sciences · KHI · Humanities & Social Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 64,
+      "label": "Bachelor of Studies in English · KHI · Humanities & Social Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 65,
+      "label": "BS Accounting and Finance · KHI · Management Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 66,
+      "label": "BS in Business Analytics · KHI · Management Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 67,
+      "label": "BS Supply Chain Management · KHI · Management Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 68,
+      "label": "BS Maritime Business and Management · KHI · Maritime Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 69,
+      "label": "BS Maritime Business and Management · KHI · Maritime Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 70,
+      "label": "Bachelor of Studies in Media & Communication Studies · KHI · Media Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 71,
+      "label": "Bachelor of Software Engineering (BSE) · KHI · Software Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 72,
+      "label": "Post Graduate Diploma in DevOps · KHI · Software Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 73,
+      "label": "BS Psychology · IPP · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 74,
+      "label": "BS Psychology (Clinical Psychology) · IPP · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 75,
+      "label": "Associate Degree - Computing · LHR · Department of Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 76,
+      "label": "BS Artificial Intelligence · LHR · Department of Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 77,
+      "label": "BS Computer Science · LHR · Department of Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 78,
+      "label": "BS Information Technology · LHR · Department of Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 79,
+      "label": "Post Graduate Diploma in Generative Artificial Intelligence · LHR · Department of Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 80,
+      "label": "Bachelor in Business Administration · LHR · Department of Management Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 81,
+      "label": "Bachelor in Business and Information Technology · LHR · Department of Management Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 82,
+      "label": "Bachelor of Studies in English · LHR · Department of Management Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 83,
+      "label": "BS in Business Analytics · LHR · Department of Management Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 84,
+      "label": "Advance Diploma in Clinical Psychology (ADCP) · LHR · Department of Professional Psychology",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 85,
+      "label": "BS Psychology · LHR · Department of Professional Psychology",
+      "outcome": "PASS",
+      "reasons": []
+    }
+  ],
+  "checks": [
+    {
+      "ran": false,
+      "check": "Maths adds up (tuition = rate x credit hours; total = tuition + misc)",
+      "detail": "all fee rows add up",
+      "outcome": null
+    },
+    {
+      "ran": false,
+      "check": "Sensible range (per-credit-hour fee 1,000–50,000)",
+      "detail": "",
+      "outcome": null
+    },
+    {
+      "ran": false,
+      "check": "Big jump (> 30% since last version)",
+      "detail": "no previous version to compare",
+      "outcome": null
+    },
+    {
+      "ran": true,
+      "check": "Empty page (0 rows on a watched page)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Layout changed (expected columns missing / columns differ from last version)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": false,
+      "check": "Duplicate term (two pages claim the same term)",
+      "detail": "",
+      "outcome": null
+    },
+    {
+      "ran": true,
+      "check": "Personal data scan",
+      "detail": "no personal-data pattern found",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Missing values",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Main content from the template rule (not the fallback)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Page does not need JavaScript",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": false,
+      "check": "OCR text: numbers need human approval",
+      "detail": "text came from OCR; 86 fact row(s) held",
+      "outcome": null
+    },
+    {
+      "ran": false,
+      "check": "First version of a new critical page",
+      "detail": "earlier version exists",
+      "outcome": null
+    }
+  ],
+  "searchable": true,
+  "page_outcome": "PASS",
+  "page_reasons": [],
+  "publish_gate": {
+    "needs_one_time_human_approval": false,
+    "first_version_of_new_critical_page": false
+  }
+}

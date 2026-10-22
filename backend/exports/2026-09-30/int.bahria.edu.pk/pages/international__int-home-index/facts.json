@@ -1,0 +1,34 @@
+{
+  "parser_note": null,
+  "notes": [],
+  "parser": "fees",
+  "footnotes": {},
+  "column_map": {},
+  "fact_kinds": {
+    "fee_row": 0,
+    "charge_row": 0
+  },
+  "page_flags": [
+    "empty_page: fee parser found 0 fee rows"
+  ],
+  "tables_parsed": [],
+  "tables_skipped": [
+    {
+      "block": "b1",
+      "reason": "not a fee or charges table (columns: Bahria University)"
+    },
+    {
+      "block": "b2",
+      "reason": "not a fee or charges table (columns: )"
+    },
+    {
+      "block": "b3",
+      "reason": "not a fee or charges table (columns: Exchange Study at Bahria University, Pakistan as an Inbound Exchange Student - Spring 2027 Are you looking for an international study experience that combines q)"
+    },
+    {
+      "block": "b4",
+      "reason": "not a fee or charges table (columns: )"
+    }
+  ],
+  "facts": {}
+}

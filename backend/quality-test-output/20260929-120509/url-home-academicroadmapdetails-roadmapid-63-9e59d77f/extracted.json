@@ -1,0 +1,1444 @@
+{
+  "doc_id": "url:/home/academicroadmapdetails?roadmapid=63@v1",
+  "source": {
+    "url": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=63",
+    "final_url": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=63",
+    "canonical_key": "url:/home/academicroadmapdetails?roadmapid=63",
+    "content_type": "text/html",
+    "fetched_at": "2026-09-29T12:05:10+05:00",
+    "raw_snapshot": "local://raw/url-home-academicroadmapdetails-roadmapid-63-9e59d77f/4f09feb5459610e2.html"
+  },
+  "extraction": {
+    "method": "template:bu_standard",
+    "text_source": "html",
+    "ocr": false,
+    "content_hash": "sha256:7d27c063f5163a998fb4c803699e5f79cc2c6363a84379b2102565c330a59967",
+    "warnings": []
+  },
+  "title": "BS Public Health (BSPH)",
+  "language": "en",
+  "blocks": [
+    {
+      "id": "b1",
+      "type": "heading",
+      "level": 1,
+      "text": "BS Public Health (BSPH)"
+    },
+    {
+      "id": "b2",
+      "type": "heading",
+      "level": 3,
+      "text": "Important for all candidates:"
+    },
+    {
+      "id": "b3",
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Applicant for admission MUST MEET THE ELIGIBILITY REQUIREMENTS set-forth by Bahria University.",
+        "Candidates are advised to CONFIRM THEIR ELIGIBILITY prior apply.",
+        "In case of annual system, eligibility will be determined on the basis of result in percentages.",
+        "In case of semester system, eligibility will be determined on the basis of CGPA obtained out of 4.00",
+        "In case the result is shown both in CGPA and percentage, CGPA will be considered."
+      ]
+    },
+    {
+      "id": "b4",
+      "type": "heading",
+      "level": 3,
+      "text": "Eligibility Criteria:"
+    },
+    {
+      "id": "b5",
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Minimum 50% marks in HSSC or an IBCC equivalent qualification in Pre-Medical."
+      ]
+    },
+    {
+      "id": "b6",
+      "type": "heading",
+      "level": 3,
+      "text": "Semester 1 ▼",
+      "from": "toggle"
+    },
+    {
+      "id": "b7",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Sr. No.",
+        "Prerequisite\nCourse Code",
+        "Course Code",
+        "Course Title",
+        "Credit Hours",
+        "HEC Category"
+      ],
+      "rows": [
+        [
+          "1",
+          "",
+          "ENG 101",
+          "Functional English",
+          "3",
+          "G"
+        ],
+        [
+          "2",
+          "",
+          "BES 204",
+          "Applications of Information and Communication Technologies (ICT)",
+          "3",
+          "G"
+        ],
+        [
+          "3",
+          "",
+          "BPH 111",
+          "Introduction to Public Health",
+          "3",
+          "Major"
+        ],
+        [
+          "4",
+          "",
+          "PAK 105",
+          "Pakistan Studies*",
+          "2",
+          "G"
+        ],
+        [
+          "5",
+          "",
+          "LSB 110",
+          "Life Sciences Biology",
+          "2+1",
+          "Major"
+        ],
+        [
+          "6",
+          "",
+          "",
+          "Quantitative reasoning I",
+          "3",
+          "G"
+        ],
+        [
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "17",
+          "17"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            5
+          ]
+        ],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          2
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "id": "b8",
+      "type": "heading",
+      "level": 3,
+      "text": "Semester 2 ▼",
+      "from": "toggle"
+    },
+    {
+      "id": "b9",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Sr. No.",
+        "Prerequisite\nCourse Code",
+        "Course Code",
+        "Course Title",
+        "Credit Hours",
+        "HEC Category"
+      ],
+      "rows": [
+        [
+          "1",
+          "",
+          "",
+          "Expository Writing*",
+          "3",
+          "G"
+        ],
+        [
+          "2",
+          "",
+          "",
+          "Quantitative reasoning-II*",
+          "3",
+          "G"
+        ],
+        [
+          "3",
+          "",
+          "CHD 219",
+          "Concept of Health and disease",
+          "3",
+          "M"
+        ],
+        [
+          "4",
+          "",
+          "",
+          "Natural Sciences*",
+          "2+1",
+          "G"
+        ],
+        [
+          "5",
+          "",
+          "MAP 113",
+          "Medical Anthropology",
+          "3",
+          "M"
+        ],
+        [
+          "6",
+          "",
+          "PAK 109",
+          "Ideology and constitution of Pakistan",
+          "3",
+          "G"
+        ],
+        [
+          "7",
+          "",
+          "ISL 203",
+          "Fehmul Quran-I *(Multi culturalism and Social Harmony)",
+          "1 (3 contact\nhours)",
+          "G"
+        ],
+        [
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "18",
+          "18"
+        ],
+        [
+          "* Non-Muslim students shall undertake any University-approved 02 (or more) credit hours Interdisciplinary Course in lieu of Fehmul Quran I & II.",
+          "* Non-Muslim students shall undertake any University-approved 02 (or more) credit hours Interdisciplinary Course in lieu of Fehmul Quran I & II.",
+          "* Non-Muslim students shall undertake any University-approved 02 (or more) credit hours Interdisciplinary Course in lieu of Fehmul Quran I & II.",
+          "* Non-Muslim students shall undertake any University-approved 02 (or more) credit hours Interdisciplinary Course in lieu of Fehmul Quran I & II.",
+          "* Non-Muslim students shall undertake any University-approved 02 (or more) credit hours Interdisciplinary Course in lieu of Fehmul Quran I & II.",
+          "* Non-Muslim students shall undertake any University-approved 02 (or more) credit hours Interdisciplinary Course in lieu of Fehmul Quran I & II."
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            5
+          ]
+        ],
+        "missing": [],
+        "multiline": [
+          [
+            6,
+            4
+          ]
+        ],
+        "full_width_rows": [
+          8
+        ],
+        "cells_written": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          2,
+          1
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    {
+      "id": "b10",
+      "type": "heading",
+      "level": 3,
+      "text": "Semester 3 ▼",
+      "from": "toggle"
+    },
+    {
+      "id": "b11",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Sr. No.",
+        "Prerequisite\nCourse Code",
+        "Course Code",
+        "Course Title",
+        "Credit Hours",
+        "HEC Category"
+      ],
+      "rows": [
+        [
+          "1",
+          "",
+          "ISL 102",
+          "Islamic studies((Religious Edu / Ethics for non- Muslim students)",
+          "2",
+          "G"
+        ],
+        [
+          "2",
+          "",
+          "",
+          "Arts and humanities*",
+          "2",
+          "G"
+        ],
+        [
+          "3",
+          "",
+          "PAS 222",
+          "Health promotion, advocacy & Social Mobilization",
+          "3",
+          "M"
+        ],
+        [
+          "4",
+          "",
+          "FIN 328",
+          "Fundamental principles of Infectious diseases",
+          "2+1",
+          "M"
+        ],
+        [
+          "5",
+          "",
+          "BPH 112",
+          "Fundamentals of Health System",
+          "3",
+          "M"
+        ],
+        [
+          "6",
+          "",
+          "SCO 311",
+          "Population dynamics",
+          "3",
+          "M"
+        ],
+        [
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "16",
+          "16"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            5
+          ]
+        ],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          2
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "id": "b12",
+      "type": "heading",
+      "level": 3,
+      "text": "Semester 4 ▼",
+      "from": "toggle"
+    },
+    {
+      "id": "b13",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Sr. No.",
+        "Prerequisite\nCourse Code",
+        "Course Code",
+        "Course Title",
+        "Credit Hours",
+        "HEC Category"
+      ],
+      "rows": [
+        [
+          "1",
+          "",
+          "BEP 220",
+          "Basic Epidemiology",
+          "2+1",
+          "M"
+        ],
+        [
+          "2",
+          "",
+          "BST 108",
+          "Basic Biostatistics",
+          "2+1",
+          "M"
+        ],
+        [
+          "3",
+          "",
+          "PHC 215",
+          "Primary health care",
+          "2+1",
+          "M"
+        ],
+        [
+          "4",
+          "",
+          "",
+          "Social sciences*",
+          "2",
+          "G"
+        ],
+        [
+          "5",
+          "",
+          "HSS 423",
+          "Entrepreneurship*",
+          "2",
+          "G"
+        ],
+        [
+          "6",
+          "",
+          "HSS 219",
+          "Civics and community engagement",
+          "2",
+          "G"
+        ],
+        [
+          "7",
+          "",
+          "ISL 204",
+          "Fehmul Quran-II *(Multi culturalism and Social Harmony)",
+          "1",
+          "G"
+        ],
+        [
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "16",
+          "16"
+        ],
+        [
+          "* 12 courses of General Education for 32 Credit Hours are completed in first 4 semesters.\n* Non-Muslim students shall undertake any University-approved 02 (or more) credit hours Interdisciplinary Course in lieu of Fehmul Quran I & II.\n** Students are Eligible for a 3 Credit Hours internship of 6 – 8 weeks after 4th semester. After successful completion of 4 semesters of course work.",
+          "* 12 courses of General Education for 32 Credit Hours are completed in first 4 semesters.\n* Non-Muslim students shall undertake any University-approved 02 (or more) credit hours Interdisciplinary Course in lieu of Fehmul Quran I & II.\n** Students are Eligible for a 3 Credit Hours internship of 6 – 8 weeks after 4th semester. After successful completion of 4 semesters of course work.",
+          "* 12 courses of General Education for 32 Credit Hours are completed in first 4 semesters.\n* Non-Muslim students shall undertake any University-approved 02 (or more) credit hours Interdisciplinary Course in lieu of Fehmul Quran I & II.\n** Students are Eligible for a 3 Credit Hours internship of 6 – 8 weeks after 4th semester. After successful completion of 4 semesters of course work.",
+          "* 12 courses of General Education for 32 Credit Hours are completed in first 4 semesters.\n* Non-Muslim students shall undertake any University-approved 02 (or more) credit hours Interdisciplinary Course in lieu of Fehmul Quran I & II.\n** Students are Eligible for a 3 Credit Hours internship of 6 – 8 weeks after 4th semester. After successful completion of 4 semesters of course work.",
+          "* 12 courses of General Education for 32 Credit Hours are completed in first 4 semesters.\n* Non-Muslim students shall undertake any University-approved 02 (or more) credit hours Interdisciplinary Course in lieu of Fehmul Quran I & II.\n** Students are Eligible for a 3 Credit Hours internship of 6 – 8 weeks after 4th semester. After successful completion of 4 semesters of course work.",
+          "* 12 courses of General Education for 32 Credit Hours are completed in first 4 semesters.\n* Non-Muslim students shall undertake any University-approved 02 (or more) credit hours Interdisciplinary Course in lieu of Fehmul Quran I & II.\n** Students are Eligible for a 3 Credit Hours internship of 6 – 8 weeks after 4th semester. After successful completion of 4 semesters of course work."
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            5
+          ]
+        ],
+        "missing": [],
+        "multiline": [
+          [
+            8,
+            0
+          ]
+        ],
+        "full_width_rows": [
+          8
+        ],
+        "cells_written": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          2,
+          1
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    {
+      "id": "b14",
+      "type": "heading",
+      "level": 3,
+      "text": "Summer Semester ▼",
+      "from": "toggle"
+    },
+    {
+      "id": "b15",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Sr. no.",
+        "Course code",
+        "Internship",
+        "CH"
+      ],
+      "rows": [
+        [
+          "1.",
+          "SDW 498",
+          "Internship",
+          "3"
+        ],
+        [
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "3"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          4,
+          2
+        ],
+        "origin_rows": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "b16",
+      "type": "heading",
+      "level": 3,
+      "text": "Semester 5 ▼",
+      "from": "toggle"
+    },
+    {
+      "id": "b17",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Sr. No.",
+        "Prerequisite\nCourse Code",
+        "Course Code",
+        "Course Title",
+        "Credit Hours",
+        "HEC Category"
+      ],
+      "rows": [
+        [
+          "1",
+          "",
+          "BPH 113",
+          "Applied Epidemiology",
+          "2+1",
+          "Major (core)"
+        ],
+        [
+          "2",
+          "",
+          "",
+          "Elective I*",
+          "3",
+          "M"
+        ],
+        [
+          "3",
+          "",
+          "BPH 114",
+          "Applied Biostatistics",
+          "2+1",
+          "M"
+        ],
+        [
+          "4",
+          "",
+          "RPH 325",
+          "Reproductive health",
+          "2+1",
+          "M"
+        ],
+        [
+          "5",
+          "",
+          "",
+          "Interdisciplinary I",
+          "3",
+          "I"
+        ],
+        [
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "15",
+          "15"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          2
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "id": "b18",
+      "type": "heading",
+      "level": 3,
+      "text": "Semester 6 ▼",
+      "from": "toggle"
+    },
+    {
+      "id": "b19",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Sr. No.",
+        "Prerequisite\nCourse Code",
+        "Course Code",
+        "Course Title",
+        "Credit Hours",
+        "HEC Category"
+      ],
+      "rows": [
+        [
+          "1",
+          "",
+          "CNT 323",
+          "Community Nutrition",
+          "2+1",
+          "M"
+        ],
+        [
+          "2",
+          "",
+          "",
+          "Elective II*",
+          "3",
+          "M"
+        ],
+        [
+          "3",
+          "",
+          "",
+          "Elective III*",
+          "3",
+          "M"
+        ],
+        [
+          "4",
+          "",
+          "REM 435",
+          "Research Methodology",
+          "3",
+          "M"
+        ],
+        [
+          "5",
+          "",
+          "",
+          "Interdisciplinary ‘II",
+          "3",
+          "I"
+        ],
+        [
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "15",
+          "15"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          2
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "id": "b20",
+      "type": "heading",
+      "level": 3,
+      "text": "Semester 7 ▼",
+      "from": "toggle"
+    },
+    {
+      "id": "b21",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Sr. No.",
+        "Prerequisite\nCourse Code",
+        "Course Code",
+        "Course Title",
+        "Credit Hours",
+        "HEC Category"
+      ],
+      "rows": [
+        [
+          "1",
+          "",
+          "NCE 330",
+          "Non communicable disease epidemiology",
+          "2+1",
+          "M"
+        ],
+        [
+          "2",
+          "",
+          "CDE 329",
+          "Communicable disease epidemiology",
+          "2+1",
+          "M"
+        ],
+        [
+          "3",
+          "",
+          "",
+          "Interdisciplinary III",
+          "3",
+          "I"
+        ],
+        [
+          "4",
+          "",
+          "",
+          "Interdisciplinary IV",
+          "3",
+          "I"
+        ],
+        [
+          "5",
+          "",
+          "",
+          "Elective IV*",
+          "3",
+          "M"
+        ],
+        [
+          "6",
+          "",
+          "",
+          "Elective V*",
+          "3",
+          "M"
+        ],
+        [
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "18",
+          "18"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            5
+          ]
+        ],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          2
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "id": "b22",
+      "type": "heading",
+      "level": 3,
+      "text": "Semester 8 ▼",
+      "from": "toggle"
+    },
+    {
+      "id": "b23",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Sr. No.",
+        "Prerequisite\nCourse Code",
+        "Course Code",
+        "Course Title",
+        "Credit Hours",
+        "HEC Category"
+      ],
+      "rows": [
+        [
+          "1",
+          "",
+          "EOH 326",
+          "Environmental and occupational health",
+          "2+1",
+          "M"
+        ],
+        [
+          "2",
+          "",
+          "",
+          "Elective VI*",
+          "3",
+          "M"
+        ],
+        [
+          "3",
+          "",
+          "",
+          "Elective VII*",
+          "3",
+          "M"
+        ],
+        [
+          "4",
+          "",
+          "",
+          "Elective VIII*",
+          "3",
+          "M"
+        ],
+        [
+          "5",
+          "",
+          "RGS 490",
+          "Capstone Project",
+          "3",
+          "Capstone Project"
+        ],
+        [
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "Total Credit Hours",
+          "15",
+          "15"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          2
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "id": "b24",
+      "type": "heading",
+      "level": 3,
+      "text": "List of Elective Courses ▼",
+      "from": "toggle"
+    },
+    {
+      "id": "b25",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Sr. No.",
+        "Prerequisite\nCourse Code",
+        "Course Code",
+        "Course Title",
+        "Credit Hours",
+        "HEC Category"
+      ],
+      "rows": [
+        [
+          "1",
+          "",
+          "DSM 443",
+          "Disaster Management",
+          "3",
+          "Major (elective)"
+        ],
+        [
+          "2",
+          "",
+          "HIS 444",
+          "Health Information System",
+          "2+1",
+          "Major (elective)"
+        ],
+        [
+          "3",
+          "",
+          "ASH 446",
+          "Adolescent and Sexual Health",
+          "2+1",
+          "Major (elective)"
+        ],
+        [
+          "4",
+          "",
+          "SIH 448",
+          "School Health",
+          "3",
+          "Major (elective)"
+        ],
+        [
+          "5",
+          "",
+          "INH 449",
+          "International Health",
+          "3",
+          "Major (elective)"
+        ],
+        [
+          "6",
+          "",
+          "HEP 451",
+          "Health Financing",
+          "2+1",
+          "Major (elective)"
+        ],
+        [
+          "7",
+          "",
+          "APH 452",
+          "Art and Public Health",
+          "3",
+          "Major (elective)"
+        ],
+        [
+          "8",
+          "",
+          "COD 453",
+          "Community Dentistry",
+          "2+1",
+          "Major (elective)"
+        ],
+        [
+          "9",
+          "",
+          "ASR 457",
+          "Addiction and Social Rehabilitation",
+          "2+1",
+          "Major (elective)"
+        ],
+        [
+          "10",
+          "",
+          "NUM 458",
+          "Nuclear Medicine",
+          "2+1",
+          "Major (elective)"
+        ],
+        [
+          "11",
+          "",
+          "SPM 459",
+          "Sports Medicine",
+          "2+1",
+          "Major (elective)"
+        ],
+        [
+          "12",
+          "",
+          "FIN 420",
+          "Risk Management",
+          "3",
+          "Major (elective)"
+        ],
+        [
+          "13",
+          "",
+          "GER 461",
+          "Geriatrics",
+          "2+1",
+          "Major (elective)"
+        ],
+        [
+          "14",
+          "",
+          "HIM 462",
+          "Health Inventory Management",
+          "2+1",
+          "Major (elective)"
+        ],
+        [
+          "15",
+          "",
+          "PRH 463",
+          "Prison Health",
+          "2+1",
+          "Major (elective)"
+        ],
+        [
+          "16",
+          "",
+          "CON 455",
+          "Community Nursing",
+          "2+1",
+          "Major (elective)"
+        ],
+        [
+          "17",
+          "",
+          "COP 454",
+          "Community Psychiatry",
+          "2+1",
+          "Major (elective)"
+        ],
+        [
+          "18",
+          "",
+          "QMH 447",
+          "Quality management in Healthcare",
+          "2+1",
+          "Major (elective)"
+        ],
+        [
+          "19",
+          "",
+          "CPD 324",
+          "Community Pediatrics",
+          "2+1",
+          "Major (elective)"
+        ],
+        [
+          "20",
+          "",
+          "HPM 331",
+          "Health Policy and management",
+          "3",
+          "Major (elective)"
+        ],
+        [
+          "21",
+          "",
+          "HMT 442",
+          "Health Marketing",
+          "3",
+          "Major (elective)"
+        ],
+        [
+          "22",
+          "",
+          "HLP 332",
+          "Health planning",
+          "3",
+          "Major (elective)"
+        ],
+        [
+          "23",
+          "",
+          "MHL 427",
+          "Mental health",
+          "2+1",
+          "Major (elective)"
+        ],
+        [
+          "24",
+          "",
+          "HPM 445",
+          "Health project management",
+          "3",
+          "Major (elective)"
+        ],
+        [
+          "25",
+          "",
+          "MIB 436",
+          "Microbiology",
+          "2+1",
+          "Major (elective)"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ]
+      }
+    }
+  ],
+  "warnings": []
+}

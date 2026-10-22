@@ -1,0 +1,206 @@
+{
+  "doc_id": "home:index@v1",
+  "source": {
+    "url": "https://www.bahria.edu.pk/?s=nccpl+uis+login",
+    "final_url": "https://www.bahria.edu.pk/?s=nccpl+uis+login",
+    "canonical_key": "home:index",
+    "content_type": "text/html",
+    "fetched_at": "2026-09-28T16:52:16+05:00",
+    "raw_snapshot": "local://raw/home_index/e0c7974aa22c83ec.html"
+  },
+  "extraction": {
+    "method": "fallback:trafilatura",
+    "text_source": "html",
+    "ocr": false,
+    "content_hash": "sha256:48f0d3e315698d1343747ced9811fe39a7961e28c72c0482eebf9ecd6a9c40f8",
+    "warnings": [
+      "no_template_match",
+      "fallback_trafilatura_used",
+      "needs_js: empty_section_after_heading: BU Documentary"
+    ]
+  },
+  "title": "Bahria University",
+  "language": "en",
+  "blocks": [
+    {
+      "id": "b1",
+      "type": "paragraph",
+      "text": "Discover Bahria University"
+    },
+    {
+      "id": "b2",
+      "type": "paragraph",
+      "text": "Bahria University"
+    },
+    {
+      "id": "b3",
+      "type": "paragraph",
+      "text": "Bahria University is a federally chartered public sector university established by the Pakistan Navy in 2000. Bahria has steadily evolved into one of Pakistan’s premier higher education institutions. Learn More"
+    },
+    {
+      "id": "b4",
+      "type": "paragraph",
+      "text": "University Pulse: Stay Updated with Bahria News!"
+    },
+    {
+      "id": "b5",
+      "type": "paragraph",
+      "text": "Mark your Calendar: Whats Next at Bahria!"
+    },
+    {
+      "id": "b6",
+      "type": "paragraph",
+      "text": "Admissions Preview – Your Path to Excellence Starts Here!"
+    },
+    {
+      "id": "b7",
+      "type": "paragraph",
+      "text": "Discovering Excellence, Innovation, and Your Path to Success!"
+    },
+    {
+      "id": "b8",
+      "type": "paragraph",
+      "text": "130 +PROGRAMMES IN 3 CITIES"
+    },
+    {
+      "id": "b9",
+      "type": "paragraph",
+      "text": "58,000+SUCCESSFUL ALUMNI"
+    },
+    {
+      "id": "b10",
+      "type": "paragraph",
+      "text": "75+INTERNATIONAL LINKAGES"
+    },
+    {
+      "id": "b11",
+      "type": "paragraph",
+      "text": "21,000+STUDENTS ENROLLED"
+    },
+    {
+      "id": "b12",
+      "type": "paragraph",
+      "text": "PKR 535M+SCHOLARSHIPS GRANTED"
+    },
+    {
+      "id": "b13",
+      "type": "paragraph",
+      "text": "Top 2%SCIENTISTS IN THE WORLD"
+    },
+    {
+      "id": "b14",
+      "type": "paragraph",
+      "text": "RankingTop Ranked University"
+    },
+    {
+      "id": "b15",
+      "type": "paragraph",
+      "text": "Explore a Spectrum of Degrees from BS to PhD and Beyond"
+    },
+    {
+      "id": "b16",
+      "type": "paragraph",
+      "text": "Our programmes build a strong academic foundation, practical skills, and industry-relevant experience, preparing students for diverse careers and real-world challenges."
+    },
+    {
+      "id": "b17",
+      "type": "paragraph",
+      "text": "Fostering expertise in Engineering, Humanities, Medical Sciences, and IT, our graduate programmes emphasize research, industry collaboration, and career."
+    },
+    {
+      "id": "b18",
+      "type": "paragraph",
+      "text": "Programmes"
+    },
+    {
+      "id": "b19",
+      "type": "paragraph",
+      "text": "Our doctoral programmes focus on rigorous research, critical inquiry, and innovation, preparing scholars to contribute to academia, industry, and global economic growth."
+    },
+    {
+      "id": "b20",
+      "type": "paragraph",
+      "text": "Learning"
+    },
+    {
+      "id": "b21",
+      "type": "paragraph",
+      "text": "Our flexible diploma programmes provide career-enhancing education, helping professionals upskill, explore new fields, and stay adaptable in a rapidly evolving world."
+    },
+    {
+      "id": "b22",
+      "type": "paragraph",
+      "text": "Offering flexible and technology-driven education that empowers learners to study anytime, anywhere, while maintaining accessibility and academic excellence."
+    },
+    {
+      "id": "b23",
+      "type": "paragraph",
+      "text": "Top-Tier Education in Pakistan’s Metropolitan Hubs"
+    },
+    {
+      "id": "b24",
+      "type": "paragraph",
+      "text": "Transforming Ideas into Impact"
+    },
+    {
+      "id": "b25",
+      "type": "paragraph",
+      "text": "Center of Research Excellence - Climate Finance Climate finance, carbon management, ESG & sustainable transformation."
+    },
+    {
+      "id": "b26",
+      "type": "paragraph",
+      "text": "Bahria Innovative Sciences & Technologies Advancing Scientific Breakthroughs for a Smarter Tomorrow"
+    },
+    {
+      "id": "b27",
+      "type": "paragraph",
+      "text": "Research Innovation & Commercialization"
+    },
+    {
+      "id": "b28",
+      "type": "paragraph",
+      "text": "Bridging Research with Market-Driven Success"
+    },
+    {
+      "id": "b29",
+      "type": "paragraph",
+      "text": "Excellence in Artificial Intelligence Shaping the Future of AI with Innovation & Expertise"
+    },
+    {
+      "id": "b30",
+      "type": "paragraph",
+      "text": "National Institute of Maritime Affairs"
+    },
+    {
+      "id": "b31",
+      "type": "paragraph",
+      "text": "Leading Maritime Policy and Strategic Research"
+    },
+    {
+      "id": "b32",
+      "type": "paragraph",
+      "text": "Maritime Science & Technology Park"
+    },
+    {
+      "id": "b33",
+      "type": "paragraph",
+      "text": "Hub for Maritime Innovation & Blue Economy Growth"
+    },
+    {
+      "id": "b34",
+      "type": "paragraph",
+      "text": "Business Incubation Center Empowering Startups and Shaping Entrepreneurial Success"
+    },
+    {
+      "id": "b35",
+      "type": "paragraph",
+      "text": "Thrive Beyond the Classroom and Experience Bahria’s Vibrant Student Life with Exceptional Campus Facilities!"
+    }
+  ],
+  "warnings": [
+    "no_template_match",
+    "fallback_trafilatura_used",
+    "needs_js: empty_section_after_heading: BU Documentary"
+  ]
+}

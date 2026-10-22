@@ -1,0 +1,54 @@
+{
+  "_comment": "Admin-editable alias table (guide §6.8 step 4, §6.11 alias editor). Unconfirmed entries are marked.",
+  "programmes": {
+    "BS (CS)": "BS Computer Science",
+    "BSCS": "BS Computer Science",
+    "BS (SE)": "BS Software Engineering",
+    "BSSE": "BS Software Engineering",
+    "BS (IT)": "BS Information Technology",
+    "BSIT": "BS Information Technology",
+    "BS (AI)": "BS Artificial Intelligence",
+    "BS (DS)": "BS Data Science",
+    "BBA": "Bachelor of Business Administration",
+    "MBA": "Master of Business Administration"
+  },
+  "campus_patterns": [
+    {"pattern": "BUHS[- ]?CK|Health Sciences[^,]*Karachi|\\bHSK\\b", "code": "HSK"},
+    {"pattern": "BUHS[- ]?(I|ISB|CI)\\b|Health Sciences[^,]*Islamabad|\\bHSI\\b", "code": "HSI"},
+    {"pattern": "\\bIPP\\b|Professional Psychology", "code": "IPP"},
+    {"pattern": "E[- ]?8\\b", "code": "E8"},
+    {"pattern": "H[- ]?11\\b", "code": "H11"},
+    {"pattern": "\\bBUKC\\b|\\bKHI\\b|Karachi", "code": "KHI"},
+    {"pattern": "\\bBULC\\b|\\bLHR\\b|Lahore", "code": "LHR"},
+    {"pattern": "\\bISB\\b|Islamabad", "code": "ISB", "note": "ISB probably means E-8 (the fee table also writes H-11 separately); confirm with Admissions"}
+  ],
+  "faculty_campus_codes": {
+    "_comment": "Campus column of the faculty directory (/Home/Faculty), as seen on 29 Sep 2026.",
+    "BUIC_E8": "E8",
+    "BUIC_H11": "H11",
+    "BUKC": "KHI",
+    "BUKC_IPP": "IPP",
+    "BULC": "LHR",
+    "BUHS_KCH": "HSK",
+    "BUHS_ISB": "HSI"
+  },
+  "campus_names": {
+    "_comment": "How a campus code is written in chunk breadcrumbs (the text search reads).",
+    "E8": "Islamabad E-8 Campus",
+    "H11": "Islamabad H-11 Campus",
+    "ISB": "Islamabad Campus",
+    "KHI": "Karachi Campus",
+    "LHR": "Lahore Campus",
+    "HSK": "Health Sciences Karachi Campus",
+    "HSI": "Health Sciences Islamabad Campus",
+    "IPP": "Institute of Professional Psychology Karachi Campus"
+  },
+  "campus_city": {
+    "_comment": "A campus in a city whose name also matches as a campus: 'E-8, Islamabad' means E8, not E8 and ISB.",
+    "E8": "ISB",
+    "H11": "ISB",
+    "HSI": "ISB",
+    "HSK": "KHI",
+    "IPP": "KHI"
+  }
+}

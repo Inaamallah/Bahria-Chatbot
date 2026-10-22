@@ -1,0 +1,52 @@
+[
+  {
+    "chunk_id": "url:/home/facultydetails?facultyid=10#c1",
+    "position": 1,
+    "kind": "text",
+    "recipe": "whole_page",
+    "breadcrumb": "Bahria University > SADIA SHERAZI",
+    "body_words": 162,
+    "blocks": [
+      "b2",
+      "b3",
+      "b6",
+      "b8"
+    ],
+    "text": "Bahria University > SADIA SHERAZI\n\nPERSONAL INFORMATION: sadiasherazi.ncmpr@bahria.edu.pk\nPERSONAL INFORMATION: Phone Ext.; +92219924002-6\nPERSONAL INFORMATION: Research Areas / Expertise; Port & Shipping Mgt, Custom Procedures, Coastal Zone Management, Shipping Law\nQUALIFICATION: Degree; Passing Year; Majors; University\nQUALIFICATION: MS; 2022; Maritime Ports & Shipping Management; Bahria University, Karachi Campus\nQUALIFICATION: Master of Business Administration; 2010; Maritime Studies; Bahria University, Karachi Campus\nQUALIFICATION: Bachelors; 1998; Arts; Govt College for Women\nQUALIFICATION: TEACHING EXPERIENCE\nQUALIFICATION: Designation; From; To; Organization\nQUALIFICATION: Senior Lecturer; 10-Jun-2010; Present; Bahria University\nQUALIFICATION: Assistant Operations Manager; 12-Jan-2007; 30-Jul-2008; BOML\nQUALIFICATION: Import Data Operator; 01-Sep-2008; 31-Dec-2009; International Impex\nQUALIFICATION: Import/Export Data Manager; 01-Jan-2006; 31-Dec-2008; STA International\nPublications > Journals:\n• Mechanism of Marine Pollution - The Case of Pakistan | Journal of Nautical Eye and Strategic Studies\n• The Effectiveness of Public Administration in Maritime Management – The Case Study of Pakistan | Pakistan Journal of Humanities and Social Sciences\nPublications > Conferences:\n• Importance of Marine Industry of Pakistan | 2nd Winter School of Maritime Affairs",
+    "meta": {
+      "ocr": false,
+      "url": "https://www.bahria.edu.pk/Home/FacultyDetails?facultyId=10",
+      "part": 1,
+      "parts": 1,
+      "terms": [],
+      "title": "Bahria University",
+      "campus": null,
+      "recipe": "whole_page",
+      "clauses": null,
+      "language": "en",
+      "page_type": "faculty_profile",
+      "pdf_pages": null,
+      "department": null,
+      "source_key": "url:/home/facultydetails?facultyid=10",
+      "table_rows": {
+        "b2": [
+          [
+            1,
+            3
+          ]
+        ],
+        "b3": [
+          [
+            1,
+            10
+          ]
+        ]
+      },
+      "term_status": null,
+      "content_hash": "sha256:d3279d381f84b432291697e30a8dcc75be077c7ddc517483e0253093ed8710fc",
+      "last_checked": "2026-10-12T15:58:02+00:00",
+      "page_version": 1,
+      "overlap_words": 0
+    }
+  }
+]

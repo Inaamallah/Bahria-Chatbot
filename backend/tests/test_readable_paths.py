@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import pytest
 
-from storage.readable_paths import page_folder, raw_file_path, section_of, title_slug, website_of
+from database.storage.readable_paths import page_folder, raw_file_path, section_of, title_slug, website_of
 
 
 def test_owner_examples():

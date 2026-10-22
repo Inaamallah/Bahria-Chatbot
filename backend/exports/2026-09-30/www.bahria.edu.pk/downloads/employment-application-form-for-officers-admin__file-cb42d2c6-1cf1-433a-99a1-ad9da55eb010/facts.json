@@ -1,0 +1,32 @@
+{
+  "parser_note": null,
+  "notes": [],
+  "parser": "contacts",
+  "footnotes": {},
+  "column_map": {
+    "b21": {
+      "phone": "Contact No.",
+      "office": "Designation"
+    }
+  },
+  "fact_kinds": {
+    "contact_row": 0
+  },
+  "page_flags": [
+    "empty_page: contacts parser found 0 rows"
+  ],
+  "tables_parsed": [
+    "b21"
+  ],
+  "tables_skipped": [
+    {
+      "block": "b15",
+      "reason": "not an office directory table:  |  |  |  |  |  | "
+    },
+    {
+      "block": "b17",
+      "reason": "not an office directory table: Institution/Organization | Position/Job Title | From | To | Total Period"
+    }
+  ],
+  "facts": {}
+}

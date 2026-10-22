@@ -5,16 +5,16 @@ Python 3.12. Run every command from this `backend/` folder: `quality-test-output
 
 | Folder | What it holds |
 |---|---|
-| `data_collection/crawling/` | the crawl: polite fetcher, page keys and URL normalisation, link finder, trap detection, robots.txt/sitemap check, resuming, the crawl loop |
-| `data_collection/extraction/` | A3: HTML (template rule + fallback), tables, PDF, image OCR, office files, data-URL (JSON) responses |
-| `data_collection/page_classification/` | A4: page type by content, terms, personal-data scan |
-| `data_collection/fact_parsers/` | A5: fees, academic calendar, admission plan, programmes and eligibility, faculty, contacts, BU date grammar |
-| `data_collection/validation/` | A6: checks; results are stored as flags only |
-| `data_collection/search_indexing/` | chunking and embeddings. Set aside: only `test-extract` uses them; the crawl does not |
-| `data_collection/crawl_report/`, `readable_export.py` | the crawl report and the readable export |
-| `data_collection/commands/` | the commands below |
+| `ingestion/crawling/` | the crawl: polite fetcher, page keys and URL normalisation, link finder, trap detection, robots.txt/sitemap check, resuming, the crawl loop |
+| `ingestion/extraction/` | A3: HTML (template rule + fallback), tables, PDF, image OCR, office files, data-URL (JSON) responses |
+| `ingestion/page_classification/` | A4: page type by content, terms, personal-data scan |
+| `ingestion/fact_parsers/` | A5: fees, academic calendar, admission plan, programmes and eligibility, faculty, contacts, BU date grammar |
+| `ingestion/validation/` | A6: checks; results are stored as flags only |
+| `ingestion/chunk and embed/` | chunking and embeddings. Set aside: only `test-extract` uses them; the crawl does not |
+| `ingestion/crawl_report/`, `readable_export.py` | the crawl report and the readable export |
+| `ingestion/commands/` | the commands below |
 | `storage/` | the storage interface; PostgreSQL, MinIO and Redis modules; local disk store for tests; readable raw-file paths |
-| `database_migrations/` | Alembic migrations (table definitions) and the first-start script that creates the database login |
+| `database/migrations/` | Alembic migrations (table definitions) and the first-start script that creates the database login |
 | `tests/` | offline tests; `tests/fixtures/` holds saved BU pages |
 
 ## Setup (Windows)
@@ -54,15 +54,15 @@ The `crawl` command adds the Tesseract folder and the venv's Scripts folder to P
 
 ## Commands
 
-All commands run as `.venv\Scripts\python -m data_collection <command>`.
+All commands run as `.venv\Scripts\python -m ingestion <command>`.
 
 ### crawl: collect the whole website
 
 ```powershell
-.venv\Scripts\python -m data_collection crawl --max-pages 200      # the pilot
-.venv\Scripts\python -m data_collection crawl --stop-at 07:00      # the full crawl; pauses at 07:00 PKT
-.venv\Scripts\python -m data_collection crawl --resume --stop-at 07:00   # continue the next night
-.venv\Scripts\python -m data_collection crawl --url "<url>"          # re-crawl one page (links not followed)
+.venv\Scripts\python -m ingestion crawl --max-pages 200      # the pilot
+.venv\Scripts\python -m ingestion crawl --stop-at 07:00      # the full crawl; pauses at 07:00 PKT
+.venv\Scripts\python -m ingestion crawl --resume --stop-at 07:00   # continue the next night
+.venv\Scripts\python -m ingestion crawl --url "<url>"          # re-crawl one page (links not followed)
 ```
 
 - Starts at `https://www.bahria.edu.pk/home/index` only and follows real links from the whole page
@@ -82,8 +82,8 @@ All commands run as `.venv\Scripts\python -m data_collection <command>`.
 ### crawl-status / crawl-stop: watch or pause a running crawl
 
 ```powershell
-.venv\Scripts\python -m data_collection crawl-status     # runs, live queue, alerts, log tail
-.venv\Scripts\python -m data_collection crawl-stop       # finish the pages in hand, then pause
+.venv\Scripts\python -m ingestion crawl-status     # runs, live queue, alerts, log tail
+.venv\Scripts\python -m ingestion crawl-stop       # finish the pages in hand, then pause
 Get-Content logs\crawl-<date>_<run-id>.log -Wait -Tail 20   # follow the log
 ```
 
@@ -92,7 +92,7 @@ Get-Content logs\crawl-<date>_<run-id>.log -Wait -Tail 20   # follow the log
 ```powershell
 # start (a detached process; closing the terminal does not stop it)
 Start-Process -WindowStyle Hidden -WorkingDirectory (Get-Location) -FilePath .venv\Scripts\python.exe `
-  -ArgumentList "-m data_collection crawl --stop-at 07:00" -RedirectStandardOutput logs\crawl-console.txt `
+  -ArgumentList "-m ingestion crawl --stop-at 07:00" -RedirectStandardOutput logs\crawl-console.txt `
   -RedirectStandardError logs\crawl-errors.txt
 ```
 
@@ -101,7 +101,7 @@ It pauses at 07:00 PKT. Resume the next night with the same line and `crawl --re
 ### crawl-report: write the crawl report again
 
 ```powershell
-.venv\Scripts\python -m data_collection crawl-report [--run <id>]
+.venv\Scripts\python -m ingestion crawl-report [--run <id>]
 ```
 
 Writes `reports/crawl-<date>_<run-id>/crawl-report.html` (self-contained) and `crawl-report.md`:
@@ -111,7 +111,7 @@ summary, coverage, key-pages checklist, not fetched by reason, errors, validatio
 ### export: browse everything collected
 
 ```powershell
-.venv\Scripts\python -m data_collection export
+.venv\Scripts\python -m ingestion export
 ```
 
 Writes `exports/<date>/` with the same folder names as MinIO; each page folder has `extracted.md`,
@@ -120,10 +120,10 @@ Writes `exports/<date>/` with the same folder names as MinIO; each page folder h
 ### test-extract: check extraction quality on a few URLs
 
 ```powershell
-.venv\Scripts\python -m data_collection test-extract <url> [<url> ...] [--follow N] [--js] [--embed] [--refetch] [--no-stability] [--out quality-test-output/]
+.venv\Scripts\python -m ingestion test-extract <url> [<url> ...] [--follow N] [--js] [--embed] [--refetch] [--no-stability] [--out quality-test-output/]
 ```
 
-- Runs the same `data_collection.page_pipeline.process_url` the crawl runs, on the URLs you give,
+- Runs the same `ingestion.page_pipeline.process_url` the crawl runs, on the URLs you give,
   with the local disk store (no PostgreSQL/MinIO/Redis needed).
 - Outputs go to `quality-test-output/<run-id>/`: `summary.md`, `report.html` (index), and one folder
   per canonical key with `raw.*`, `extracted.json`, `extracted.md`, `removed.md`, `facts.json`,

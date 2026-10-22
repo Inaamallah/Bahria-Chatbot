@@ -12,12 +12,12 @@ from collections import Counter
 import httpx
 import pytest
 
-from data_collection import settings
-from data_collection.crawling.full_crawl import CrawlOptions, FullCrawl
-from data_collection.crawling.polite_fetcher import Fetcher, RateLimiter
-from storage.redis_queue import MemoryCrawlQueue
+from ingestion import settings
+from ingestion.crawl.full_crawl import CrawlOptions, FullCrawl
+from ingestion.crawl.polite_fetcher import Fetcher, RateLimiter
+from database.storage.redis_queue import MemoryCrawlQueue
 
-from .in_memory_stores import MemoryDatabase, MemoryFiles, MemoryState, site_page
+from tests.in_memory_stores import MemoryDatabase, MemoryFiles, MemoryState, site_page
 
 BASE = "https://www.bahria.edu.pk"
 SITE = {

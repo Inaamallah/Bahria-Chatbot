@@ -1,7 +1,7 @@
 """Crawler traps: endless URL families are stopped, real page-ID families are not."""
 from __future__ import annotations
 
-from data_collection.crawling.trap_detection import TrapDetector, url_pattern
+from ingestion.crawl.trap_detection import TrapDetector, url_pattern
 
 B = "https://www.bahria.edu.pk"
 

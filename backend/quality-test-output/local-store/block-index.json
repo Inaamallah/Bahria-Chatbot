@@ -1,0 +1,316 @@
+{
+  "pages": [
+    "url:/page/jobspage?jobcontentid=1",
+    "home:index",
+    "url:/home/academicroadmap?programtype=UnderGraduate",
+    "faculty:index",
+    "url:/home/academicroadmapdetails?roadmapid=63",
+    "campus:karachi",
+    "page:3171"
+  ],
+  "blocks": {
+    "80444d87c99ab853": [
+      "url:/page/jobspage?jobcontentid=1"
+    ],
+    "cb11d8fe4d9d2bfa": [
+      "url:/page/jobspage?jobcontentid=1"
+    ],
+    "a004cf2c6f712d09": [
+      "url:/page/jobspage?jobcontentid=1"
+    ],
+    "b1bfa52d4ac8036a": [
+      "url:/page/jobspage?jobcontentid=1"
+    ],
+    "9e87ec18cc6fa6e8": [
+      "url:/page/jobspage?jobcontentid=1"
+    ],
+    "7f1b54ebb67298f0": [
+      "url:/page/jobspage?jobcontentid=1"
+    ],
+    "132a06be45054b3b": [
+      "home:index"
+    ],
+    "4aaf885a5125c27d": [
+      "home:index"
+    ],
+    "ff6b4152b490359d": [
+      "home:index"
+    ],
+    "3abb59370242fc98": [
+      "home:index"
+    ],
+    "f84a37140e9988c6": [
+      "home:index"
+    ],
+    "4394f5edb6be8504": [
+      "home:index"
+    ],
+    "72c61e6515db9f14": [
+      "home:index"
+    ],
+    "dd4bc8573ffee14a": [
+      "home:index"
+    ],
+    "089c25912e33a603": [
+      "home:index"
+    ],
+    "52f174c4506fe7f4": [
+      "home:index"
+    ],
+    "78bfc3d96ab87e1c": [
+      "home:index"
+    ],
+    "13dd6a31a0ae032d": [
+      "home:index"
+    ],
+    "ea9ffb6eb4a5f167": [
+      "home:index"
+    ],
+    "43f6e0f63b3c2105": [
+      "home:index"
+    ],
+    "8f012112b30dc00b": [
+      "home:index"
+    ],
+    "ea17c06f38ef7a75": [
+      "home:index"
+    ],
+    "dc202a5d45a05e2f": [
+      "home:index"
+    ],
+    "0b94dd77bf8e97d6": [
+      "home:index"
+    ],
+    "a7e138f1a9ce787b": [
+      "home:index"
+    ],
+    "b79ad6372431288d": [
+      "home:index"
+    ],
+    "f63ec3784daa00ab": [
+      "home:index"
+    ],
+    "d031aeef27913a05": [
+      "home:index"
+    ],
+    "be75baf8ee377c92": [
+      "home:index"
+    ],
+    "6c3b15d430281717": [
+      "home:index"
+    ],
+    "06728d3c86ec26e7": [
+      "home:index"
+    ],
+    "9c8c761743d383a5": [
+      "home:index"
+    ],
+    "b1c6e6a4a89a6ae9": [
+      "home:index"
+    ],
+    "376eabe290200175": [
+      "home:index"
+    ],
+    "b94d13ec2a977125": [
+      "home:index"
+    ],
+    "853d621822bb03f6": [
+      "home:index"
+    ],
+    "abe4ad68e99bbc3e": [
+      "home:index"
+    ],
+    "90cc81e683f19f78": [
+      "home:index"
+    ],
+    "93f95fd48d2f01e2": [
+      "home:index"
+    ],
+    "a7801b18b7c867ac": [
+      "home:index"
+    ],
+    "0b3971b58d99a8b2": [
+      "home:index"
+    ],
+    "715f14a766c79923": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "6e598dc88b9f21bf": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "f578f7ac6d686c94": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "776b20bb7327c43b": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "67a7630a38f87c53": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "3614881f414fbc17": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "990d953042b6e600": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "bc0c19e3d6e97f4d": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "96ce901df6cbd0f0": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "b40f8f10d1924733": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "773fcbf575d4b192": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "6332cb327f3f1ee8": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "e91f5a383882f236": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "27af8ddd9fafdbdc": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "b5ef258cd517c34f": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "bb0cb5a5dfabe719": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "92e4523abbf4a457": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "87ac19c3ce0ac485": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "509770bf2ed5c645": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "b72d6ef2c72665a7": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "1c21e85f4b4dda59": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "f420e4af830dc2c3": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "dbc93d33a16b6130": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "e5a8128cf3f31560": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "b1a906210d470cc2": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "3656135bd77d3666": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "a843f844ddafc272": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "5e7f3e6f211a939b": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "68acb2e3700549cb": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "21500211f2e303a7": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "526a2ae4cb7a95b4": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "8e2a4af15102bfb1": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "4e49ce722c947590": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "1e2266e043c039ff": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "d0aa1bda25ada2ff": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "ab891cd7390b8796": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "8694b5f581ee23e1": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "e93f835dd4885bcc": [
+      "url:/home/academicroadmap?programtype=UnderGraduate"
+    ],
+    "8fd5c2255f9ddfd5": [
+      "faculty:index"
+    ],
+    "9ab250d5972014ce": [
+      "url:/home/academicroadmapdetails?roadmapid=63"
+    ],
+    "b0e8093b465cdada": [
+      "url:/home/academicroadmapdetails?roadmapid=63"
+    ],
+    "456ae2639fc4d72b": [
+      "url:/home/academicroadmapdetails?roadmapid=63"
+    ],
+    "77c427c737908ff6": [
+      "url:/home/academicroadmapdetails?roadmapid=63"
+    ],
+    "1b3c38cfb62ce4b6": [
+      "url:/home/academicroadmapdetails?roadmapid=63"
+    ],
+    "ce5f1304589d1d4e": [
+      "url:/home/academicroadmapdetails?roadmapid=63"
+    ],
+    "8fa888d107889e5e": [
+      "url:/home/academicroadmapdetails?roadmapid=63"
+    ],
+    "b2d7ee53c09b9a65": [
+      "url:/home/academicroadmapdetails?roadmapid=63"
+    ],
+    "c0d39c8c8773d1a0": [
+      "url:/home/academicroadmapdetails?roadmapid=63"
+    ],
+    "c6ba67ab9c69b6c1": [
+      "url:/home/academicroadmapdetails?roadmapid=63"
+    ],
+    "7e4ef79d57f1a00e": [
+      "url:/home/academicroadmapdetails?roadmapid=63"
+    ],
+    "eaa9085943004e70": [
+      "url:/home/academicroadmapdetails?roadmapid=63"
+    ],
+    "463c484a188f86f6": [
+      "url:/home/academicroadmapdetails?roadmapid=63"
+    ],
+    "aaff2ba1b6a07f80": [
+      "url:/home/academicroadmapdetails?roadmapid=63"
+    ],
+    "21baac8946b82bb3": [
+      "url:/home/academicroadmapdetails?roadmapid=63"
+    ],
+    "96fc4a6d6620fe6f": [
+      "campus:karachi"
+    ],
+    "21a9f0d22891d7c5": [
+      "campus:karachi"
+    ],
+    "bafb7a227e7492cc": [
+      "campus:karachi"
+    ],
+    "8a3f5fe3c4fd1452": [
+      "campus:karachi"
+    ],
+    "844f8ba0e20877b5": [
+      "campus:karachi"
+    ],
+    "9f9035b0320ae9bc": [
+      "page:3171"
+    ]
+  }
+}

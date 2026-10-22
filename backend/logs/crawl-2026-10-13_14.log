@@ -1,0 +1,4 @@
+BU-InfoBot crawl · 2026-10-13 13:25 PKT · tools {'tesseract': 'C:\\Program Files\\Tesseract-OCR\\tesseract.EXE', 'ocrmypdf': 'C:\\Users\\staff\\Documents\\BUKC Chatbot\\backend\\.venv\\Scripts\\ocrmypdf.EXE', 'ghostscript': 'missing'}
+log file: C:\Users\staff\Documents\BUKC Chatbot\backend\logs\crawl-2026-10-13_14.log
+run 14 (single-url) max pages 20000
+run 14 completed · [13:25:21] done 1/20000 · queue 0 · new 0 changed 1 unchanged 0 failed 0 skipped 0 alias 0 dup 0 · images 0 data-urls 0 rendered 0 · requests 3 (0.0% failed) · 7.0 MB

@@ -1,0 +1,41 @@
+[
+  {
+    "chunk_id": "page:8995#c1",
+    "position": 1,
+    "kind": "text",
+    "recipe": "whole_page",
+    "breadcrumb": "Food Gala 2026: A Celebration of Food, Community and Campus Spirit",
+    "body_words": 236,
+    "blocks": [
+      "b2",
+      "b3",
+      "b4",
+      "b5",
+      "b6",
+      "b7"
+    ],
+    "text": "Food Gala 2026: A Celebration of Food, Community and Campus Spirit\n\nBahria University H-11 Campus is set to bring students and faculty together for an exciting Food Gala in October 2026. The event will offer a lively and welcoming environment where the university community can enjoy good food, entertainment, and quality time together beyond the classroom.\nThe Food Gala will feature a diverse range of food stalls offering a variety of flavours and cuisines. From popular local favourites to creative food options, students and faculty will have the opportunity to explore different tastes while enjoying the vibrant atmosphere of the campus.\nBeyond food, the gala will provide an opportunity for students to interact with their peers, faculty members, and the wider university community. Such activities play an important role in creating a stronger sense of belonging and encouraging positive social interaction on campus.\nThe event will also feature engaging activities and entertainment designed to make the occasion enjoyable for everyone. The combination of food, fun, and community spirit will create an energetic campus experience and provide students with an opportunity to take a break from their academic routines.\nThe Food Gala 2026 reflects Bahria University's commitment to providing students with a well-rounded university experience—one that extends beyond academics and encourages social engagement, creativity, collaboration, and memorable campus experiences.\nAs October approaches, students and faculty at H-11 Campus can look forward to an evening filled with flavours, laughter, interaction, and the shared spirit of the Bahria University community.",
+    "meta": {
+      "ocr": false,
+      "url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=8995&websiteId=1",
+      "part": 1,
+      "parts": 1,
+      "terms": [],
+      "title": "Food Gala 2026: A Celebration of Food, Community and Campus Spirit",
+      "campus": null,
+      "recipe": "whole_page",
+      "clauses": null,
+      "language": "en",
+      "page_type": "news_event",
+      "pdf_pages": null,
+      "department": null,
+      "source_key": "page:8995",
+      "table_rows": null,
+      "term_status": null,
+      "content_hash": "sha256:59e090b3b5199b481509ce0502e40e2643670d954169482cf0198a7cd21188c3",
+      "last_checked": "2026-09-29T07:27:39+00:00",
+      "page_version": 1,
+      "overlap_words": 0
+    }
+  }
+]

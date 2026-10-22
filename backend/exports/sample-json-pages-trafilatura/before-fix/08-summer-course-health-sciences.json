@@ -1,0 +1,161 @@
+{
+  "title": "Bahria University",
+  "blocks": [
+    {
+      "id": "b1",
+      "text": "Target Audience: Pre-medical students, medical students, PGTs Faculty members, Nursing & allied health sciences students and Faculty.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b2",
+      "text": "Program Nature: Short summer course + research internship exposureMode: Hybrid (Hands-on + workshops + guided assignments+online sessions/live webinars)Core Output: Logbook + competency tracking",
+      "type": "paragraph"
+    },
+    {
+      "id": "b3",
+      "text": "Program Rationale",
+      "type": "paragraph"
+    },
+    {
+      "id": "b4",
+      "text": "The 4-week summer elective is designed to introduce early-career health sciences students to research culture in healthcare, combining basic molecular laboratory exposure, responsible conduct of science, AI-assisted research skills, and fundamentals of biostatistics and data analysis. The program emphasizes competency-based learning, reflective practice, and real- world research outputs.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b5",
+      "text": "Core Program Competencies (Overall)",
+      "type": "paragraph"
+    },
+    {
+      "id": "b6",
+      "text": "By the end of the program, participants will be able to:",
+      "type": "paragraph"
+    },
+    {
+      "id": "b7",
+      "type": "list",
+      "items": [
+        "Demonstrate basic multi-disciplinary laboratory orientation and foundational molecular biology skills",
+        "Apply principles of biosafety, biosecurity, and Biorisk management",
+        "Conduct structured literature searches and ethical research documentation",
+        "Use AI tools responsibly for research ideation and review writing",
+        "Understand basic statistical concepts and questionnaire design",
+        "Maintain a professional research logbook and competency record"
+      ],
+      "ordered": false
+    },
+    {
+      "id": "b8",
+      "text": "WEEK 1: Biostatistics, Data Analysis & Research Tools",
+      "type": "paragraph"
+    },
+    {
+      "id": "b9",
+      "text": "WEEK 2: Foundations of Molecular Biology & Research Exposure (IBGE)",
+      "type": "paragraph"
+    },
+    {
+      "id": "b10",
+      "text": "WEEK 3: Artificial Intelligence (AI) Excellence & Scientific Writing (Centre of Excellence in AI, E8 Campus)",
+      "type": "paragraph"
+    },
+    {
+      "id": "b11",
+      "text": "WEEK 4: Responsible Conduct of Science & Biorisk Management",
+      "type": "paragraph"
+    },
+    {
+      "id": "b12",
+      "text": "Total Participants: 25",
+      "type": "paragraph"
+    },
+    {
+      "id": "b13",
+      "text": "24 from Pakistan and 1 participant from Canada",
+      "type": "paragraph"
+    },
+    {
+      "id": "b14",
+      "text": "Summer Program for Advancing Research Knowledge (SPARK)",
+      "type": "paragraph"
+    },
+    {
+      "id": "b15",
+      "text": "CLOSING CEREMONY",
+      "type": "paragraph"
+    },
+    {
+      "id": "b16",
+      "text": "The SPARK 2026 Certificate Distribution Ceremony was held on 7th July 2026 at Lecture Hall 1, Bahria University College of Medicine (BUCM). The ceremony was organized to acknowledge and appreciate the valuable contributions of students, speakers, and facilitators who participated in SPARK 2026.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b17",
+      "text": "The proceedings commenced with the recitation of the Holy Quran , followed by Darood Sharif and the National Anthem, setting a respectful and dignified tone for the event.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b18",
+      "text": "The ceremony was formally initiated with a welcome note delivered by Dr. Saira Karimi, who also served as the moderator throughout the event. She welcomed the distinguished guests, faculty members, and students, and highlighted the significance of recognizing the dedication and achievements of the participants.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b19",
+      "text": "Prof. Dr. Wafa Omer delivered the opening remarks, emphasizing the importance of student engagement in academic and research activities. She appreciated the efforts of all participants and encouraged students to continue pursuing opportunities that foster professional and personal development.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b20",
+      "text": "A dedicated session was held for student feedback and reflections, during which participating students shared their experiences and insights gained from SPARK 2026. They highlighted the knowledge acquired, skills developed, and the overall positive impact of the program on their academic journey.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b21",
+      "text": "The ceremony also featured special online addresses by the international speakers, who joined virtually from abroad. Through the online platform, they shared their reflections on SPARK 2026, appreciated the enthusiasm and commitment of the students, and encouraged them to continue striving for excellence in research, innovation, and lifelong learning. Their virtual participation added an international perspective to the ceremony and further enriched the event.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b22",
+      "text": "The Principal, BUCM, delivered the closing remarks, congratulating all participants for their commitment and active involvement. The Principal commended the organizers for successfully conducting the program and encouraged students to remain engaged in future academic and extracurricular initiatives.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b23",
+      "text": "The ceremony continued with the distribution of certificates to the participating students, followed by the presentation of certificates to the speakers and facilitators in recognition of their valuable contributions to the success of SPARK 2026.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b24",
+      "text": "The event concluded with a group photograph featuring the Principal, faculty members, speakers, facilitators, and participants, followed by a vote of thanks delivered by Dr. Saira Karimi, who expressed gratitude to the administration, faculty, guests, and students for their support and participation in making the ceremony a memorable and successful occasion.",
+      "type": "paragraph"
+    }
+  ],
+  "doc_id": "page:8676@v1",
+  "source": {
+    "url": "https://www.bahria.edu.pk/page/RedirectToPageTemplate?pageContentId=8676&websiteId=10",
+    "final_url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=8676&websiteId=10",
+    "fetched_at": "2026-10-12T19:41:23+05:00",
+    "content_type": "text/html",
+    "raw_snapshot": "s3://bahria-raw-files/www.bahria.edu.pk/pages/bahria-university__page-8676/2026-10-12_19-41__version-1.html",
+    "canonical_key": "page:8676"
+  },
+  "language": "en",
+  "warnings": [
+    "no_template_match",
+    "fallback_trafilatura_used",
+    "needs_js: empty_section_after_heading: BU Documentary",
+    "rendered_with_playwright"
+  ],
+  "extraction": {
+    "ocr": false,
+    "method": "fallback:trafilatura",
+    "warnings": [
+      "no_template_match",
+      "fallback_trafilatura_used",
+      "needs_js: empty_section_after_heading: BU Documentary",
+      "rendered_with_playwright"
+    ],
+    "text_source": "html",
+    "content_hash": "sha256:cde0a6d5c1ba9f82ccfa85b420fb761aa1e5d0690b570df687fd6d8626d79fd5"
+  }
+}

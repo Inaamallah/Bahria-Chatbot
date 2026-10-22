@@ -1,0 +1,31 @@
+[
+  {
+    "canonical_key": "faculty:index",
+    "content_hash": "sha256:cb872593e64be44b287cfb706f3c715021bf882137f7b7151937fac8be059819",
+    "run_id": "20260929-122407",
+    "page_type": "faculty_directory",
+    "terms": [],
+    "fetched_at": "2026-09-28T16:52:38+05:00",
+    "raw_location": "local://raw/faculty-index/05cf90297ef13748.html",
+    "table_headers": {
+      "b2": [
+        "Name",
+        "Campus",
+        "Department",
+        "Designation",
+        "Research Areas/Areas of expertise"
+      ]
+    },
+    "fee_index": {},
+    "stability": {
+      "tested": true,
+      "stable": true,
+      "fp1": "sha256:cb872593e64be44b287cfb706f3c715021bf882137f7b7151937fac8be059819",
+      "fp2": "sha256:cb872593e64be44b287cfb706f3c715021bf882137f7b7151937fac8be059819"
+    },
+    "aliases": [
+      "https://www.bahria.edu.pk/Home/Faculty"
+    ],
+    "version": 1
+  }
+]

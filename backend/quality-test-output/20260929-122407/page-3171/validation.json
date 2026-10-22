@@ -1,0 +1,342 @@
+{
+  "page_outcome": "PASS",
+  "page_reasons": [],
+  "publish_gate": {
+    "first_version_of_new_critical_page": false,
+    "needs_one_time_human_approval": false,
+    "production_note": "fingerprint unchanged since the last run: production would stop at A2"
+  },
+  "searchable": true,
+  "checks": [
+    {
+      "check": "Maths adds up (tuition = rate x credit hours; total = tuition + misc)",
+      "ran": false,
+      "outcome": null,
+      "detail": "all fee rows add up"
+    },
+    {
+      "check": "Sensible range (per-credit-hour fee 1,000–50,000)",
+      "ran": false,
+      "outcome": null,
+      "detail": ""
+    },
+    {
+      "check": "Big jump (> 30% since last version)",
+      "ran": false,
+      "outcome": null,
+      "detail": "no previous version to compare"
+    },
+    {
+      "check": "Empty page (0 rows on a watched page)",
+      "ran": true,
+      "outcome": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Layout changed (expected columns missing / columns differ from last version)",
+      "ran": true,
+      "outcome": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Duplicate term (two pages claim the same term)",
+      "ran": false,
+      "outcome": null,
+      "detail": ""
+    },
+    {
+      "check": "Personal data scan",
+      "ran": true,
+      "outcome": "PASS",
+      "detail": "no personal-data pattern found"
+    },
+    {
+      "check": "Missing values",
+      "ran": true,
+      "outcome": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Main content from the template rule (not the fallback)",
+      "ran": true,
+      "outcome": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Page does not need JavaScript",
+      "ran": true,
+      "outcome": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "OCR text: numbers need human approval",
+      "ran": false,
+      "outcome": null,
+      "detail": "text came from OCR; 32 fact row(s) held"
+    },
+    {
+      "check": "First version of a new critical page",
+      "ran": false,
+      "outcome": null,
+      "detail": "earlier version exists"
+    }
+  ],
+  "rows": [
+    {
+      "index": 0,
+      "kind": "contact_row",
+      "label": "Rector · rector@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 1,
+      "kind": "contact_row",
+      "label": "Pro-Rector (Academics) · pro-rector.acad@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 2,
+      "kind": "contact_row",
+      "label": "Pro-Rector (Research, Innovation & Commercialization) · pro-rector.ric@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 3,
+      "kind": "contact_row",
+      "label": "Pro-Rector (Admin) · pro-rector.admin@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 4,
+      "kind": "contact_row",
+      "label": "Pro-Rector (Health Sciences) · pro-rector.hs@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 5,
+      "kind": "contact_row",
+      "label": "Director General Bahria University Health Sciences Karachi · dg.bumdc@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 6,
+      "kind": "contact_row",
+      "label": "Director General Bahria University Health Sciences Islamabad · dgbuhsci@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 7,
+      "kind": "contact_row",
+      "label": "Director General Karachi Campus · dg.bukc@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 8,
+      "kind": "contact_row",
+      "label": "President National Institute of Maritime Affairs · presidentnima@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 9,
+      "kind": "contact_row",
+      "label": "Director General Islamabad Campus · dgisb@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 10,
+      "kind": "contact_row",
+      "label": "Registrar · registrar@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 11,
+      "kind": "contact_row",
+      "label": "Director Academic · dacad@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 12,
+      "kind": "contact_row",
+      "label": "Treasurer · treasurer@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 13,
+      "kind": "contact_row",
+      "label": "Director Quality Assurance · dqa@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 14,
+      "kind": "contact_row",
+      "label": "Director Human Resource Management · dhr@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 15,
+      "kind": "contact_row",
+      "label": "Director Health Sciences · dhs@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 16,
+      "kind": "contact_row",
+      "label": "Director PMSTP · dmstp@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 17,
+      "kind": "contact_row",
+      "label": "Director P & D · dpd@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 18,
+      "kind": "contact_row",
+      "label": "Director Marketing · dmarketing@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 19,
+      "kind": "contact_row",
+      "label": "Director National Institute of Maritime Affairs Islamabad · director.i.nima@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 20,
+      "kind": "contact_row",
+      "label": "Controller of Examinations · ce@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 21,
+      "kind": "contact_row",
+      "label": "Director Admissions · dadmissions@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 22,
+      "kind": "contact_row",
+      "label": "Director Research, Innovation & Commercialization (RIC) · doric@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 23,
+      "kind": "contact_row",
+      "label": "Director PGP · dpgp@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 24,
+      "kind": "contact_row",
+      "label": "Director BU Advancement · director.buad@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 25,
+      "kind": "contact_row",
+      "label": "Director Student Affairs · dsa@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 26,
+      "kind": "contact_row",
+      "label": "Director Information Technology · dit@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 27,
+      "kind": "contact_row",
+      "label": "Director International Office · dio@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 28,
+      "kind": "contact_row",
+      "label": "Director Strategic Management Plan · dsmp@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 29,
+      "kind": "contact_row",
+      "label": "Director Leadership and Professional Development Center · dldc@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 30,
+      "kind": "contact_row",
+      "label": "Designated Official (RTI) · ardegrees@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    },
+    {
+      "index": 31,
+      "kind": "contact_row",
+      "label": "Chief Librarian · chief.librarian@bahria.edu.pk",
+      "outcome": "PASS",
+      "reasons": [],
+      "info": []
+    }
+  ]
+}

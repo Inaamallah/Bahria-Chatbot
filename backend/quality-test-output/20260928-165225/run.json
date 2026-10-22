@@ -1,0 +1,139 @@
+{
+  "run_id": "20260928-165225",
+  "today": "2026-09-28",
+  "options": {
+    "follow": 0,
+    "js": false,
+    "embed": false,
+    "refetch": false
+  },
+  "tools": [
+    "tesseract: MISSING — install: winget install UB-Mannheim.TesseractOCR  (then reopen the terminal)",
+    "ocrmypdf: MISSING — pip install ocrmypdf (needs Tesseract + Ghostscript: winget install ArtifexSoftware.GhostScript)"
+  ],
+  "requests_made": 2,
+  "rows": [
+    {
+      "key": "url:/home/academicroadmap?programtype=UnderGraduate",
+      "url": "https://www.bahria.edu.pk/Home/AcademicRoadmap?programType=UnderGraduate",
+      "href": "url_home_academicroadmap_programtype_undergraduate_4601caa9/report.html",
+      "page_type": "programme_catalogue",
+      "method": "template:bu_standard",
+      "blocks": 97,
+      "tables": 41,
+      "rows": 0,
+      "outcome": "PASS",
+      "problems": 21,
+      "worst": "hygiene: No text duplicated inside the document — 7 repeated block(s); How to apply BUET / Admission Test Subjects Test Exemption Fee Structure Undergr; Program Title | Duration | Credit Hours BS Public Health (BSPH) | 4 Years | 133; Program Title | Duration | Credit Hours BS (Islamic Studies) | 4 Years | 4",
+      "fixture": "tests\\fixtures\\programme_catalogue\\url_home_academicroadmap_programtype_undergraduate_4601caa9.html (no parser for this type)",
+      "problem_list": [
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "hygiene: No text duplicated inside the document — 7 repeated block(s); How to apply BUET / Admission Test Subjects Test Exemption Fee Structure Undergr; Program Title | Duration | Credit Hours BS Public Health (BSPH) | 4 Years | 133; Program Title | Duration | Credit Hours BS (Islamic Studies) | 4 Years | 4"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: footer text (campus address / links) — Institute of Professional Psychology, Karachi"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b4: Community Medicine and public health +"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b5: Program Title | Duration | Credit Hours BS Public Health (BSPH) | 4 Years | 133"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b10: Community Medicine and Public Health +"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b11: Program Title | Duration | Credit Hours BS Public Health (BSPH) | 4 Years | 133"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b32: Humanities & Social Sciences +"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b35: Program Title | Duration | Credit Hours BS (Islamic Studies) | 4 Years | 4"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b47: Program Title | Duration | Credit Hours Advance Diploma in Clinical Psychology (ADCP) | 1 Year | 30 BS Psychology | 4 Ye"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b51: Program Title | Duration | Credit Hours Bachelor of Computer Engineering (BCE) | 4 Years | 140 Post Graduate Diploma in "
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b54: Earth & Environmental Sciences +"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b57: Program Title | Duration | Credit Hours Bachelor of Electrical Engineering (BEE) | 4 Years | 140 BS Robotics and Intelli"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b61: Program Title | Duration | Credit Hours Bachelor of Software Engineering (BSE) | 4 Years | 139 Post Graduate Diploma in "
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b67: Program Title | Duration | Credit Hours Bachelor of Computer Engineering (BCE) | 4 Years | 140 Post Graduate Diploma in "
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b70: Earth & Environmental Sciences +"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b73: Program Title | Duration | Credit Hours Bachelor of Electrical Engineering (BEE) | 4 Years | 140 BS Robotics and Intelli"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b74: Humanities & Social Sciences +"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b77: Program Title | Duration | Credit Hours BS (Islamic Studies) | 4 Years | 4"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b85: Program Title | Duration | Credit Hours Bachelor of Software Engineering (BSE) | 4 Years | 139 Post Graduate Diploma in "
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: repeated block — b97: Program Title | Duration | Credit Hours Advance Diploma in Clinical Psychology (ADCP) | 1 Year | 30 BS Psychology | 4 Ye"
+        },
+        {
+          "rank": 4,
+          "category": "pipeline / other",
+          "problem": "parser not built yet (programmes.py)"
+        }
+      ],
+      "known": []
+    }
+  ]
+}

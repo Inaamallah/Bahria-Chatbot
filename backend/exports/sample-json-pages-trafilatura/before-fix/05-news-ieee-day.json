@@ -1,0 +1,38 @@
+{
+  "title": "Bahria University",
+  "blocks": [
+    {
+      "id": "b1",
+      "text": "IEEE Day 2025 Celebration — BUIC Electrical Engineering\nCelebrating innovation, teamwork, and technology for humanity!\nHeartfelt Appreciation\nThe Department of Electrical Engineering extends heartfelt appreciation to the IEEE BU Student Body for their enthusiastic and wholehearted participation in the IEEE Day celebrations. Among all the participating groups, IEEE’s representation from Bahria University H11 Campus stood out as one of the largest and most vibrant — a true reflection of teamwork, passion, and dedication to innovation and learning.\nSpecial thanks to Dr. Maryam Iqbal and Engr. Umair Shahid for their outstanding coordination and efforts in making the event a resounding success.\nA special note of gratitude to Dr. Nowsherwan Shoaib, Chair IEEE Islamabad Section, for gracing the event with his presence and inspiring words. His guidance continues to nurture the spirit of innovation, research, and professional excellence among young engineers.\nTogether, We Inspire and Innovate\nTogether, we continue to inspire, innovate, and advance technology for humanity!\n#IEEEDay2025 #BahriaUniversity #ElectricalEngineering #IEEEIslamabadSection #Innovation #Leadership #Teamwork #ForHumanity",
+      "type": "paragraph"
+    }
+  ],
+  "doc_id": "page:5524@v1",
+  "source": {
+    "url": "https://www.bahria.edu.pk/page/RedirectToPageTemplate?pageContentId=5524&websiteId=3",
+    "final_url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5524&websiteId=3",
+    "fetched_at": "2026-10-12T18:44:59+05:00",
+    "content_type": "text/html",
+    "raw_snapshot": "s3://bahria-raw-files/www.bahria.edu.pk/pages/bahria-university__page-5524/2026-10-12_18-44__version-1.html",
+    "canonical_key": "page:5524"
+  },
+  "language": "en",
+  "warnings": [
+    "no_template_match",
+    "fallback_trafilatura_used",
+    "needs_js: empty_section_after_heading: BU Documentary",
+    "rendered_with_playwright"
+  ],
+  "extraction": {
+    "ocr": false,
+    "method": "fallback:trafilatura",
+    "warnings": [
+      "no_template_match",
+      "fallback_trafilatura_used",
+      "needs_js: empty_section_after_heading: BU Documentary",
+      "rendered_with_playwright"
+    ],
+    "text_source": "html",
+    "content_hash": "sha256:5ef08fcdd86c35f5494f5fe13a4d1a7a5e8b396db5ded2a04eb367aef0684040"
+  }
+}

@@ -1,0 +1,955 @@
+{
+  "results_file": "retrieval-results-2026-10-22_0653.json",
+  "run": {
+    "at": "2026-10-22T06:53:45",
+    "questions": 97,
+    "top": 8,
+    "ai_rewrite": true,
+    "rerank": true,
+    "only_approved": false,
+    "embedded_chunks": 13035,
+    "total_chunks": 13035
+  },
+  "only_approved": false,
+  "overall": {
+    "questions": 97,
+    "hit@5": 0.6804,
+    "hit@8": 0.701,
+    "mrr": 0.5496
+  },
+  "by_group": {
+    "question_type": {
+      "factual": {
+        "questions": 52,
+        "hit@5": 0.7308,
+        "hit@8": 0.75,
+        "mrr": 0.6087
+      },
+      "how-to": {
+        "questions": 10,
+        "hit@5": 0.9,
+        "hit@8": 0.9,
+        "mrr": 0.7833
+      },
+      "reasoning": {
+        "questions": 11,
+        "hit@5": 0.6364,
+        "hit@8": 0.6364,
+        "mrr": 0.3364
+      },
+      "yes/no": {
+        "questions": 24,
+        "hit@5": 0.5,
+        "hit@8": 0.5417,
+        "mrr": 0.4219
+      }
+    },
+    "campus": {
+      "campus detected": {
+        "questions": 32,
+        "hit@5": 0.7188,
+        "hit@8": 0.7188,
+        "mrr": 0.5505
+      },
+      "no campus": {
+        "questions": 65,
+        "hit@5": 0.6615,
+        "hit@8": 0.6923,
+        "mrr": 0.5491
+      }
+    },
+    "ai_rewrite": {
+      "worked": {
+        "questions": 97,
+        "hit@5": 0.6804,
+        "hit@8": 0.701,
+        "mrr": 0.5496
+      }
+    }
+  },
+  "per_question": [
+    {
+      "id": "q_001",
+      "rank": null
+    },
+    {
+      "id": "q_002",
+      "rank": 3
+    },
+    {
+      "id": "q_003",
+      "rank": 1
+    },
+    {
+      "id": "q_004",
+      "rank": null
+    },
+    {
+      "id": "q_005",
+      "rank": 1
+    },
+    {
+      "id": "q_006",
+      "rank": 1
+    },
+    {
+      "id": "q_007",
+      "rank": null
+    },
+    {
+      "id": "q_008",
+      "rank": null
+    },
+    {
+      "id": "q_009",
+      "rank": 1
+    },
+    {
+      "id": "q_010",
+      "rank": 3
+    },
+    {
+      "id": "q_011",
+      "rank": null
+    },
+    {
+      "id": "q_012",
+      "rank": 1
+    },
+    {
+      "id": "q_013",
+      "rank": 1
+    },
+    {
+      "id": "q_014",
+      "rank": 2
+    },
+    {
+      "id": "q_015",
+      "rank": null
+    },
+    {
+      "id": "q_016",
+      "rank": 1
+    },
+    {
+      "id": "q_017",
+      "rank": 1
+    },
+    {
+      "id": "q_018",
+      "rank": 1
+    },
+    {
+      "id": "q_019",
+      "rank": null
+    },
+    {
+      "id": "q_020",
+      "rank": null
+    },
+    {
+      "id": "q_021",
+      "rank": null
+    },
+    {
+      "id": "q_022",
+      "rank": null
+    },
+    {
+      "id": "q_023",
+      "rank": 3
+    },
+    {
+      "id": "q_024",
+      "rank": 1
+    },
+    {
+      "id": "q_025",
+      "rank": 8
+    },
+    {
+      "id": "q_026",
+      "rank": 1
+    },
+    {
+      "id": "q_027",
+      "rank": null
+    },
+    {
+      "id": "q_028",
+      "rank": 1
+    },
+    {
+      "id": "q_029",
+      "rank": 2
+    },
+    {
+      "id": "q_030",
+      "rank": 3
+    },
+    {
+      "id": "q_031",
+      "rank": 1
+    },
+    {
+      "id": "q_032",
+      "rank": 1
+    },
+    {
+      "id": "q_033",
+      "rank": 1
+    },
+    {
+      "id": "q_034",
+      "rank": 1
+    },
+    {
+      "id": "q_035",
+      "rank": 2
+    },
+    {
+      "id": "q_036",
+      "rank": 1
+    },
+    {
+      "id": "q_037",
+      "rank": null
+    },
+    {
+      "id": "q_038",
+      "rank": 1
+    },
+    {
+      "id": "q_039",
+      "rank": null
+    },
+    {
+      "id": "q_040",
+      "rank": null
+    },
+    {
+      "id": "q_041",
+      "rank": null
+    },
+    {
+      "id": "q_042",
+      "rank": 1
+    },
+    {
+      "id": "q_043",
+      "rank": null
+    },
+    {
+      "id": "q_044",
+      "rank": null
+    },
+    {
+      "id": "q_045",
+      "rank": 1
+    },
+    {
+      "id": "q_046",
+      "rank": 1
+    },
+    {
+      "id": "q_047",
+      "rank": 1
+    },
+    {
+      "id": "q_048",
+      "rank": 1
+    },
+    {
+      "id": "q_049",
+      "rank": 1
+    },
+    {
+      "id": "q_050",
+      "rank": 3
+    },
+    {
+      "id": "q_051",
+      "rank": 1
+    },
+    {
+      "id": "q_052",
+      "rank": null
+    },
+    {
+      "id": "q_053",
+      "rank": 6
+    },
+    {
+      "id": "q_054",
+      "rank": null
+    },
+    {
+      "id": "q_055",
+      "rank": 1
+    },
+    {
+      "id": "q_056",
+      "rank": 1
+    },
+    {
+      "id": "q_057",
+      "rank": 1
+    },
+    {
+      "id": "q_058",
+      "rank": null
+    },
+    {
+      "id": "q_059",
+      "rank": null
+    },
+    {
+      "id": "q_060",
+      "rank": 1
+    },
+    {
+      "id": "q_061",
+      "rank": 5
+    },
+    {
+      "id": "q_062",
+      "rank": 1
+    },
+    {
+      "id": "q_063",
+      "rank": 2
+    },
+    {
+      "id": "q_064",
+      "rank": 1
+    },
+    {
+      "id": "q_065",
+      "rank": 2
+    },
+    {
+      "id": "q_066",
+      "rank": 1
+    },
+    {
+      "id": "q_067",
+      "rank": 1
+    },
+    {
+      "id": "q_068",
+      "rank": 1
+    },
+    {
+      "id": "q_069",
+      "rank": null
+    },
+    {
+      "id": "q_070",
+      "rank": 2
+    },
+    {
+      "id": "q_071",
+      "rank": 5
+    },
+    {
+      "id": "q_072",
+      "rank": 4
+    },
+    {
+      "id": "q_073",
+      "rank": 3
+    },
+    {
+      "id": "q_074",
+      "rank": 2
+    },
+    {
+      "id": "q_075",
+      "rank": 2
+    },
+    {
+      "id": "q_076",
+      "rank": null
+    },
+    {
+      "id": "q_077",
+      "rank": 3
+    },
+    {
+      "id": "q_078",
+      "rank": null
+    },
+    {
+      "id": "q_079",
+      "rank": null
+    },
+    {
+      "id": "q_080",
+      "rank": 1
+    },
+    {
+      "id": "q_081",
+      "rank": 5
+    },
+    {
+      "id": "q_082",
+      "rank": 2
+    },
+    {
+      "id": "q_083",
+      "rank": 1
+    },
+    {
+      "id": "q_084",
+      "rank": null
+    },
+    {
+      "id": "q_085",
+      "rank": 1
+    },
+    {
+      "id": "q_086",
+      "rank": 1
+    },
+    {
+      "id": "q_087",
+      "rank": null
+    },
+    {
+      "id": "q_088",
+      "rank": 1
+    },
+    {
+      "id": "q_089",
+      "rank": null
+    },
+    {
+      "id": "q_090",
+      "rank": 3
+    },
+    {
+      "id": "q_091",
+      "rank": 1
+    },
+    {
+      "id": "q_092",
+      "rank": null
+    },
+    {
+      "id": "q_093",
+      "rank": 1
+    },
+    {
+      "id": "q_094",
+      "rank": 1
+    },
+    {
+      "id": "q_095",
+      "rank": 1
+    },
+    {
+      "id": "q_096",
+      "rank": 1
+    },
+    {
+      "id": "q_097",
+      "rank": 1
+    }
+  ],
+  "misses": [
+    {
+      "id": "q_001",
+      "question": "who heads physiology at the islamabad medical campus?",
+      "searched_as": "Who is the Head of the Physiology Department at the Bahria University Medical and Dental College in Islamabad?",
+      "campus": "ISB",
+      "correct_chunk_id": "faculty:index#c60",
+      "retrieved": [
+        "file:bdd52d5c-20be-4fc3-9733-b4b65a06f920#c4",
+        "file:007410a4-3b68-441a-b1b0-3791c99f462f#c38",
+        "file:007410a4-3b68-441a-b1b0-3791c99f462f#c39",
+        "page:4641#c1",
+        "file:87cdee07-89a8-4c74-bb7e-f87f2a00e3ec#c5",
+        "url:/home/facultydetails?facultyid=143#c1",
+        "file:e95538b9-b19e-4f33-9a6c-158dc1a666da#c16",
+        "file:c4f236fd-5f24-4673-b366-0110c973ed4c#c3"
+      ]
+    },
+    {
+      "id": "q_004",
+      "question": "2nd year mbbs karachi gut module - do we cover glycolysis and the krebs cycle?",
+      "searched_as": "Do the 2nd year MBBS Gut module at Bahria University Karachi cover glycolysis and the Krebs cycle?",
+      "campus": "KHI",
+      "correct_chunk_id": "file:0387376f-344c-4169-ba26-cf903c20b474#c30",
+      "retrieved": [
+        "file:e89dcde7-dce9-4cab-b679-33757400ca06#c41",
+        "file:28adf466-130a-4c18-93b7-d9757a214536#c2",
+        "file:4cd48cf5-0416-47a1-8c2a-3f7cf88922c4#c130",
+        "file:4cd48cf5-0416-47a1-8c2a-3f7cf88922c4#c140",
+        "file:5dac9595-b48f-476a-a6d4-83eaefcedee0#c247",
+        "file:4cd48cf5-0416-47a1-8c2a-3f7cf88922c4#c138",
+        "file:4cd48cf5-0416-47a1-8c2a-3f7cf88922c4#c116",
+        "file:4cd48cf5-0416-47a1-8c2a-3f7cf88922c4#c2"
+      ]
+    },
+    {
+      "id": "q_007",
+      "question": "when is the shipping operations class for BS maritime business 6th semester?",
+      "searched_as": "When is the shipping operations class for the 6th semester of the BS Maritime Business program?",
+      "campus": null,
+      "correct_chunk_id": "file:0a1e56e1-939b-435c-ad61-668b03e25df3#c6",
+      "retrieved": [
+        "roadmap:69#c7",
+        "file:2a7b8d6f-91f0-4ee5-ab25-f531091f107f#c91",
+        "url:/home/academicroadmapdetails?roadmapid=21#c5",
+        "roadmap:69#c6",
+        "file:a0e88465-da78-4359-bb30-a56a0b04d341#c81",
+        "roadmap:68#c2",
+        "file:2bfb068d-cbe5-4653-998c-cd63d874b272#c232",
+        "roadmap:24#c5"
+      ]
+    },
+    {
+      "id": "q_008",
+      "question": "what type of questions are in the phd comprehensive exam paper",
+      "searched_as": "What is the format and nature of questions included in the PhD comprehensive examination paper at Bahria University?",
+      "campus": null,
+      "correct_chunk_id": "file:0d8025a9-9c7d-44a0-bf60-49ade01dfabb#c29",
+      "retrieved": [
+        "home:index#c1",
+        "file:2bfb068d-cbe5-4653-998c-cd63d874b272#c6",
+        "file:2bfb068d-cbe5-4653-998c-cd63d874b272#c2",
+        "file:26052d3a-7fb8-483a-9b6b-164e1e93f8fb#c4",
+        "file:b852f11b-4a94-4005-8152-e29d865023ab#c2",
+        "file:b0f71bce-7ffe-4ec4-ac5d-2b395a6308e3#c8",
+        "file:8a20d607-4bfc-4e6b-859f-e8d369dac187#c8",
+        "page:3487#c1"
+      ]
+    },
+    {
+      "id": "q_011",
+      "question": "pm laptop scheme phase 4 provisional list, what's the status for H-11 BS CS 2nd semester students",
+      "searched_as": "What is the status of the provisional list for the PM Laptop Scheme Phase 4 for H-11 BS CS 2nd semester students?",
+      "campus": "H11",
+      "correct_chunk_id": "file:1bf250e7-3bd5-442d-9c1e-87bd8f6b2e95#c304",
+      "retrieved": [
+        "file:b3585135-8254-4fac-883c-b96adb5ad0c9#c318",
+        "file:1bf250e7-3bd5-442d-9c1e-87bd8f6b2e95#c306",
+        "file:1bf250e7-3bd5-442d-9c1e-87bd8f6b2e95#c300",
+        "file:1bf250e7-3bd5-442d-9c1e-87bd8f6b2e95#c332",
+        "file:b3585135-8254-4fac-883c-b96adb5ad0c9#c310",
+        "file:b3585135-8254-4fac-883c-b96adb5ad0c9#c340",
+        "file:b3585135-8254-4fac-883c-b96adb5ad0c9#c329",
+        "file:b3585135-8254-4fac-883c-b96adb5ad0c9#c320"
+      ]
+    },
+    {
+      "id": "q_015",
+      "question": "NUMS BDS overall merit private dental colleges, candidate 513251 aggregate?",
+      "searched_as": "What is the overall merit for private dental colleges for NUMS BDS, and what are the chances for a candidate with an aggregate of 51.3251?",
+      "campus": null,
+      "correct_chunk_id": "file:5935f648-7213-49fd-9490-0ab447fad4e2#c155",
+      "retrieved": [
+        "file:5935f648-7213-49fd-9490-0ab447fad4e2#c51",
+        "file:5935f648-7213-49fd-9490-0ab447fad4e2#c175",
+        "file:5935f648-7213-49fd-9490-0ab447fad4e2#c180",
+        "file:5935f648-7213-49fd-9490-0ab447fad4e2#c233",
+        "file:5935f648-7213-49fd-9490-0ab447fad4e2#c179",
+        "file:5935f648-7213-49fd-9490-0ab447fad4e2#c17",
+        "file:5935f648-7213-49fd-9490-0ab447fad4e2#c71",
+        "file:5935f648-7213-49fd-9490-0ab447fad4e2#c5"
+      ]
+    },
+    {
+      "id": "q_019",
+      "question": "how do i prove my disability when applying to BU",
+      "searched_as": "How do I prove my disability when applying to BU?",
+      "campus": null,
+      "correct_chunk_id": "file:69821e5a-2be7-4d84-8e6d-61ba18478b57#c4",
+      "retrieved": [
+        "file:6dcd82fd-6829-4702-885a-66b95189feb5#c73",
+        "file:3b8ce46a-ea39-4642-a1fa-a287d263fca4#c9",
+        "file:7ee35795-119a-4591-8c44-f93da14e5044#c73",
+        "file:ffbc502d-985d-42c5-9273-9cbd2e1131f5#c72",
+        "file:bc6e597b-797e-4524-8ead-6bdf8827bd07#c73",
+        "file:7a3d5c1f-e823-459d-ad80-aa68bd41cbd1#c72",
+        "file:fba5713a-0270-411c-a5c7-2ff96678e727#c19",
+        "file:3350c02e-e808-42e1-a162-32c94ee45964#c20"
+      ]
+    },
+    {
+      "id": "q_020",
+      "question": "if i already passed a course at another uni do i have to take it again?",
+      "searched_as": "What is the policy for transferring credits for courses completed at another university at Bahria University?",
+      "campus": null,
+      "correct_chunk_id": "file:6dcd82fd-6829-4702-885a-66b95189feb5#c7",
+      "retrieved": [
+        "file:fba5713a-0270-411c-a5c7-2ff96678e727#c17",
+        "file:c4f236fd-5f24-4673-b366-0110c973ed4c#c555",
+        "file:c4f236fd-5f24-4673-b366-0110c973ed4c#c560",
+        "file:c4f236fd-5f24-4673-b366-0110c973ed4c#c564",
+        "file:3350c02e-e808-42e1-a162-32c94ee45964#c18",
+        "file:82144430-89a0-446b-8936-55b2b2bc1483#c1",
+        "file:c4f236fd-5f24-4673-b366-0110c973ed4c#c565",
+        "file:c4f236fd-5f24-4673-b366-0110c973ed4c#c556"
+      ]
+    },
+    {
+      "id": "q_021",
+      "question": "what's the CHPE course at the karachi health sciences campus",
+      "searched_as": "What is the CHPE course offered at the Bahria University Health Sciences Campus in Karachi?",
+      "campus": "KHI",
+      "correct_chunk_id": "file:7492763e-1e79-4b2f-b4c5-3a3b56ca4ce9#c4",
+      "retrieved": [
+        "file:e8a18abd-2dc6-43c6-ac8b-ae66ef0b9026#c11",
+        "file:a0e88465-da78-4359-bb30-a56a0b04d341#c10",
+        "file:b0f71bce-7ffe-4ec4-ac5d-2b395a6308e3#c11",
+        "file:8a20d607-4bfc-4e6b-859f-e8d369dac187#c11",
+        "page:4574#c1",
+        "file:0908e499-881e-4a27-9a26-5fe358039c09#c16",
+        "page:3382#c2",
+        "campus:karachi-hs#c2"
+      ]
+    },
+    {
+      "id": "q_022",
+      "question": "what happens if i keep breaking the dress code at the karachi medical campus",
+      "searched_as": "What are the consequences of repeatedly violating the dress code policy at the Bahria University Medical and Dental College in Karachi?",
+      "campus": "KHI",
+      "correct_chunk_id": "file:78281edf-4b06-4de2-b039-0e3aa5931ba0#c1",
+      "retrieved": [
+        "file:b1d8d208-8e26-455c-b323-07d7bdbc0e6b#c9",
+        "file:b852f11b-4a94-4005-8152-e29d865023ab#c11",
+        "file:c9876742-9aeb-45ca-93b7-9a4513621655#c7",
+        "page:4573#c1",
+        "page:5766#c1",
+        "file:09790bfd-c088-4f6c-9910-632411288fec#c144",
+        "file:09790bfd-c088-4f6c-9910-632411288fec#c137",
+        "file:4cd48cf5-0416-47a1-8c2a-3f7cf88922c4#c140"
+      ]
+    },
+    {
+      "id": "q_027",
+      "question": "in 3rd year forensic medicine how do we work out someone's age",
+      "searched_as": "How is age estimation performed in the 3rd year Forensic Medicine curriculum at Bahria University?",
+      "campus": null,
+      "correct_chunk_id": "file:9cf02ff4-b947-44a9-8f38-7ad73bac53ab#c44",
+      "retrieved": [
+        "file:e95538b9-b19e-4f33-9a6c-158dc1a666da#c13",
+        "page:3362#c1",
+        "file:9e1f9ab0-55cd-4d89-800a-8de75f34b219#c1",
+        "file:e95538b9-b19e-4f33-9a6c-158dc1a666da#c4",
+        "file:1bf250e7-3bd5-442d-9c1e-87bd8f6b2e95#c419",
+        "file:1bf250e7-3bd5-442d-9c1e-87bd8f6b2e95#c7",
+        "file:1bf250e7-3bd5-442d-9c1e-87bd8f6b2e95#c144",
+        "file:1bf250e7-3bd5-442d-9c1e-87bd8f6b2e95#c143"
+      ]
+    },
+    {
+      "id": "q_037",
+      "question": "bs nursing final semester in the new roadmap, how many credits",
+      "searched_as": "How many credits are required for the final semester of BS Nursing in the new roadmap?",
+      "campus": null,
+      "correct_chunk_id": "file:c4f236fd-5f24-4673-b366-0110c973ed4c#c541",
+      "retrieved": [
+        "file:c4f236fd-5f24-4673-b366-0110c973ed4c#c533",
+        "file:a0e88465-da78-4359-bb30-a56a0b04d341#c322",
+        "page:3373#c6",
+        "page:8770#c2",
+        "page:8770#c1",
+        "roadmap:74#c5",
+        "page:4839#c3",
+        "roadmap:74#c3"
+      ]
+    },
+    {
+      "id": "q_039",
+      "question": "in 4th year mbbs are exam questions just from one subject?",
+      "searched_as": "In 4th year MBBS, are exam questions just from one subject?",
+      "campus": null,
+      "correct_chunk_id": "file:dbf6b893-ea91-4614-8e6c-634381ae88d1#c2",
+      "retrieved": [
+        "file:dbf6b893-ea91-4614-8e6c-634381ae88d1#c27",
+        "file:7949c5e2-b6c9-43b8-8c9c-cf0535ccedae#c17",
+        "file:dbf6b893-ea91-4614-8e6c-634381ae88d1#c19",
+        "file:dbf6b893-ea91-4614-8e6c-634381ae88d1#c3",
+        "file:2fd17925-eac5-45e0-bd93-a17f471acf61#c22",
+        "file:0387376f-344c-4169-ba26-cf903c20b474#c20",
+        "file:dbf6b893-ea91-4614-8e6c-634381ae88d1#c51",
+        "file:dbf6b893-ea91-4614-8e6c-634381ae88d1#c35"
+      ]
+    },
+    {
+      "id": "q_040",
+      "question": "why does the uni care about students' health",
+      "searched_as": "Why does the university care about students' health?",
+      "campus": null,
+      "correct_chunk_id": "file:dde2c45f-8e2b-45a8-86ec-1355a8d80de5#c34",
+      "retrieved": [
+        "page:8871#c1",
+        "file:dde2c45f-8e2b-45a8-86ec-1355a8d80de5#c39",
+        "file:9e9c4292-8188-4c50-a678-35e10eef93a6#c1",
+        "file:f51b29ca-12d4-4a79-988d-d903206b0d16#c1",
+        "file:5c46e155-e2a4-48a0-b412-58fcc44cca88#c43",
+        "file:5c46e155-e2a4-48a0-b412-58fcc44cca88#c44",
+        "file:dde2c45f-8e2b-45a8-86ec-1355a8d80de5#c40",
+        "file:dde2c45f-8e2b-45a8-86ec-1355a8d80de5#c37"
+      ]
+    },
+    {
+      "id": "q_041",
+      "question": "3rd year BDS islamabad, do we learn about drug interactions in dental practice?",
+      "searched_as": "Do we learn about drug interactions in dental practice in the 3rd year of BDS in Islamabad?",
+      "campus": "ISB",
+      "correct_chunk_id": "file:e4a7f617-b267-4072-815b-0c79ef71ad2f#c189",
+      "retrieved": [
+        "file:e4a7f617-b267-4072-815b-0c79ef71ad2f#c231",
+        "file:e4a7f617-b267-4072-815b-0c79ef71ad2f#c218",
+        "file:e4a7f617-b267-4072-815b-0c79ef71ad2f#c213",
+        "file:e4a7f617-b267-4072-815b-0c79ef71ad2f#c232",
+        "file:e4a7f617-b267-4072-815b-0c79ef71ad2f#c209",
+        "file:e4a7f617-b267-4072-815b-0c79ef71ad2f#c212",
+        "file:e4a7f617-b267-4072-815b-0c79ef71ad2f#c230",
+        "file:e4a7f617-b267-4072-815b-0c79ef71ad2f#c229"
+      ]
+    },
+    {
+      "id": "q_043",
+      "question": "is there a quota for overseas pakistanis' kids?",
+      "searched_as": "Is there a quota for overseas Pakistanis' children?",
+      "campus": null,
+      "correct_chunk_id": "file:fba5713a-0270-411c-a5c7-2ff96678e727#c18",
+      "retrieved": [
+        "file:2657117a-d8a0-472b-81cd-2bb55d327cf6#c1",
+        "file:238a3f3d-34ba-4290-b0f9-d64ea2e170f6#c1",
+        "file:b4581136-4050-4a98-8708-62dcb223d49f#c1",
+        "file:c4f236fd-5f24-4673-b366-0110c973ed4c#c26",
+        "page:4662#c1",
+        "page:4662#c3",
+        "file:fba5713a-0270-411c-a5c7-2ff96678e727#c2",
+        "file:3350c02e-e808-42e1-a162-32c94ee45964#c2"
+      ]
+    },
+    {
+      "id": "q_044",
+      "question": "can boys wear sandals at bahria?",
+      "searched_as": "Can boys wear sandals at Bahria University?",
+      "campus": null,
+      "correct_chunk_id": "file:ffbc502d-985d-42c5-9273-9cbd2e1131f5#c36",
+      "retrieved": [
+        "file:e4a7f617-b267-4072-815b-0c79ef71ad2f#c9",
+        "file:add2c8b4-c266-4351-bd11-c90574d24d23#c178",
+        "file:7949c5e2-b6c9-43b8-8c9c-cf0535ccedae#c5",
+        "file:c9876742-9aeb-45ca-93b7-9a4513621655#c7",
+        "file:0387376f-344c-4169-ba26-cf903c20b474#c10",
+        "file:2fd17925-eac5-45e0-bd93-a17f471acf61#c12",
+        "file:dbf6b893-ea91-4614-8e6c-634381ae88d1#c9",
+        "file:b1d8d208-8e26-455c-b323-07d7bdbc0e6b#c9"
+      ]
+    },
+    {
+      "id": "q_052",
+      "question": "lahore campus fall 2026 - last day to apply and when classes begin",
+      "searched_as": "What is the last day to apply for the Lahore campus in Fall 2026 and when do classes begin?",
+      "campus": "LHR",
+      "correct_chunk_id": "page:3172#c4",
+      "retrieved": [
+        "page:8673#c1",
+        "page:8905#c1",
+        "page:4980#c1",
+        "page:4983#c1",
+        "page:4980#c4",
+        "page:4980#c3",
+        "file:2bfb068d-cbe5-4653-998c-cd63d874b272#c8",
+        "page:4983#c5"
+      ]
+    },
+    {
+      "id": "q_054",
+      "question": "computer engineering karachi final semester how many credit hours",
+      "searched_as": "How many credit hours are required for the final semester of Computer Engineering in Karachi?",
+      "campus": "KHI",
+      "correct_chunk_id": "page:4577#c8",
+      "retrieved": [
+        "url:/home/academicroadmap?programtype=UnderGraduate#c5",
+        "roadmap_list:undergraduate#c5",
+        "file:8a20d607-4bfc-4e6b-859f-e8d369dac187#c61",
+        "file:8a20d607-4bfc-4e6b-859f-e8d369dac187#c63",
+        "file:8a20d607-4bfc-4e6b-859f-e8d369dac187#c64",
+        "file:8a20d607-4bfc-4e6b-859f-e8d369dac187#c292",
+        "file:1bf250e7-3bd5-442d-9c1e-87bd8f6b2e95#c216",
+        "page:3496#c1"
+      ]
+    },
+    {
+      "id": "q_058",
+      "question": "BS english E-8 merit list, when is the interview",
+      "searched_as": "When is the interview for the BS English merit list at E-8 campus?",
+      "campus": "E8",
+      "correct_chunk_id": "page:5106#c4",
+      "retrieved": [
+        "page:5106#c8",
+        "page:8024#c1",
+        "page:5106#c5",
+        "page:8024#c2",
+        "page:5106#c9",
+        "page:5106#c6",
+        "page:5106#c10",
+        "page:5106#c2"
+      ]
+    },
+    {
+      "id": "q_059",
+      "question": "application 5433 on the BS IR second list, what's my merit number",
+      "searched_as": "What is my merit number for application 5433 on the BS IR second list?",
+      "campus": null,
+      "correct_chunk_id": "page:5213#c5",
+      "retrieved": [
+        "file:0189a3f0-698f-4ce1-8ed0-76f6a2826d02#c176",
+        "file:0189a3f0-698f-4ce1-8ed0-76f6a2826d02#c144",
+        "page:8937#c10",
+        "file:97fa06e0-32b2-4214-90d3-4e737bb1ad71#c100",
+        "file:5935f648-7213-49fd-9490-0ab447fad4e2#c185",
+        "file:97fa06e0-32b2-4214-90d3-4e737bb1ad71#c119",
+        "file:5935f648-7213-49fd-9490-0ab447fad4e2#c195",
+        "file:97fa06e0-32b2-4214-90d3-4e737bb1ad71#c113"
+      ]
+    },
+    {
+      "id": "q_069",
+      "question": "is meezan bank one of bahria's corporate partners?",
+      "searched_as": "Is Meezan Bank one of Bahria University's corporate partners?",
+      "campus": null,
+      "correct_chunk_id": "page:8400#c5",
+      "retrieved": [
+        "page:8400#c4",
+        "page:8400#c1",
+        "file:d2614f19-7d5e-4d74-abe5-a4e605ebdfb4#c1",
+        "home:index#c1",
+        "page:2#c1",
+        "page:3147#c1",
+        "file:4ed9c426-4d78-4216-a4ad-0cb9dbc9caeb#c8",
+        "page:3188#c1"
+      ]
+    },
+    {
+      "id": "q_076",
+      "question": "is bahria's phd in law focused on commercial law?",
+      "searched_as": "Does the PhD in Law program at Bahria University have a focus on commercial law?",
+      "campus": null,
+      "correct_chunk_id": "roadmap:214#c3",
+      "retrieved": [
+        "file:a0e88465-da78-4359-bb30-a56a0b04d341#c122",
+        "page:2#c1",
+        "file:b1d8d208-8e26-455c-b323-07d7bdbc0e6b#c1",
+        "page:3382#c1",
+        "file:a0e88465-da78-4359-bb30-a56a0b04d341#c121",
+        "home:index#c1",
+        "file:b852f11b-4a94-4005-8152-e29d865023ab#c2",
+        "url:/page/message?messageid=1#c1"
+      ]
+    },
+    {
+      "id": "q_078",
+      "question": "core courses for MS cyber security",
+      "searched_as": "What are the core courses for the MS Cyber Security programme at Bahria University?",
+      "campus": null,
+      "correct_chunk_id": "roadmap:236#c2",
+      "retrieved": [
+        "roadmap:236#c1",
+        "page:10105#c2",
+        "url:/home/facultydetails?facultyid=409#c1",
+        "home:index#c1",
+        "file:96377900-5d7a-4183-a09f-272c0c556ebf#c20",
+        "file:d1a7f47c-4086-4e14-a4a2-fa89c5103eb3#c20",
+        "file:8cf50e43-d850-488e-9220-efc1c6e66b58#c5",
+        "url:/home/facultydetails?facultyid=925#c1"
+      ]
+    },
+    {
+      "id": "q_079",
+      "question": "does the BBA have an elective on tech entrepreneurship?",
+      "searched_as": "Does the BBA programme at Bahria University offer an elective course on tech entrepreneurship?",
+      "campus": null,
+      "correct_chunk_id": "roadmap:27#c8",
+      "retrieved": [
+        "page:8572#c1",
+        "page:3188#c1",
+        "home:index#c1",
+        "file:26052d3a-7fb8-483a-9b6b-164e1e93f8fb#c3",
+        "url:/page/message?messageid=1#c1",
+        "file:2bfb068d-cbe5-4653-998c-cd63d874b272#c2",
+        "file:e8a18abd-2dc6-43c6-ac8b-ae66ef0b9026#c22",
+        "file:b0f71bce-7ffe-4ec4-ac5d-2b395a6308e3#c8"
+      ]
+    },
+    {
+      "id": "q_084",
+      "question": "does the MBA marketing track have a digital marketing course?",
+      "searched_as": "Does the MBA Marketing track at Bahria University include a course on digital marketing?",
+      "campus": null,
+      "correct_chunk_id": "url:/home/academicroadmapdetails?roadmapid=101#c2",
+      "retrieved": [
+        "url:/home/facultydetails?facultyid=941#c1",
+        "url:/home/facultydetails?facultyid=685#c1",
+        "file:a0e88465-da78-4359-bb30-a56a0b04d341#c63",
+        "file:a0e88465-da78-4359-bb30-a56a0b04d341#c68",
+        "file:26052d3a-7fb8-483a-9b6b-164e1e93f8fb#c64",
+        "file:a0e88465-da78-4359-bb30-a56a0b04d341#c35",
+        "page:3145#c2",
+        "file:d1a7f47c-4086-4e14-a4a2-fa89c5103eb3#c87"
+      ]
+    },
+    {
+      "id": "q_087",
+      "question": "which faculty member studied depression in new mothers in pakistan",
+      "searched_as": "Which faculty member at Bahria University has conducted research on depression in new mothers in Pakistan?",
+      "campus": null,
+      "correct_chunk_id": "url:/home/facultydetails?facultyid=125#c2",
+      "retrieved": [
+        "page:2#c1",
+        "home:index#c1",
+        "file:b1d8d208-8e26-455c-b323-07d7bdbc0e6b#c1",
+        "file:8a20d607-4bfc-4e6b-859f-e8d369dac187#c24",
+        "file:b0f71bce-7ffe-4ec4-ac5d-2b395a6308e3#c24",
+        "file:2bfb068d-cbe5-4653-998c-cd63d874b272#c22",
+        "file:2bfb068d-cbe5-4653-998c-cd63d874b272#c2",
+        "file:e8a18abd-2dc6-43c6-ac8b-ae66ef0b9026#c24"
+      ]
+    },
+    {
+      "id": "q_089",
+      "question": "who wrote about fluoride being harmful in the bahria medical journal",
+      "searched_as": "Who is the author of the article regarding the harmful effects of fluoride published in the Bahria Medical and Dental Journal?",
+      "campus": null,
+      "correct_chunk_id": "url:/home/facultydetails?facultyid=247#c3",
+      "retrieved": [
+        "page:4757#c1",
+        "url:/home/facultydetails?facultyid=72#c2",
+        "url:/home/facultydetails?facultyid=177#c3",
+        "url:/home/facultydetails?facultyid=224#c1",
+        "file:26052d3a-7fb8-483a-9b6b-164e1e93f8fb#c71",
+        "page:4546#c1",
+        "page:5766#c1",
+        "file:09790bfd-c088-4f6c-9910-632411288fec#c144"
+      ]
+    },
+    {
+      "id": "q_092",
+      "question": "did engineer muhammad saim publish work on detecting eye disease?",
+      "searched_as": "Did engineer Muhammad Saim publish research work on detecting eye disease at Bahria University?",
+      "campus": null,
+      "correct_chunk_id": "url:/home/facultydetails?facultyid=408#c2",
+      "retrieved": [
+        "file:0908e499-881e-4a27-9a26-5fe358039c09#c1",
+        "file:8a20d607-4bfc-4e6b-859f-e8d369dac187#c2",
+        "file:b0f71bce-7ffe-4ec4-ac5d-2b395a6308e3#c2",
+        "file:2bfb068d-cbe5-4653-998c-cd63d874b272#c1",
+        "file:e95538b9-b19e-4f33-9a6c-158dc1a666da#c2",
+        "url:/page/message?messageid=9#c1",
+        "page:4992#c1",
+        "file:8a20d607-4bfc-4e6b-859f-e8d369dac187#c5"
+      ]
+    }
+  ]
+}

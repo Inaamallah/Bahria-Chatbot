@@ -1,0 +1,32 @@
+{
+  "parser_note": null,
+  "notes": [],
+  "parser": "faculty",
+  "footnotes": {},
+  "column_map": {
+    "b23": {
+      "name": "Name",
+      "designation": "Designation"
+    }
+  },
+  "fact_kinds": {
+    "faculty_row": 0
+  },
+  "page_flags": [
+    "empty_page: faculty parser found 0 people"
+  ],
+  "tables_parsed": [
+    "b23"
+  ],
+  "tables_skipped": [
+    {
+      "block": "b12",
+      "reason": "no name + department/designation columns: Certificate/ | Duration | Specialization | Passing | CGPA/%age/ | Institute/Board/ University | Country"
+    },
+    {
+      "block": "b18",
+      "reason": "no name + department/designation columns: Institution/Organization | Position/Job Title |  | From |  |  | To |  | Total Period (in Years/Months)"
+    }
+  ],
+  "facts": {}
+}

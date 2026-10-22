@@ -1,0 +1,40 @@
+{
+  "title": "Chief Minister Merit Scholarship Program",
+  "blocks": [
+    {
+      "id": "b1",
+      "text": "Chief Minister Merit Scholarship Program",
+      "type": "heading",
+      "level": 1
+    },
+    {
+      "id": "b2",
+      "text": "Will be updated soon.",
+      "type": "paragraph"
+    }
+  ],
+  "doc_id": "page:5337@v2",
+  "source": {
+    "url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5337&WebsiteID=0",
+    "final_url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5337&WebsiteID=0",
+    "fetched_at": "2026-10-12T18:31:28+05:00",
+    "content_type": "text/html",
+    "raw_snapshot": "s3://bahria-raw-files/www.bahria.edu.pk/pages/chief-minister-merit-scholarship-program__page-5337/2026-10-12_18-31__version-2.html",
+    "canonical_key": "page:5337"
+  },
+  "language": "en",
+  "warnings": [
+    "very_little_text",
+    "needs_js: main_box_nearly_empty (22 chars besides the title)"
+  ],
+  "extraction": {
+    "ocr": false,
+    "method": "template:bu_standard",
+    "warnings": [
+      "very_little_text",
+      "needs_js: main_box_nearly_empty (22 chars besides the title)"
+    ],
+    "text_source": "html",
+    "content_hash": "sha256:2a6fa0becc701f2699f6e514efaa43206d975c4c55d15865326d064a5907c2ef"
+  }
+}

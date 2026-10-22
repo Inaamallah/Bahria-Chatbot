@@ -1,0 +1,137 @@
+{
+  "rows": [
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "admission_plan_row",
+      "index": 0,
+      "label": "Admissions Open · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "admission_plan_row",
+      "index": 1,
+      "label": "Admissions Close · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "admission_plan_row",
+      "index": 2,
+      "label": "BUET at BUKC · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "admission_plan_row",
+      "index": 3,
+      "label": "BUET Result · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    }
+  ],
+  "checks": [
+    {
+      "ran": false,
+      "check": "Maths adds up (tuition = rate x credit hours; total = tuition + misc)",
+      "detail": "all fee rows add up",
+      "outcome": null
+    },
+    {
+      "ran": false,
+      "check": "Sensible range (per-credit-hour fee 1,000–50,000)",
+      "detail": "",
+      "outcome": null
+    },
+    {
+      "ran": false,
+      "check": "Big jump (> 30% since last version)",
+      "detail": "no previous version to compare",
+      "outcome": null
+    },
+    {
+      "ran": true,
+      "check": "Empty page (0 rows on a watched page)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Layout changed (expected columns missing / columns differ from last version)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Duplicate term (two pages claim the same term)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Day of week matches the date",
+      "detail": "4/4 rows matched",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Past events marked past, never upcoming",
+      "detail": "1 past event row(s)",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Personal data scan",
+      "detail": "no personal-data pattern found",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Missing values",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Main content from the template rule (not the fallback)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Page does not need JavaScript",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": false,
+      "check": "OCR text: numbers need human approval",
+      "detail": "text came from OCR; 4 fact row(s) held",
+      "outcome": null
+    },
+    {
+      "ran": true,
+      "check": "First version of a new critical page",
+      "detail": "no earlier version in the store: one-time human approval before publishing",
+      "outcome": "PASS WITH FLAG"
+    }
+  ],
+  "searchable": true,
+  "page_outcome": "PASS WITH FLAG",
+  "page_reasons": [
+    {
+      "check": "First version of a new critical page",
+      "detail": "no earlier version in the store: one-time human approval before publishing",
+      "outcome": "PASS WITH FLAG"
+    }
+  ],
+  "publish_gate": {
+    "needs_one_time_human_approval": true,
+    "first_version_of_new_critical_page": true
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "run_id": "20260928-165136",
+  "today": "2026-09-28",
+  "options": {
+    "follow": 0,
+    "js": false,
+    "embed": false,
+    "refetch": false
+  },
+  "tools": [
+    "tesseract: MISSING — install: winget install UB-Mannheim.TesseractOCR  (then reopen the terminal)",
+    "ocrmypdf: MISSING — pip install ocrmypdf (needs Tesseract + Ghostscript: winget install ArtifexSoftware.GhostScript)"
+  ],
+  "requests_made": 2,
+  "rows": [
+    {
+      "key": "url:/page/jobspage?jobcontentid=1",
+      "url": "https://www.bahria.edu.pk/page/JobsPage?websiteId=1&jobContentId=1",
+      "href": "url_page_jobspage_jobcontentid_1_937b12cf/report.html",
+      "page_type": "general",
+      "method": "fallback:trafilatura",
+      "blocks": 6,
+      "tables": 0,
+      "rows": 0,
+      "outcome": "PASS WITH FLAG",
+      "problems": 6,
+      "worst": "Main content from the template rule (not the fallback): PASS WITH FLAG — fallback used — admin should add a template rule",
+      "fixture": "tests\\fixtures\\general\\url_page_jobspage_jobcontentid_1_937b12cf.html (no parser for this type)",
+      "problem_list": [
+        {
+          "rank": 2,
+          "category": "lost content",
+          "problem": "Main content from the template rule (not the fallback): PASS WITH FLAG — fallback used — admin should add a template rule"
+        },
+        {
+          "rank": 2,
+          "category": "lost content",
+          "problem": "8 text block(s) (40 words) not kept anywhere (outside header/main/footer)"
+        },
+        {
+          "rank": 2,
+          "category": "lost content",
+          "problem": "word diff: 49 word(s) of the main box text missing from the extraction"
+        },
+        {
+          "rank": 2,
+          "category": "lost content",
+          "problem": "warning: failed_safety_checks: has_h1, no_footer_canary"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: footer canary — Shangrila Road"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "chunk url:/page/jobspage?jobcontentid=1#c1: under 50 words"
+        }
+      ],
+      "known": []
+    }
+  ]
+}

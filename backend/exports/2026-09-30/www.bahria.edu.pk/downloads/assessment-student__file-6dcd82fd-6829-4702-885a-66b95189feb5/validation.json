@@ -1,0 +1,174 @@
+{
+  "rows": [
+    {
+      "info": [],
+      "kind": "charge_row",
+      "index": 0,
+      "label": "• Communicating or attempting to = a. Cancellation of",
+      "outcome": "QUARANTINE",
+      "reasons": [
+        "not_a_number:a. Cancellation of"
+      ]
+    },
+    {
+      "info": [],
+      "kind": "charge_row",
+      "index": 1,
+      "label": "communicate with Examiners with the = relevant paper.",
+      "outcome": "QUARANTINE",
+      "reasons": [
+        "not_a_number:relevant paper."
+      ]
+    },
+    {
+      "info": [],
+      "kind": "charge_row",
+      "index": 2,
+      "label": "intention of influencing them in the = b. Fine Rs5,000.",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "charge_row",
+      "index": 3,
+      "label": "award of marks. = c. Letter of Warning.",
+      "outcome": "QUARANTINE",
+      "reasons": [
+        "not_a_number:c. Letter of Warning."
+      ]
+    },
+    {
+      "info": [],
+      "kind": "charge_row",
+      "index": 4,
+      "label": "• Possession of firearms, knives etc. inside and in the close vicinity of Examination Hall = a. Expulsion from the University. b. Fine Rs5,000. c. Letter of Warning.",
+      "outcome": "QUARANTINE",
+      "reasons": [
+        "multiline_cells_do_not_line_up: col0=3, col1=4"
+      ]
+    },
+    {
+      "info": [],
+      "kind": "charge_row",
+      "index": 5,
+      "label": "Senior most Permanent Faculty Member of = Members",
+      "outcome": "QUARANTINE",
+      "reasons": [
+        "not_a_number:Members"
+      ]
+    },
+    {
+      "info": [],
+      "kind": "charge_row",
+      "index": 6,
+      "label": "concerned department and one Permanent Faculty = Members",
+      "outcome": "QUARANTINE",
+      "reasons": [
+        "not_a_number:Members"
+      ]
+    },
+    {
+      "info": [],
+      "kind": "charge_row",
+      "index": 7,
+      "label": "Member appointed by Director. = Members",
+      "outcome": "QUARANTINE",
+      "reasons": [
+        "not_a_number:Members"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "ran": true,
+      "check": "Maths adds up (tuition = rate x credit hours; total = tuition + misc)",
+      "detail": "all fee rows add up",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Sensible range (per-credit-hour fee 1,000–50,000)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": false,
+      "check": "Big jump (> 30% since last version)",
+      "detail": "no previous version to compare",
+      "outcome": null
+    },
+    {
+      "ran": true,
+      "check": "Empty page (0 rows on a watched page)",
+      "detail": "empty_page: fee parser found 0 fee rows — keep the old version, alert",
+      "outcome": "QUARANTINE"
+    },
+    {
+      "ran": true,
+      "check": "Layout changed (expected columns missing / columns differ from last version)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Duplicate term (two pages claim the same term)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Personal data scan",
+      "detail": "no personal-data pattern found",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Missing values",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Main content from the template rule (not the fallback)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Page does not need JavaScript",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": false,
+      "check": "OCR text: numbers need human approval",
+      "detail": "text came from OCR; 8 fact row(s) held",
+      "outcome": null
+    },
+    {
+      "ran": true,
+      "check": "First version of a new critical page",
+      "detail": "no earlier version in the store: one-time human approval before publishing",
+      "outcome": "PASS WITH FLAG"
+    }
+  ],
+  "searchable": true,
+  "page_outcome": "QUARANTINE",
+  "page_reasons": [
+    {
+      "check": "Empty page (0 rows on a watched page)",
+      "detail": "empty_page: fee parser found 0 fee rows — keep the old version, alert",
+      "outcome": "QUARANTINE"
+    },
+    {
+      "check": "First version of a new critical page",
+      "detail": "no earlier version in the store: one-time human approval before publishing",
+      "outcome": "PASS WITH FLAG"
+    }
+  ],
+  "publish_gate": {
+    "needs_one_time_human_approval": true,
+    "first_version_of_new_critical_page": true
+  }
+}

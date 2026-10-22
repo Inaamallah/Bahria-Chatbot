@@ -1,0 +1,154 @@
+{
+  "results_file": "retrieval-results-2026-10-20_1255.json",
+  "run": {
+    "at": "2026-10-20T12:55:49",
+    "questions": 97,
+    "top": 8,
+    "ai_rewrite": true,
+    "rerank": false,
+    "only_approved": false,
+    "embedded_chunks": 13035,
+    "total_chunks": 13035
+  },
+  "judge": "gemini:gemini-2.5-flash-lite",
+  "pass_score": 0.5,
+  "at": "2026-10-20T17:43:18",
+  "overall": {
+    "questions": 5,
+    "contextual_recall": {
+      "scored": 5,
+      "mean": 0.6,
+      "passed": 3
+    },
+    "contextual_precision": {
+      "scored": 5,
+      "mean": 0.6661,
+      "passed": 4
+    }
+  },
+  "by_question_type": {
+    "factual": {
+      "questions": 3,
+      "contextual_recall": {
+        "scored": 3,
+        "mean": 1.0,
+        "passed": 3
+      },
+      "contextual_precision": {
+        "scored": 3,
+        "mean": 0.8333,
+        "passed": 3
+      }
+    },
+    "yes/no": {
+      "questions": 2,
+      "contextual_recall": {
+        "scored": 2,
+        "mean": 0.0,
+        "passed": 0
+      },
+      "contextual_precision": {
+        "scored": 2,
+        "mean": 0.4152,
+        "passed": 1
+      }
+    }
+  },
+  "per_question": [
+    {
+      "id": "q_001",
+      "question": "who heads physiology at the islamabad medical campus?",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 16097,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the expected output is fully supported by the retrieval context, specifically node 2 which confirms Prof. Dr. Ghulam Mustafa Lodhi's role as HOD Physiology at the Health Sciences Islamabad Campus.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.5,
+        "reason": "The score is 0.50 because the most relevant node, which directly answers the question by stating 'Prof. Dr. Ghulam Mustafa Lodhi; Designation: HOD Physiology' for the 'Health Sciences Islamabad Campus', is ranked second. However, the first node, which is irrelevant as it only provides general information about the Islamabad campus without mentioning department heads, is ranked higher. This indicates that while a relevant node is present, it is not ranked at the very top, preventing a higher score.",
+        "context_cut_to": null
+      },
+      "judge": "gemini:gemini-2.5-flash-lite"
+    },
+    {
+      "id": "q_002",
+      "question": "is the eye anatomy part of first year BDS module 3 at the karachi dental college?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 12434,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because the expected output mentions gross anatomical features of the eye and its neurovascular supply, but these specific details are not found in the retrieval context, even though 'Module III' and 'eye' are mentioned.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.8304,
+        "reason": "The score is 0.83 because the first four retrieval contexts are relevant. However, the fifth retrieval context, which is irrelevant, is ranked higher than the seventh retrieval context, which is relevant. The seventh retrieval context states that it is related to 'MODULE III' and 'ANATOMY' with a learning objective 'Identify the extra-ocular and facial muscles on a given model,' which is related to eye anatomy and is part of Module III for the first year. The fifth retrieval context discusses 'BDS Second year' and 'Module V', which are not relevant to the 'First year BDS module 3' mentioned in the input.",
+        "context_cut_to": null
+      },
+      "judge": "gemini:gemini-2.5-flash-lite"
+    },
+    {
+      "id": "q_003",
+      "question": "nums private sector mbbs open merit 2025-26, candidate 512570 got what aggregate",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 28571,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the entire expected output sentence, '75.6259242 (S.No 5459, Sanila Sajid)', is perfectly matched in the retrieval context, specifically within node 1.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the most relevant node, which contains the exact aggregate score for candidate ID 512570, is ranked first. All other nodes, which do not contain the requested information, are ranked lower.",
+        "context_cut_to": null
+      },
+      "judge": "gemini:gemini-2.5-flash-lite"
+    },
+    {
+      "id": "q_004",
+      "question": "2nd year mbbs karachi gut module - do we cover glycolysis and the krebs cycle?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 24753,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because the expected output discusses Module IV A (GIT & Carbohydrate Metabolism) and specific metabolic pathways like glycolysis, TCA cycle, gluconeogenesis, and the HMP shunt, none of which are present in the retrieval context. The provided context is about merit list data for Bahria University Medical & Dental College.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because none of the provided nodes are relevant to the input query about the MBBS gut module covering glycolysis and the Krebs cycle. All nodes are irrelevant, as indicated by their content describing merit lists and instructions rather than curriculum details. Therefore, no relevant nodes are ranked higher than irrelevant nodes.",
+        "context_cut_to": null
+      },
+      "judge": "gemini:gemini-2.5-flash-lite"
+    },
+    {
+      "id": "q_005",
+      "question": "what's in the chemical pathology course CPT 209 and how many credits",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 16178,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because all the information in the expected output, including the credit hours, course content, and practicals, is perfectly aligned with the details provided in node 1 of the retrieval context. Excellent coverage!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the most relevant node, which directly answers the query about the contents and credits for CPT 209, is ranked first. The subsequent nodes, which are irrelevant, are ranked lower.",
+        "context_cut_to": null
+      },
+      "judge": "gemini:gemini-2.5-flash-lite"
+    }
+  ]
+}

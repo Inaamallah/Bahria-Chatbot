@@ -1,0 +1,28 @@
+{
+  "parser": "programme_detail",
+  "fact_kinds": {
+    "eligibility_row": 1
+  },
+  "tables_parsed": [
+    "b5"
+  ],
+  "tables_skipped": [],
+  "page_flags": [],
+  "column_map": {},
+  "footnotes": {},
+  "notes": [],
+  "facts": [
+    {
+      "programme_label_raw": "BS Public Health (BSPH)",
+      "roadmap_id": 63,
+      "qualification": "Minimum 50% marks in HSSC or an IBCC equivalent qualification in Pre-Medical.",
+      "minimum_percent": 50.0,
+      "note": null,
+      "source_key": "url:/home/academicroadmapdetails?roadmapid=63",
+      "table_block": "b5",
+      "row_index": 0,
+      "flags": [],
+      "_kind": "eligibility_row"
+    }
+  ]
+}

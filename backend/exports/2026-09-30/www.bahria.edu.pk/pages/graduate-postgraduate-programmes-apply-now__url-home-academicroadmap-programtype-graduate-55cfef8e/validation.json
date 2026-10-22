@@ -1,0 +1,701 @@
+{
+  "rows": [
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 0,
+      "label": "MS in Biotechnology · HSK · Allied Health Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 1,
+      "label": "MPhil ANATOMY · HSK · Anatomy",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 2,
+      "label": "MPhil BIOCHEMISTRY · HSK · Biochemistry",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 3,
+      "label": "Doctorate of Physical Therapy · HSK · DPT",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 4,
+      "label": "MS-Medical Lab Sciences · HSK · Medical Lab Technology",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 5,
+      "label": "MPhil PHARMACOLOGY · HSK · Pharmacology",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 6,
+      "label": "MPhil PHYSIOLOGY · HSK · Physiology",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 7,
+      "label": "MS in Finance · E8 · Accounting & Finance",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 8,
+      "label": "MS in Islamic Banking & Finance · E8 · Accounting & Finance",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 9,
+      "label": "MS Computer Science · E8 · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 10,
+      "label": "MS Cyber Security · E8 · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 11,
+      "label": "MS Data Science · E8 · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 12,
+      "label": "MS Information Security · E8 · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 13,
+      "label": "MS Mathematics · E8 · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 14,
+      "label": "MS Telecom & Networking · E8 · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 15,
+      "label": "MS Economics · E8 · Economics",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 16,
+      "label": "M Phil Management Sciences · E8 · HR & Management",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 17,
+      "label": "MBA (for Business graduates) · E8 · HR & Management",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 18,
+      "label": "MBA (for Non-Business graduates) · E8 · HR & Management",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 19,
+      "label": "MS Management Sciences · E8 · HR & Management",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 20,
+      "label": "M.Phil International Relations · E8 · Humanities & Social Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 21,
+      "label": "Masters in Government and Public Policy · E8 · Humanities & Social Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 22,
+      "label": "MS (Applied Anthropology) · E8 · Humanities & Social Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 23,
+      "label": "MS English Linguistics · E8 · Humanities & Social Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 24,
+      "label": "M.Phil Islamic Studies · E8 · Islamic Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 25,
+      "label": "LLM · E8 · Law",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 26,
+      "label": "LLM (Environmental Law) · E8 · Law",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 27,
+      "label": "LLM (International and Maritime Laws) · E8 · Law",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 28,
+      "label": "Maritime, Ports and Shipping Management · E8 · Management Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 29,
+      "label": "MS Maritime Trade and Logistics · E8 · Management Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 30,
+      "label": "MS Business Analytics (Weekend) · E8 · Marketing & Business",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 31,
+      "label": "MS Marketing & Sales (Weekend) · E8 · Marketing & Business",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 32,
+      "label": "MS Media Studies · E8 · Media Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 33,
+      "label": "MS Project Management (Weekend) · E8 · Project Management & Supply Chain Management",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 34,
+      "label": "MS Supply Chain Management (Weekend) · E8 · Project Management & Supply Chain Management",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 35,
+      "label": "Master of Science in Industrial & Organizational Psychology · E8 · Psychology",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 36,
+      "label": "MS (Clinical Psychology) · E8 · Psychology",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 37,
+      "label": "MS Engineering Management · E8 · Software Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 38,
+      "label": "MS Computer Engineering · H11 · Computer Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 39,
+      "label": "MS Artificial Intelligence · H11 · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 40,
+      "label": "Masters of Science in Environmental Policy and Management (EPM) · H11 · Earth & Environmental Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 41,
+      "label": "MS Environmental Science · H11 · Earth & Environmental Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 42,
+      "label": "MS Geology · H11 · Earth & Environmental Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 43,
+      "label": "MS Geophysics · H11 · Earth & Environmental Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 44,
+      "label": "MS Electrical Engineering · H11 · Electrical Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 45,
+      "label": "MS (Clinical Psychology) · H11 · Psychology",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 46,
+      "label": "MS Software Engineering · H11 · Software Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 47,
+      "label": "MBA · KHI · Business Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 48,
+      "label": "MBA · KHI · Business Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 49,
+      "label": "MBA ( Pharmaceutical and Health Management) · KHI · Business Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 50,
+      "label": "MS ( Finance) (Weekend) · KHI · Business Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 51,
+      "label": "MS Project Management (Weekend) · KHI · Business Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 52,
+      "label": "MS Cyber Security · KHI · Computer Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 53,
+      "label": "MS Artificial Intelligence · KHI · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 54,
+      "label": "MS Environmental Science · KHI · Earth & Environmental Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 55,
+      "label": "MS Geophysics · KHI · Earth & Environmental Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 56,
+      "label": "MS Electrical Engineering · KHI · Electrical Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 57,
+      "label": "M.Phil International Relations · KHI · Humanities & Social Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 58,
+      "label": "MS English Linguistics · KHI · Humanities & Social Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 59,
+      "label": "M.Phil Islamic Studies · KHI · Islamic Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 60,
+      "label": "M Phil Management Sciences · KHI · Management Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 61,
+      "label": "MS ( HRM and Organizational Psychology) · KHI · Management Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 62,
+      "label": "MS ( HRM and Organizational Psychology) · KHI · Management Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 63,
+      "label": "MS Management Sciences · KHI · Management Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 64,
+      "label": "MS Maritime Ports and Shipping Management · KHI · Maritime Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 65,
+      "label": "MS Maritime Trade and Logistics · KHI · Maritime Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 66,
+      "label": "MS Media Studies · KHI · Media Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 67,
+      "label": "MS Software Engineering · KHI · Software Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 68,
+      "label": "Advanced Diploma in Infant, Child and Adolescent Mental Health · IPP · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 69,
+      "label": "M.Phil (Professional Psychology, Educational Psychology, Organizational Psychology ) Evening Program · IPP · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 70,
+      "label": "MS (Clinical Psychology) Evening Program · IPP · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 71,
+      "label": "MS Artificial Intelligence · LHR · Department of Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 72,
+      "label": "MBA · LHR · Department of Management Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 73,
+      "label": "MBA · LHR · Department of Management Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 74,
+      "label": "MS Project Management (Weekend) · LHR · Department of Management Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 75,
+      "label": "Advanced Diploma in Infant, Child and Adolescent Mental Health · LHR · Department of Professional Psychology",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 76,
+      "label": "MS (Clinical Psychology) · LHR · Department of Professional Psychology",
+      "outcome": "PASS",
+      "reasons": []
+    }
+  ],
+  "checks": [
+    {
+      "ran": false,
+      "check": "Maths adds up (tuition = rate x credit hours; total = tuition + misc)",
+      "detail": "all fee rows add up",
+      "outcome": null
+    },
+    {
+      "ran": false,
+      "check": "Sensible range (per-credit-hour fee 1,000–50,000)",
+      "detail": "",
+      "outcome": null
+    },
+    {
+      "ran": false,
+      "check": "Big jump (> 30% since last version)",
+      "detail": "no previous version to compare",
+      "outcome": null
+    },
+    {
+      "ran": true,
+      "check": "Empty page (0 rows on a watched page)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Layout changed (expected columns missing / columns differ from last version)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": false,
+      "check": "Duplicate term (two pages claim the same term)",
+      "detail": "",
+      "outcome": null
+    },
+    {
+      "ran": true,
+      "check": "Personal data scan",
+      "detail": "no personal-data pattern found",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Missing values",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Main content from the template rule (not the fallback)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Page does not need JavaScript",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": false,
+      "check": "OCR text: numbers need human approval",
+      "detail": "text came from OCR; 77 fact row(s) held",
+      "outcome": null
+    },
+    {
+      "ran": false,
+      "check": "First version of a new critical page",
+      "detail": "earlier version exists",
+      "outcome": null
+    }
+  ],
+  "searchable": true,
+  "page_outcome": "PASS",
+  "page_reasons": [],
+  "publish_gate": {
+    "needs_one_time_human_approval": false,
+    "first_version_of_new_critical_page": false
+  }
+}

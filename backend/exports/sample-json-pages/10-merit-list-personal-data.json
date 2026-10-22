@@ -1,0 +1,22 @@
+{
+  "note": "Personal data (e.g. a list of names): only the title, the link and the fingerprint are kept. The raw file was not stored.",
+  "title": "Bahria University Merit List Admissions Fall 2026",
+  "blocks": [],
+  "doc_id": "page:8854@v1",
+  "source": {
+    "url": "https://www.bahria.edu.pk/page/RedirectToPageTemplate?pageContentId=8854&websiteId=1",
+    "final_url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=8854&websiteId=1",
+    "fetched_at": "2026-09-29T12:27:21+05:00",
+    "content_type": "text/html",
+    "canonical_key": "page:8854"
+  },
+  "language": "en",
+  "extraction": {
+    "method": "template:bu_standard",
+    "content_hash": "sha256:f1ee9e350f6ad5af7b63014ecb68e3d2826b868d3e0c6c00913aa1f6dc70b72e"
+  },
+  "pii_blocked": true,
+  "pii_reasons": [
+    "page type is merit_list / name list"
+  ]
+}

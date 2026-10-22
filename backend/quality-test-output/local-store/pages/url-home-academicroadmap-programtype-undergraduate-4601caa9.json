@@ -1,0 +1,229 @@
+[
+  {
+    "canonical_key": "url:/home/academicroadmap?programtype=UnderGraduate",
+    "content_hash": "sha256:b401cd20dae08ce2a3b3fbc3b0331b5d1e9de198f1a9695cb4af125dbd95311a",
+    "run_id": "20260929-122407",
+    "page_type": "programme_catalogue",
+    "terms": [],
+    "fetched_at": "2026-09-28T16:52:26+05:00",
+    "raw_location": "local://raw/url-home-academicroadmap-programtype-undergraduate-4601caa9/7bf10312eafea32f.html",
+    "table_headers": {
+      "b5": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b9": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b11": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b13": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b15": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b17": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b19": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b21": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b25": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b27": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b29": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b31": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b33": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b35": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b37": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b39": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b41": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b43": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b45": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b47": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b51": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b53": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b55": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b57": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b59": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b61": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b65": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b67": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b69": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b71": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b73": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b75": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b77": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b79": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b81": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b83": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b85": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b89": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b93": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b95": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "b97": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ]
+    },
+    "fee_index": {},
+    "stability": {
+      "tested": true,
+      "stable": true,
+      "fp1": "sha256:b401cd20dae08ce2a3b3fbc3b0331b5d1e9de198f1a9695cb4af125dbd95311a",
+      "fp2": "sha256:b401cd20dae08ce2a3b3fbc3b0331b5d1e9de198f1a9695cb4af125dbd95311a"
+    },
+    "aliases": [
+      "https://www.bahria.edu.pk/Home/AcademicRoadmap?programType=UnderGraduate"
+    ],
+    "version": 1
+  }
+]

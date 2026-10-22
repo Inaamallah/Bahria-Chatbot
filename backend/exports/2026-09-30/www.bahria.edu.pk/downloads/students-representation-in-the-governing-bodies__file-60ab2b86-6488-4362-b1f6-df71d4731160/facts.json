@@ -1,0 +1,72 @@
+{
+  "parser_note": null,
+  "notes": [],
+  "parser": "contacts",
+  "footnotes": {},
+  "column_map": {
+    "b326": {
+      "phone": "16: CQI and cyclical external quality\nassurance\nThe institution is required to have robust\ncontinuous quality improvement (CQI)\nmechanism to institutionalise a strong\nquality culture. Institutions should undergo\nexternal quality assurance in line with the\nPakistan Precepts on a cyclical basis. In\norder to have a successful external review,\nthe institution should strengthen the internal\nquality assurance processes and prepare\nitself for external review.",
+      "office": "1: Programme mission, objectives and\noutcomes\nThe department must assess its overall\nperformance periodically using quantifiable\nmeasures."
+    }
+  },
+  "fact_kinds": {
+    "contact_row": 0
+  },
+  "page_flags": [
+    "empty_page: contacts parser found 0 rows"
+  ],
+  "tables_parsed": [
+    "b326"
+  ],
+  "tables_skipped": [
+    {
+      "block": "b15",
+      "reason": "not an office directory table:  | a. Rector President"
+    },
+    {
+      "block": "b141",
+      "reason": "not an office directory table:  |  |  |  | "
+    },
+    {
+      "block": "b145",
+      "reason": "not an office directory table: Term | Key terms used and their definitions"
+    },
+    {
+      "block": "b308",
+      "reason": "not an office directory table: RIPE Standards | PREE Standards Note: Some Standards may appear more than once."
+    },
+    {
+      "block": "b310",
+      "reason": "not an office directory table:  | The institution’s computing infrastructure and"
+    },
+    {
+      "block": "b312",
+      "reason": "not an office directory table:  | between students, faculty and teaching"
+    },
+    {
+      "block": "b314",
+      "reason": "not an office directory table: 8: Academic programmes and curricula In order to secure academic standards, and to safeguard students’ interest, degree- awarding institutions should ensure tha"
+    },
+    {
+      "block": "b316",
+      "reason": "not an office directory table: 10: Student support services The institution demonstrates adequate and efficient student support services that enable students to achieve their educational goal"
+    },
+    {
+      "block": "b318",
+      "reason": "not an office directory table: 12: Research, innovation, entrepreneurship and industrial linkage The institution ensures promotion of a culture of research, innovation, entrepreneurship and i"
+    },
+    {
+      "block": "b320",
+      "reason": "not an office directory table:  | 5: Teaching faculty/staff There must be enough full-time teaching staff who are committed to the programme to provide adequate coverage of the programme area"
+    },
+    {
+      "block": "b322",
+      "reason": "not an office directory table:  | evaluated to ensure that they are meeting their objectives. The process that ensures that graduates have completed the requirements of the programme must be "
+    },
+    {
+      "block": "b324",
+      "reason": "not an office directory table: 13: Fairness and integrity | 6: Institutional policies and process control"
+    }
+  ],
+  "facts": {}
+}

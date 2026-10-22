@@ -1,0 +1,130 @@
+BU-InfoBot crawl · 2026-10-12 18:18 PKT · tools {'tesseract': 'C:\\Program Files\\Tesseract-OCR\\tesseract.EXE', 'ocrmypdf': 'C:\\Users\\staff\\Documents\\BUKC Chatbot\\backend\\.venv\\Scripts\\ocrmypdf.EXE', 'ghostscript': 'missing'}
+resuming run 1: 2126 URLs queued (0 put back from 'in progress'), 198 pages already done
+log file: C:\Users\staff\Documents\BUKC Chatbot\backend\logs\crawl-2026-10-12_1.log
+run 1 (full-sweep) max pages 20000
+int.bahria.edu.pk: robots.txt none; sitemap none
+www.bahria.edu.pk: robots.txt none; sitemap none
+ALERT [warning] unknown_layout: Unknown layout (no template rule): div.homepage | div.container-fluid | div.content_container — first seen on page:3381
+[18:22:59] done 225/20000 · queue 2101 · new 203 changed 0 unchanged 0 failed 7 skipped 0 alias 1 dup 14 · images 5 data-urls 0 rendered 26 · requests 428 (0.0% failed) · 406.9 MB
+ALERT [warning] unknown_layout: Unknown layout (no template rule): div.row | div.row — first seen on url:/meritlist/search
+[18:24:30] done 250/20000 · queue 2097 · new 228 changed 0 unchanged 0 failed 7 skipped 0 alias 1 dup 14 · images 6 data-urls 0 rendered 36 · requests 520 (0.0% failed) · 409.4 MB
+[18:24:59] done 275/20000 · queue 2153 · new 251 changed 0 unchanged 0 failed 7 skipped 0 alias 2 dup 15 · images 6 data-urls 0 rendered 38 · requests 549 (0.0% failed) · 410.5 MB
+[18:25:24] done 300/20000 · queue 2128 · new 275 changed 0 unchanged 0 failed 7 skipped 0 alias 2 dup 16 · images 6 data-urls 0 rendered 38 · requests 574 (0.0% failed) · 411.8 MB
+[18:25:49] done 325/20000 · queue 2103 · new 286 changed 0 unchanged 0 failed 7 skipped 0 alias 2 dup 30 · images 6 data-urls 0 rendered 38 · requests 599 (0.0% failed) · 413.1 MB
+[18:26:14] done 350/20000 · queue 2078 · new 297 changed 0 unchanged 0 failed 7 skipped 0 alias 2 dup 44 · images 6 data-urls 0 rendered 38 · requests 624 (0.0% failed) · 414.1 MB
+[18:26:39] done 375/20000 · queue 2053 · new 322 changed 0 unchanged 0 failed 7 skipped 0 alias 2 dup 44 · images 6 data-urls 0 rendered 38 · requests 649 (0.0% failed) · 414.7 MB
+[18:27:04] done 400/20000 · queue 2028 · new 336 changed 0 unchanged 0 failed 7 skipped 0 alias 2 dup 55 · images 6 data-urls 0 rendered 38 · requests 674 (0.0% failed) · 415.5 MB
+[18:27:29] done 425/20000 · queue 2031 · new 354 changed 0 unchanged 0 failed 7 skipped 0 alias 2 dup 62 · images 6 data-urls 0 rendered 38 · requests 699 (0.0% failed) · 416.1 MB
+[18:27:54] done 450/20000 · queue 2006 · new 363 changed 0 unchanged 0 failed 7 skipped 0 alias 2 dup 78 · images 6 data-urls 0 rendered 38 · requests 724 (0.0% failed) · 416.8 MB
+[18:28:19] done 475/20000 · queue 1981 · new 367 changed 0 unchanged 0 failed 7 skipped 0 alias 2 dup 99 · images 6 data-urls 0 rendered 38 · requests 749 (0.0% failed) · 418.1 MB
+[18:28:44] done 500/20000 · queue 1956 · new 367 changed 0 unchanged 0 failed 7 skipped 0 alias 2 dup 124 · images 6 data-urls 0 rendered 38 · requests 774 (0.0% failed) · 419.2 MB
+[18:29:09] done 525/20000 · queue 1931 · new 370 changed 0 unchanged 0 failed 7 skipped 0 alias 2 dup 146 · images 6 data-urls 0 rendered 38 · requests 799 (0.0% failed) · 420.6 MB
+[18:29:34] done 550/20000 · queue 1906 · new 373 changed 0 unchanged 0 failed 7 skipped 0 alias 2 dup 168 · images 6 data-urls 0 rendered 38 · requests 824 (0.0% failed) · 421.5 MB
+[18:29:59] done 575/20000 · queue 1881 · new 379 changed 0 unchanged 0 failed 7 skipped 0 alias 2 dup 187 · images 6 data-urls 0 rendered 38 · requests 849 (0.0% failed) · 422.1 MB
+[18:30:24] done 600/20000 · queue 1856 · new 380 changed 0 unchanged 0 failed 7 skipped 0 alias 2 dup 211 · images 6 data-urls 0 rendered 38 · requests 874 (0.0% failed) · 422.8 MB
+[18:30:49] done 625/20000 · queue 1831 · new 381 changed 0 unchanged 0 failed 7 skipped 0 alias 2 dup 235 · images 6 data-urls 0 rendered 38 · requests 899 (0.0% failed) · 423.4 MB
+[18:31:14] done 650/20000 · queue 1806 · new 386 changed 0 unchanged 0 failed 7 skipped 0 alias 2 dup 255 · images 6 data-urls 0 rendered 38 · requests 924 (0.0% failed) · 424.0 MB
+ALERT [warning] unknown_layout: Unknown layout (no template rule): div.contentpage | div.container-fluid | div.content_container — first seen on page:5337
+[18:32:54] done 675/20000 · queue 1837 · new 409 changed 0 unchanged 0 failed 9 skipped 0 alias 2 dup 255 · images 6 data-urls 0 rendered 49 · requests 1024 (0.0% failed) · 427.0 MB
+[18:36:05] done 700/20000 · queue 1840 · new 427 changed 0 unchanged 0 failed 10 skipped 0 alias 4 dup 259 · images 6 data-urls 0 rendered 71 · requests 1215 (0.0% failed) · 441.3 MB
+[18:38:52] done 725/20000 · queue 1835 · new 447 changed 0 unchanged 0 failed 12 skipped 0 alias 7 dup 259 · images 6 data-urls 0 rendered 91 · requests 1382 (0.0% failed) · 444.3 MB
+[18:43:34] done 750/20000 · queue 1811 · new 472 changed 0 unchanged 0 failed 12 skipped 0 alias 7 dup 259 · images 6 data-urls 0 rendered 116 · requests 1576 (0.0% failed) · 465.6 MB
+[18:50:02] done 775/20000 · queue 1786 · new 495 changed 0 unchanged 0 failed 12 skipped 0 alias 7 dup 261 · images 6 data-urls 0 rendered 141 · requests 1770 (0.0% failed) · 490.2 MB
+[18:56:05] done 800/20000 · queue 1801 · new 513 changed 0 unchanged 0 failed 16 skipped 0 alias 7 dup 264 · images 6 data-urls 0 rendered 162 · requests 1952 (0.0% failed) · 501.4 MB
+[19:01:24] done 825/20000 · queue 1826 · new 530 changed 0 unchanged 0 failed 19 skipped 0 alias 10 dup 266 · images 6 data-urls 0 rendered 179 · requests 2097 (0.0% failed) · 509.3 MB
+[19:06:39] done 850/20000 · queue 1845 · new 540 changed 0 unchanged 0 failed 25 skipped 0 alias 10 dup 275 · images 6 data-urls 0 rendered 198 · requests 2254 (0.0% failed) · 515.6 MB
+[19:13:20] done 875/20000 · queue 1820 · new 557 changed 0 unchanged 0 failed 25 skipped 0 alias 10 dup 283 · images 6 data-urls 0 rendered 223 · requests 2455 (0.0% failed) · 535.9 MB
+[19:17:35] done 900/20000 · queue 1807 · new 568 changed 0 unchanged 0 failed 32 skipped 0 alias 13 dup 287 · images 6 data-urls 0 rendered 238 · requests 2583 (0.0% failed) · 544.3 MB
+[19:23:14] done 925/20000 · queue 1792 · new 580 changed 0 unchanged 0 failed 36 skipped 0 alias 13 dup 296 · images 6 data-urls 0 rendered 259 · requests 2752 (0.0% failed) · 548.6 MB
+[19:28:04] done 950/20000 · queue 1778 · new 590 changed 0 unchanged 0 failed 41 skipped 0 alias 16 dup 303 · images 6 data-urls 0 rendered 276 · requests 2897 (0.0% failed) · 551.3 MB
+[19:33:26] done 975/20000 · queue 1768 · new 604 changed 0 unchanged 0 failed 43 skipped 0 alias 19 dup 309 · images 6 data-urls 0 rendered 296 · requests 3058 (0.0% failed) · 554.1 MB
+[19:39:58] done 1000/20000 · queue 1762 · new 627 changed 0 unchanged 0 failed 43 skipped 0 alias 19 dup 311 · images 6 data-urls 0 rendered 321 · requests 3254 (0.0% failed) · 569.5 MB
+[19:46:22] done 1025/20000 · queue 1737 · new 649 changed 0 unchanged 0 failed 44 skipped 0 alias 19 dup 313 · images 6 data-urls 0 rendered 345 · requests 3446 (0.0% failed) · 582.5 MB
+[19:52:51] done 1050/20000 · queue 1712 · new 670 changed 0 unchanged 0 failed 45 skipped 0 alias 19 dup 316 · images 6 data-urls 0 rendered 369 · requests 3641 (0.0% failed) · 598.4 MB
+[19:59:50] done 1075/20000 · queue 1688 · new 693 changed 0 unchanged 0 failed 45 skipped 0 alias 19 dup 318 · images 6 data-urls 0 rendered 394 · requests 3850 (0.0% failed) · 623.9 MB
+[20:04:40] done 1100/20000 · queue 1753 · new 707 changed 0 unchanged 0 failed 47 skipped 0 alias 22 dup 324 · images 6 data-urls 0 rendered 414 · requests 3995 (0.0% failed) · 630.1 MB
+[20:11:36] done 1125/20000 · queue 1729 · new 732 changed 0 unchanged 0 failed 47 skipped 0 alias 22 dup 324 · images 6 data-urls 0 rendered 439 · requests 4203 (0.0% failed) · 646.6 MB
+[20:18:24] done 1150/20000 · queue 1704 · new 754 changed 0 unchanged 0 failed 47 skipped 0 alias 22 dup 327 · images 6 data-urls 0 rendered 464 · requests 4407 (0.0% failed) · 669.0 MB
+[20:24:44] done 1175/20000 · queue 1714 · new 772 changed 0 unchanged 0 failed 47 skipped 0 alias 22 dup 334 · images 6 data-urls 0 rendered 489 · requests 4597 (0.0% failed) · 693.9 MB
+ALERT [warning] unknown_layout: Unknown layout (no template rule): div.homepage | div.content_container — first seen on url:/home/oric
+[20:28:46] done 1200/20000 · queue 1725 · new 788 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 504 · requests 4718 (0.0% failed) · 702.5 MB
+[20:30:11] done 1225/20000 · queue 1700 · new 813 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 4749 (0.0% failed) · 706.5 MB
+[20:31:22] done 1250/20000 · queue 1675 · new 838 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 4774 (0.0% failed) · 713.8 MB
+[20:32:35] done 1275/20000 · queue 1650 · new 863 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 4799 (0.0% failed) · 720.5 MB
+[20:33:49] done 1300/20000 · queue 1625 · new 888 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 4824 (0.0% failed) · 736.2 MB
+[20:35:02] done 1325/20000 · queue 1600 · new 913 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 4849 (0.0% failed) · 744.1 MB
+[20:36:14] done 1350/20000 · queue 1575 · new 938 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 4874 (0.0% failed) · 752.3 MB
+[20:37:27] done 1375/20000 · queue 1550 · new 963 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 4899 (0.0% failed) · 762.1 MB
+[20:38:41] done 1400/20000 · queue 1525 · new 988 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 4924 (0.0% failed) · 766.1 MB
+[20:39:51] done 1425/20000 · queue 1500 · new 1013 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 4949 (0.0% failed) · 769.0 MB
+[20:41:03] done 1450/20000 · queue 1475 · new 1038 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 4974 (0.0% failed) · 772.0 MB
+[20:42:14] done 1475/20000 · queue 1450 · new 1063 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 4999 (0.0% failed) · 776.1 MB
+[20:43:26] done 1500/20000 · queue 1425 · new 1088 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5024 (0.0% failed) · 780.1 MB
+[20:44:38] done 1525/20000 · queue 1400 · new 1113 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5049 (0.0% failed) · 783.5 MB
+[20:45:52] done 1550/20000 · queue 1375 · new 1138 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5074 (0.0% failed) · 794.4 MB
+[20:47:03] done 1575/20000 · queue 1350 · new 1163 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5099 (0.0% failed) · 798.6 MB
+[20:48:14] done 1600/20000 · queue 1325 · new 1188 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5124 (0.0% failed) · 801.3 MB
+[20:49:26] done 1625/20000 · queue 1300 · new 1213 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5149 (0.0% failed) · 808.7 MB
+[20:50:39] done 1650/20000 · queue 1275 · new 1238 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5174 (0.0% failed) · 812.7 MB
+[20:51:50] done 1675/20000 · queue 1250 · new 1263 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5199 (0.0% failed) · 817.7 MB
+[20:53:02] done 1700/20000 · queue 1225 · new 1288 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5224 (0.0% failed) · 822.2 MB
+[20:54:12] done 1725/20000 · queue 1200 · new 1313 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5249 (0.0% failed) · 825.7 MB
+[20:55:24] done 1750/20000 · queue 1175 · new 1338 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5274 (0.0% failed) · 828.4 MB
+[20:56:36] done 1775/20000 · queue 1150 · new 1363 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5299 (0.0% failed) · 832.6 MB
+[20:57:48] done 1800/20000 · queue 1125 · new 1388 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5324 (0.0% failed) · 840.4 MB
+[20:58:59] done 1825/20000 · queue 1100 · new 1413 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5349 (0.0% failed) · 846.3 MB
+[21:00:10] done 1850/20000 · queue 1075 · new 1438 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5374 (0.0% failed) · 851.6 MB
+[21:01:24] done 1875/20000 · queue 1050 · new 1463 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5399 (0.0% failed) · 864.2 MB
+[21:02:36] done 1900/20000 · queue 1025 · new 1488 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5424 (0.0% failed) · 871.4 MB
+[21:03:46] done 1925/20000 · queue 1000 · new 1513 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5449 (0.0% failed) · 875.8 MB
+[21:05:01] done 1950/20000 · queue 975 · new 1538 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5474 (0.0% failed) · 892.7 MB
+[21:06:11] done 1975/20000 · queue 950 · new 1563 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5499 (0.0% failed) · 896.7 MB
+[21:07:24] done 2000/20000 · queue 925 · new 1588 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5524 (0.0% failed) · 906.1 MB
+[21:08:38] done 2025/20000 · queue 900 · new 1613 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5549 (0.0% failed) · 919.4 MB
+[21:09:53] done 2050/20000 · queue 875 · new 1638 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5574 (0.0% failed) · 939.9 MB
+[21:11:04] done 2075/20000 · queue 850 · new 1663 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5599 (0.0% failed) · 944.6 MB
+[21:12:23] done 2100/20000 · queue 825 · new 1688 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5624 (0.0% failed) · 971.7 MB
+[21:13:40] done 2125/20000 · queue 800 · new 1713 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5649 (0.0% failed) · 977.1 MB
+[21:14:53] done 2150/20000 · queue 775 · new 1738 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5674 (0.0% failed) · 979.7 MB
+[21:16:07] done 2175/20000 · queue 750 · new 1763 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5699 (0.0% failed) · 1007.0 MB
+[21:17:18] done 2200/20000 · queue 725 · new 1788 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5724 (0.0% failed) · 1010.3 MB
+[21:18:29] done 2225/20000 · queue 700 · new 1813 changed 0 unchanged 0 failed 49 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 506 · requests 5749 (0.0% failed) · 1014.7 MB
+[21:21:05] done 2250/20000 · queue 677 · new 1836 changed 0 unchanged 0 failed 51 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 513 · requests 5821 (0.0% failed) · 1038.8 MB
+[21:27:33] done 2275/20000 · queue 652 · new 1861 changed 0 unchanged 0 failed 51 skipped 1 alias 27 dup 335 · images 6 data-urls 0 rendered 538 · requests 6015 (0.0% failed) · 1041.0 MB
+[21:34:00] done 2300/20000 · queue 627 · new 1884 changed 0 unchanged 0 failed 51 skipped 1 alias 28 dup 336 · images 7 data-urls 0 rendered 562 · requests 6208 (0.0% failed) · 1044.2 MB
+[21:36:34] done 2325/20000 · queue 619 · new 1900 changed 0 unchanged 0 failed 52 skipped 2 alias 30 dup 341 · images 8 data-urls 0 rendered 582 · requests 6361 (0.1% failed) · 1057.0 MB
+!! error on https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=8951&WebsiteID=9: IndexError: list index out of range
+ALERT [warning] page_processing_error: IndexError: list index out of range
+[21:41:08] done 2350/20000 · queue 594 · new 1914 changed 0 unchanged 0 failed 54 skipped 2 alias 30 dup 350 · images 8 data-urls 0 rendered 599 · requests 6500 (0.1% failed) · 1077.3 MB
+ALERT [warning] unknown_layout: Unknown layout (no template rule): form#form1 — first seen on int:url:/isa.aspx
+[21:46:46] done 2375/20000 · queue 569 · new 1938 changed 0 unchanged 0 failed 54 skipped 2 alias 30 dup 351 · images 8 data-urls 0 rendered 624 · requests 6669 (0.1% failed) · 1081.8 MB
+[21:52:28] done 2400/20000 · queue 544 · new 1963 changed 0 unchanged 0 failed 54 skipped 2 alias 30 dup 351 · images 8 data-urls 0 rendered 649 · requests 6840 (0.1% failed) · 1087.8 MB
+[21:57:25] done 2425/20000 · queue 519 · new 1988 changed 0 unchanged 0 failed 54 skipped 2 alias 30 dup 351 · images 8 data-urls 0 rendered 674 · requests 7017 (0.1% failed) · 1090.7 MB
+[21:58:21] done 2450/20000 · queue 524 · new 2011 changed 0 unchanged 0 failed 54 skipped 2 alias 30 dup 353 · images 8 data-urls 0 rendered 680 · requests 7074 (0.1% failed) · 1091.8 MB
+[21:58:52] done 2475/20000 · queue 499 · new 2026 changed 0 unchanged 0 failed 58 skipped 2 alias 30 dup 359 · images 8 data-urls 0 rendered 680 · requests 7100 (0.1% failed) · 1097.6 MB
+[22:01:24] done 2500/20000 · queue 474 · new 2040 changed 0 unchanged 0 failed 60 skipped 4 alias 30 dup 366 · images 8 data-urls 0 rendered 680 · requests 7131 (0.2% failed) · 1129.9 MB
+[22:03:01] done 2525/20000 · queue 449 · new 2060 changed 0 unchanged 0 failed 60 skipped 4 alias 30 dup 371 · images 8 data-urls 0 rendered 690 · requests 7214 (0.2% failed) · 1138.0 MB
+[22:05:53] done 2550/20000 · queue 443 · new 2085 changed 0 unchanged 0 failed 60 skipped 4 alias 30 dup 371 · images 8 data-urls 0 rendered 714 · requests 7386 (0.2% failed) · 1145.4 MB
+[22:12:35] done 2575/20000 · queue 418 · new 2105 changed 0 unchanged 0 failed 60 skipped 4 alias 31 dup 375 · images 8 data-urls 0 rendered 729 · requests 7505 (0.2% failed) · 1173.6 MB
+[22:15:22] done 2600/20000 · queue 393 · new 2130 changed 0 unchanged 0 failed 60 skipped 4 alias 31 dup 375 · images 8 data-urls 0 rendered 753 · requests 7672 (0.2% failed) · 1177.2 MB
+[22:18:28] done 2625/20000 · queue 369 · new 2153 changed 0 unchanged 0 failed 60 skipped 4 alias 31 dup 377 · images 8 data-urls 0 rendered 778 · requests 7847 (0.2% failed) · 1184.7 MB
+[22:24:24] done 2650/20000 · queue 347 · new 2175 changed 0 unchanged 0 failed 60 skipped 4 alias 31 dup 380 · images 8 data-urls 0 rendered 803 · requests 8025 (0.1% failed) · 1193.2 MB
+[22:26:36] done 2675/20000 · queue 323 · new 2199 changed 0 unchanged 0 failed 60 skipped 4 alias 31 dup 381 · images 8 data-urls 0 rendered 807 · requests 8068 (0.1% failed) · 1224.9 MB
+[22:29:51] done 2700/20000 · queue 301 · new 2214 changed 0 unchanged 0 failed 60 skipped 4 alias 31 dup 391 · images 8 data-urls 0 rendered 818 · requests 8166 (0.1% failed) · 1235.7 MB
+[22:34:50] done 2725/20000 · queue 312 · new 2237 changed 0 unchanged 0 failed 60 skipped 4 alias 31 dup 393 · images 8 data-urls 0 rendered 839 · requests 8315 (0.1% failed) · 1257.6 MB
+[22:39:31] done 2750/20000 · queue 291 · new 2257 changed 0 unchanged 0 failed 60 skipped 4 alias 32 dup 397 · images 8 data-urls 0 rendered 859 · requests 8456 (0.1% failed) · 1266.1 MB
+[22:42:35] done 2775/20000 · queue 266 · new 2281 changed 0 unchanged 0 failed 60 skipped 4 alias 32 dup 398 · images 8 data-urls 0 rendered 869 · requests 8548 (0.1% failed) · 1302.2 MB
+[22:44:50] done 2800/20000 · queue 251 · new 2305 changed 0 unchanged 0 failed 60 skipped 5 alias 32 dup 398 · images 8 data-urls 0 rendered 877 · requests 8615 (0.1% failed) · 1333.7 MB
+[22:48:01] done 2825/20000 · queue 226 · new 2329 changed 0 unchanged 0 failed 61 skipped 5 alias 32 dup 398 · images 8 data-urls 0 rendered 877 · requests 8640 (0.1% failed) · 1372.9 MB
+[22:53:17] done 2850/20000 · queue 201 · new 2353 changed 0 unchanged 0 failed 61 skipped 5 alias 32 dup 399 · images 8 data-urls 0 rendered 877 · requests 8666 (0.1% failed) · 1413.5 MB
+[22:58:39] done 2875/20000 · queue 180 · new 2378 changed 0 unchanged 0 failed 61 skipped 5 alias 32 dup 399 · images 8 data-urls 0 rendered 897 · requests 8818 (0.1% failed) · 1427.6 MB
+[23:03:35] done 2900/20000 · queue 157 · new 2400 changed 0 unchanged 0 failed 62 skipped 5 alias 34 dup 399 · images 8 data-urls 0 rendered 919 · requests 8966 (0.1% failed) · 1445.2 MB
+[23:08:41] done 2925/20000 · queue 135 · new 2419 changed 0 unchanged 0 failed 66 skipped 5 alias 34 dup 401 · images 8 data-urls 0 rendered 938 · requests 9119 (0.1% failed) · 1447.7 MB
+[23:13:05] done 2950/20000 · queue 114 · new 2440 changed 0 unchanged 0 failed 70 skipped 5 alias 34 dup 401 · images 8 data-urls 0 rendered 955 · requests 9251 (0.1% failed) · 1453.6 MB
+[23:13:46] done 2975/20000 · queue 89 · new 2465 changed 0 unchanged 0 failed 70 skipped 5 alias 34 dup 401 · images 8 data-urls 0 rendered 956 · requests 9277 (0.1% failed) · 1454.1 MB
+[23:16:36] done 3000/20000 · queue 67 · new 2490 changed 0 unchanged 0 failed 70 skipped 5 alias 34 dup 401 · images 8 data-urls 0 rendered 979 · requests 9442 (0.1% failed) · 1466.6 MB
+[23:22:21] done 3025/20000 · queue 43 · new 2514 changed 0 unchanged 0 failed 71 skipped 5 alias 34 dup 401 · images 8 data-urls 0 rendered 1003 · requests 9616 (0.2% failed) · 1471.9 MB
+[23:27:19] done 3050/20000 · queue 18 · new 2539 changed 0 unchanged 0 failed 71 skipped 5 alias 34 dup 401 · images 8 data-urls 0 rendered 1022 · requests 9762 (0.2% failed) · 1480.2 MB
+page status after a complete sweep: removed 0, orphan 0, active_again 0
+run 1 completed · [23:29:09] done 3071/20000 · queue 0 · new 2547 changed 0 unchanged 0 failed 82 skipped 5 alias 34 dup 403 · images 8 data-urls 0 rendered 1029 · requests 9815 (0.2% failed) · 1485.2 MB
+crawl report: C:\Users\staff\Documents\BUKC Chatbot\backend\reports\crawl-2026-09-29_1\crawl-report.html

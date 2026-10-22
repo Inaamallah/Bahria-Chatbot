@@ -1,0 +1,90 @@
+{
+  "title": "DEPARTMENT OF ORTHODONTICS",
+  "blocks": [
+    {
+      "id": "b1",
+      "text": "DEPARTMENT OF ORTHODONTICS",
+      "type": "heading",
+      "level": 1
+    },
+    {
+      "id": "b2",
+      "text": "Professor Dr. Tabassum Ahsan",
+      "type": "paragraph"
+    },
+    {
+      "id": "b3",
+      "text": "BDS, FCPS",
+      "type": "paragraph"
+    },
+    {
+      "id": "b4",
+      "text": "Head of Orthodontics",
+      "type": "paragraph"
+    },
+    {
+      "id": "b5",
+      "text": "OVERVIEW",
+      "type": "heading",
+      "level": 2
+    },
+    {
+      "id": "b6",
+      "text": "The study of Orthodontics provides an in-depth education in the biological, biomechanical and surgical treatment principles related to Orthodontics. The subject aims to present a comprehensive understanding of the knowledge and treatment of jaw discrepancies, crowding of teeth, increased space between teeth, extra or missing teeth, thumb sucking, tongue thrusting habits, premature loss of primary or permanent teeth and cleft palate. It would allow the students to diagnose and prepare treatment plans and deliver basic orthodontic health care services.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b7",
+      "rows": [
+        [
+          "",
+          ""
+        ]
+      ],
+      "type": "table",
+      "header": [
+        "",
+        ""
+      ],
+      "caption": null,
+      "grid_meta": {
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "title_rows": 0,
+        "header_rows": 0,
+        "origin_rows": [
+          0
+        ],
+        "cells_written": [
+          2
+        ],
+        "full_width_rows": []
+      },
+      "title_rows": []
+    },
+    {
+      "id": "b8",
+      "text": "The department includes an orthodontic OPD, reception and waiting area, sufficiently equipped clinical laboratory for appliance construction, plaster work and a cephalometric tracing room. The purpose of teaching this subject at an undergraduate level at BUMDC is to provide students with a balanced academic and clinical experience in the domain of Orthodontics in order to develop comprehensive scientific competence.",
+      "type": "paragraph"
+    }
+  ],
+  "doc_id": "page:4581@v2",
+  "source": {
+    "url": "https://www.bahria.edu.pk/PAGE/PageTemplate4?pageContentId=4581&WEBSITEID=5",
+    "final_url": "https://www.bahria.edu.pk/PAGE/PageTemplate4?pageContentId=4581&WEBSITEID=5",
+    "fetched_at": "2026-10-12T23:01:37+05:00",
+    "content_type": "text/html",
+    "raw_snapshot": "s3://bahria-raw-files/www.bahria.edu.pk/pages/bahria-university__page-4581/2026-10-12_23-01__version-2.html",
+    "canonical_key": "page:4581"
+  },
+  "language": "en",
+  "warnings": [],
+  "extraction": {
+    "ocr": false,
+    "method": "template:bu_campus_site",
+    "warnings": [],
+    "text_source": "html",
+    "content_hash": "sha256:6ab2f77291ad72058644c195fa1bce0a63fee41355814ceb5c03cb1e8d662c26"
+  }
+}

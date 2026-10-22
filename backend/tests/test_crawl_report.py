@@ -1,7 +1,7 @@
 """The crawl report's plain-English answer to "was this link parsed?", and the warnings it shows."""
 from __future__ import annotations
 
-from data_collection.crawl_report.report_data import _error_kind, page_notes, page_status, type_label
+from ingestion.crawl_report.report_data import _error_kind, page_notes, page_status, type_label
 
 
 def page(**kw) -> dict:

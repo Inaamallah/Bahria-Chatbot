@@ -1,0 +1,52 @@
+Error occurred in event listener
+Traceback (most recent call last):
+  File "C:\Users\staff\Documents\BUKC Chatbot\backend\.venv\Lib\site-packages\playwright\_impl\_helper.py", line 442, in handle
+    return await self._handle_internal(route)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\staff\Documents\BUKC Chatbot\backend\.venv\Lib\site-packages\playwright\_impl\_helper.py", line 483, in _handle_internal
+    await asyncio.ensure_future(coro_or_future)
+  File "C:\Users\staff\Documents\BUKC Chatbot\backend\data_collection\crawling\polite_fetcher.py", line 379, in route
+    await r.continue_()
+  File "C:\Users\staff\Documents\BUKC Chatbot\backend\.venv\Lib\site-packages\playwright\async_api\_generated.py", line 1011, in continue_
+    await self._impl_obj.continue_(
+  File "C:\Users\staff\Documents\BUKC Chatbot\backend\.venv\Lib\site-packages\playwright\_impl\_network.py", line 534, in continue_
+    return await self._handle_route(_inner)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\staff\Documents\BUKC Chatbot\backend\.venv\Lib\site-packages\playwright\_impl\_network.py", line 484, in _handle_route
+    raise e
+  File "C:\Users\staff\Documents\BUKC Chatbot\backend\.venv\Lib\site-packages\playwright\_impl\_network.py", line 480, in _handle_route
+    await callback()
+  File "C:\Users\staff\Documents\BUKC Chatbot\backend\.venv\Lib\site-packages\playwright\_impl\_network.py", line 532, in _inner
+    await self._inner_continue(False)
+  File "C:\Users\staff\Documents\BUKC Chatbot\backend\.venv\Lib\site-packages\playwright\_impl\_network.py", line 538, in _inner_continue
+    await self._race_with_page_close(
+  File "C:\Users\staff\Documents\BUKC Chatbot\backend\.venv\Lib\site-packages\playwright\_impl\_network.py", line 580, in _race_with_page_close
+    raise cast(BaseException, fut.exception())
+  File "C:\Users\staff\Documents\BUKC Chatbot\backend\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\staff\Documents\BUKC Chatbot\backend\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Route.continue_: Target page, context or browser has been closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\staff\Documents\BUKC Chatbot\backend\.venv\Lib\site-packages\playwright\_impl\_page.py", line 310, in _on_route
+    handled = await route_handler.handle(route)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\staff\Documents\BUKC Chatbot\backend\.venv\Lib\site-packages\playwright\_impl\_helper.py", line 451, in handle
+    raise rewrite_error(
+playwright._impl._errors.TargetClosedError: "Route.continue_: Target page, context or browser has been closed" while running route callback.
+Consider awaiting `await page.unroute_all(behavior='ignoreErrors')`
+before the end of the test to ignore remaining routes in flight.
+C:\Users\staff\Documents\BUKC Chatbot\backend\.venv\Lib\site-packages\openpyxl\worksheet\header_footer.py:48: UserWarning: Cannot parse header or footer so it will be ignored
+  warn("""Cannot parse header or footer so it will be ignored""")
+Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats

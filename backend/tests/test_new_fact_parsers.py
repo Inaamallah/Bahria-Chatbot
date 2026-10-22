@@ -14,14 +14,14 @@ from pathlib import Path
 
 import pytest
 
-from data_collection.extraction import kind_of
-from data_collection.extraction.data_url_responses import json_to_blocks
-from data_collection.extraction.html_pages import extract_html
-from data_collection.extraction.office_documents import extract_office, office_type
-from data_collection.crawling.polite_fetcher import sniff_content_type
-from data_collection.fact_parsers.contacts import footer_lines, parse_footer_locations
-from data_collection.fact_parsers.faculty_directory import normalise_name
-from data_collection.page_pipeline import extract_classify_parse
+from ingestion.extract import kind_of
+from ingestion.extract.data_url_responses import json_to_blocks
+from ingestion.extract.html_pages import extract_html
+from ingestion.extract.office_documents import extract_office, office_type
+from ingestion.crawl.polite_fetcher import sniff_content_type
+from ingestion.facts.contacts import footer_lines, parse_footer_locations
+from ingestion.facts.faculty_directory import normalise_name
+from ingestion.page_pipeline import extract_classify_parse
 
 FX = Path(__file__).parent / "fixtures"
 TODAY = date(2026, 9, 29)

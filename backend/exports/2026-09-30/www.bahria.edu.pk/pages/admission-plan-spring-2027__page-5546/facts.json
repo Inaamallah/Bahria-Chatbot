@@ -1,0 +1,173 @@
+{
+  "parser_note": null,
+  "notes": [],
+  "parser": "admission_plan",
+  "footnotes": {},
+  "column_map": {
+    "b3": {
+      "day": "Day",
+      "date": "Date",
+      "activity": "Event"
+    }
+  },
+  "fact_kinds": {
+    "admission_plan_row": 4
+  },
+  "page_flags": [],
+  "tables_parsed": [
+    "b3"
+  ],
+  "tables_skipped": [],
+  "facts": {
+    "calendar_event": [
+      {
+        "id": 1,
+        "kind": "admission_plan",
+        "campus": "HSK",
+        "campus_label_raw": "BUHS-CK",
+        "section": null,
+        "programme": "Doctor of Physical Therapy (DPT)",
+        "term": "Spring 2027",
+        "activity": "Admissions Open",
+        "dates": [
+          "2026-09-15"
+        ],
+        "first_date": "2026-09-15",
+        "last_date": "2026-09-15",
+        "date_kind": "single",
+        "date_status": "confirmed",
+        "qualifier": null,
+        "year_known": true,
+        "weekday_raw": null,
+        "day_raw": "Tuesday",
+        "weekday_check": "pass",
+        "raw_text": "15-Sep-2026",
+        "timing": "past",
+        "caption_raw": "Doctor of Physical Therapy (DPT) Programme for Spring 2027 semester at BUHS-CK",
+        "extra": {},
+        "page_key": "page:5546",
+        "page_version": 1,
+        "fact_number": 0,
+        "table_block": "b3",
+        "row_index": 0,
+        "flags": [
+          "info:past_event"
+        ],
+        "validation_outcome": "PASS",
+        "validation_reasons": [],
+        "validation_info": [
+          "past_event"
+        ],
+        "created_at": "2026-09-29T07:27:54.183790+00:00"
+      },
+      {
+        "id": 2,
+        "kind": "admission_plan",
+        "campus": "HSK",
+        "campus_label_raw": "BUHS-CK",
+        "section": null,
+        "programme": "Doctor of Physical Therapy (DPT)",
+        "term": "Spring 2027",
+        "activity": "Admissions Close",
+        "dates": [
+          "2026-10-22"
+        ],
+        "first_date": "2026-10-22",
+        "last_date": "2026-10-22",
+        "date_kind": "single",
+        "date_status": "confirmed",
+        "qualifier": null,
+        "year_known": true,
+        "weekday_raw": null,
+        "day_raw": "Thursday",
+        "weekday_check": "pass",
+        "raw_text": "22-Oct-2026",
+        "timing": "upcoming",
+        "caption_raw": "Doctor of Physical Therapy (DPT) Programme for Spring 2027 semester at BUHS-CK",
+        "extra": {},
+        "page_key": "page:5546",
+        "page_version": 1,
+        "fact_number": 1,
+        "table_block": "b3",
+        "row_index": 1,
+        "flags": [],
+        "validation_outcome": "PASS",
+        "validation_reasons": [],
+        "validation_info": [],
+        "created_at": "2026-09-29T07:27:54.183790+00:00"
+      },
+      {
+        "id": 3,
+        "kind": "admission_plan",
+        "campus": "HSK",
+        "campus_label_raw": "BUHS-CK",
+        "section": null,
+        "programme": "Doctor of Physical Therapy (DPT)",
+        "term": "Spring 2027",
+        "activity": "BUET at BUKC",
+        "dates": [
+          "2026-10-24"
+        ],
+        "first_date": "2026-10-24",
+        "last_date": "2026-10-24",
+        "date_kind": "single",
+        "date_status": "confirmed",
+        "qualifier": "with_effect_from",
+        "year_known": true,
+        "weekday_raw": null,
+        "day_raw": "Saturday",
+        "weekday_check": "pass",
+        "raw_text": "w.e.f 24-Oct-2026",
+        "timing": "upcoming",
+        "caption_raw": "Doctor of Physical Therapy (DPT) Programme for Spring 2027 semester at BUHS-CK",
+        "extra": {},
+        "page_key": "page:5546",
+        "page_version": 1,
+        "fact_number": 2,
+        "table_block": "b3",
+        "row_index": 2,
+        "flags": [],
+        "validation_outcome": "PASS",
+        "validation_reasons": [],
+        "validation_info": [],
+        "created_at": "2026-09-29T07:27:54.183790+00:00"
+      },
+      {
+        "id": 4,
+        "kind": "admission_plan",
+        "campus": "HSK",
+        "campus_label_raw": "BUHS-CK",
+        "section": null,
+        "programme": "Doctor of Physical Therapy (DPT)",
+        "term": "Spring 2027",
+        "activity": "BUET Result",
+        "dates": [
+          "2026-10-30"
+        ],
+        "first_date": "2026-10-30",
+        "last_date": "2026-10-30",
+        "date_kind": "single",
+        "date_status": "confirmed",
+        "qualifier": null,
+        "year_known": true,
+        "weekday_raw": null,
+        "day_raw": "Friday",
+        "weekday_check": "pass",
+        "raw_text": "30-Oct-2026",
+        "timing": "upcoming",
+        "caption_raw": "Doctor of Physical Therapy (DPT) Programme for Spring 2027 semester at BUHS-CK",
+        "extra": {},
+        "page_key": "page:5546",
+        "page_version": 1,
+        "fact_number": 3,
+        "table_block": "b3",
+        "row_index": 3,
+        "flags": [],
+        "validation_outcome": "PASS",
+        "validation_reasons": [],
+        "validation_info": [],
+        "created_at": "2026-09-29T07:27:54.183790+00:00"
+      }
+    ]
+  }
+}

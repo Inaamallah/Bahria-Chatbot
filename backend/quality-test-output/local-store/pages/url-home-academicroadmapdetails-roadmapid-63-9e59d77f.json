@@ -1,0 +1,18 @@
+[
+  {
+    "canonical_key": "url:/home/academicroadmapdetails?roadmapid=63",
+    "content_hash": "sha256:7d27c063f5163a998fb4c803699e5f79cc2c6363a84379b2102565c330a59967",
+    "run_id": "20260929-122407",
+    "page_type": "programme_detail",
+    "terms": [],
+    "fetched_at": "2026-09-29T12:05:10+05:00",
+    "raw_location": "local://raw/url-home-academicroadmapdetails-roadmapid-63-9e59d77f/4f09feb5459610e2.html",
+    "table_headers": {},
+    "fee_index": {},
+    "stability": null,
+    "aliases": [
+      "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=63"
+    ],
+    "version": 1
+  }
+]

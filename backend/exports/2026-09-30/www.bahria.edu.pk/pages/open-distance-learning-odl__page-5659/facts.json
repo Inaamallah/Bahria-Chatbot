@@ -1,0 +1,74 @@
+{
+  "parser_note": null,
+  "notes": [],
+  "parser": "fees",
+  "footnotes": {},
+  "column_map": {},
+  "fact_kinds": {
+    "fee_row": 0,
+    "charge_row": 0
+  },
+  "page_flags": [
+    "empty_page: fee parser found 0 fee rows"
+  ],
+  "tables_parsed": [],
+  "tables_skipped": [
+    {
+      "block": "b23",
+      "reason": "not a fee or charges table (columns: Event | Date)"
+    },
+    {
+      "block": "b26",
+      "reason": "not a fee or charges table (columns: S# | Pre-requisite Course Code | Course Code | Course Title | Credit Hours)"
+    },
+    {
+      "block": "b28",
+      "reason": "not a fee or charges table (columns: S# | Pre-requisite Course Code | Course Code | Course Title | Credit Hours)"
+    },
+    {
+      "block": "b30",
+      "reason": "not a fee or charges table (columns: S# | Pre-requisite Course Code | Course Code | Course Title | Credit Hours)"
+    },
+    {
+      "block": "b33",
+      "reason": "not a fee or charges table (columns: S# | Pre-requisite Course Code | Course Code | Course Title | Credit Hours)"
+    },
+    {
+      "block": "b36",
+      "reason": "not a fee or charges table (columns: S# | Pre-requisite Course Code | Course Code | Course Title | Credit Hours)"
+    },
+    {
+      "block": "b39",
+      "reason": "not a fee or charges table (columns: S# | Pre-requisite Course Code | Course Code | Course Title | Credit Hours)"
+    },
+    {
+      "block": "b41",
+      "reason": "not a fee or charges table (columns: S# | Pre-requisite Course Code | Course Code | Course Title | Credit Hours)"
+    },
+    {
+      "block": "b43",
+      "reason": "not a fee or charges table (columns: S# | Pre-requisite Course Code | Course Code | Course Title | Credit Hours)"
+    },
+    {
+      "block": "b45",
+      "reason": "not a fee or charges table (columns: S# | Pre-requisite Course Code | Course Code | Course Title | Credit Hours)"
+    },
+    {
+      "block": "b47",
+      "reason": "not a fee or charges table (columns: S# | Course Code | Course Title | Credit Hours)"
+    },
+    {
+      "block": "b72",
+      "reason": "not a fee or charges table (columns: Fee Component (Inland Students) | Amount (PKR))"
+    },
+    {
+      "block": "b73",
+      "reason": "not a fee or charges table (columns: Fee Component (Offshore Students) | Amount (PKR))"
+    },
+    {
+      "block": "b74",
+      "reason": "not a fee or charges table (columns: Semesters | Fee)"
+    }
+  ],
+  "facts": {}
+}

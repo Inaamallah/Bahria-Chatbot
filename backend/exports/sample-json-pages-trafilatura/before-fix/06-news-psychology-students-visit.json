@@ -1,0 +1,53 @@
+{
+  "title": "Bahria University",
+  "blocks": [
+    {
+      "id": "b1",
+      "text": "Outreach activities play a vital role in building bridges between educational institutions and supporting students in making informed academic and career decisions. With this objective, the Department of Psychology at Bahria University H-11 organized an academic seminar at IMCG F-10/2 on 25 November 2025. The session aimed to familiarize intermediate and undergraduate students with the field of psychology, its scope, professional opportunities, and the academic framework available at Bahria University. This initiative reflects Bahria University’s commitment to promoting psychological literacy, encouraging intellectual curiosity, and extending support to students beyond its own campus.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b2",
+      "text": "A team of six dedicated and enthusiastic students from BS semesters 6th and 5th visited IMCG F-10/2 namely, Muhammad Arqam, Fajar Saeed, Khadija Naeem, Ariba Iqbal, Ayesha Abbasi, and Anousha Javed. The team was accompanied by the distinguished department mentor, Ms. Javeria Asim, who provided expert guidance throughout the session.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b3",
+      "text": "Through different activities, students of IMCG gained practical exposure to psychology beyond textbook definitions. In addition, a detailed and structured introduction of the Professional Psychology Department, Bahria University H-11, formed a significant part of the seminar.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b4",
+      "text": "Students of IMCG actively participated in the activities and discussion. The seminar concluded on a positive note, receiving enthusiastic feedback from both the students and faculty members of IMCG F-10/2. Participants expressed appreciation for the clarity, interactivity, and relevance of the content presented. Overall, the seminar fulfilled its objectives of awareness, engagement, and academic outreach, reinforcing the Department of Professional Psychology’s commitment to community development and educational support.",
+      "type": "paragraph"
+    }
+  ],
+  "doc_id": "page:5742@v1",
+  "source": {
+    "url": "https://www.bahria.edu.pk/page/RedirectToPageTemplate?pageContentId=5742&websiteId=3",
+    "final_url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5742&websiteId=3",
+    "fetched_at": "2026-10-12T18:42:55+05:00",
+    "content_type": "text/html",
+    "raw_snapshot": "s3://bahria-raw-files/www.bahria.edu.pk/pages/bahria-university__page-5742/2026-10-12_18-42__version-1.html",
+    "canonical_key": "page:5742"
+  },
+  "language": "en",
+  "warnings": [
+    "no_template_match",
+    "fallback_trafilatura_used",
+    "needs_js: empty_section_after_heading: BU Documentary",
+    "rendered_with_playwright"
+  ],
+  "extraction": {
+    "ocr": false,
+    "method": "fallback:trafilatura",
+    "warnings": [
+      "no_template_match",
+      "fallback_trafilatura_used",
+      "needs_js: empty_section_after_heading: BU Documentary",
+      "rendered_with_playwright"
+    ],
+    "text_source": "html",
+    "content_hash": "sha256:244bf61c8e43e108f421baac2cd71483ac84562090bf11e297ebc800fef4e6ea"
+  }
+}

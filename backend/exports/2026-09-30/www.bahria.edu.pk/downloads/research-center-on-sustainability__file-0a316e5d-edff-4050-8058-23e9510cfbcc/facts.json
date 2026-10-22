@@ -1,0 +1,16 @@
+{
+  "parser_note": null,
+  "notes": [],
+  "parser": "contacts",
+  "footnotes": {},
+  "column_map": {},
+  "fact_kinds": {
+    "contact_row": 0
+  },
+  "page_flags": [
+    "empty_page: contacts parser found 0 rows"
+  ],
+  "tables_parsed": [],
+  "tables_skipped": [],
+  "facts": {}
+}

@@ -1,0 +1,115 @@
+{
+  "title": "Bahria University",
+  "blocks": [
+    {
+      "id": "b1",
+      "text": "To become a knowledge and creativity driven international university that contributes towards the development of society.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b2",
+      "text": "To ensure academic excellence through the deliverance of quality education and applied research in a collegiate environment",
+      "type": "paragraph"
+    },
+    {
+      "id": "b3",
+      "text": "having strong linkages with industry and international community to meet the social challenges.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b4",
+      "type": "list",
+      "items": [
+        "Integrity",
+        "Creativity",
+        "Excellence",
+        "Positivity",
+        "Tolerance",
+        "Humanity",
+        "Self Discipline"
+      ],
+      "ordered": false
+    },
+    {
+      "id": "b5",
+      "text": "Mapping of PEOs to university vision and mission",
+      "type": "paragraph"
+    },
+    {
+      "id": "b6",
+      "rows": [
+        [
+          "PEO 1",
+          "✓",
+          "✓"
+        ],
+        [
+          "PEO 2",
+          "✓",
+          "✓"
+        ],
+        [
+          "PEO 3",
+          "✓",
+          "✓"
+        ],
+        [
+          "PEO 4",
+          "✓",
+          "✓"
+        ]
+      ],
+      "type": "table",
+      "header": [
+        "PEOs",
+        "University Vision",
+        "University Mission"
+      ],
+      "caption": null,
+      "grid_meta": {
+        "copied": [],
+        "missing": [],
+        "fallback": true,
+        "multiline": [],
+        "title_rows": 0,
+        "header_rows": 1,
+        "cells_written": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "full_width_rows": []
+      },
+      "title_rows": []
+    }
+  ],
+  "doc_id": "page:3460@v1",
+  "source": {
+    "url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=3460&WebsiteID=5",
+    "final_url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=3460&WebsiteID=5",
+    "fetched_at": "2026-10-12T23:16:31+05:00",
+    "content_type": "text/html",
+    "raw_snapshot": "s3://bahria-raw-files/www.bahria.edu.pk/pages/bahria-university__page-3460/2026-10-12_23-16__version-1.html",
+    "canonical_key": "page:3460"
+  },
+  "language": "en",
+  "warnings": [
+    "no_template_match",
+    "fallback_trafilatura_used",
+    "needs_js: empty_section_after_heading: BU Documentary",
+    "rendered_with_playwright"
+  ],
+  "extraction": {
+    "ocr": false,
+    "method": "fallback:trafilatura",
+    "warnings": [
+      "no_template_match",
+      "fallback_trafilatura_used",
+      "needs_js: empty_section_after_heading: BU Documentary",
+      "rendered_with_playwright"
+    ],
+    "text_source": "html",
+    "content_hash": "sha256:b2fc7f6dcaef5f95d1e78e1c73bc52ae1018c5321def93f413a7d58de2cc3f14"
+  }
+}

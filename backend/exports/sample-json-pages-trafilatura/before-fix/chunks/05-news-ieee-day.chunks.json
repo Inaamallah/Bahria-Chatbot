@@ -1,0 +1,36 @@
+[
+  {
+    "chunk_id": "page:5524#c1",
+    "position": 1,
+    "kind": "text",
+    "recipe": "whole_page",
+    "breadcrumb": "Bahria University",
+    "body_words": 163,
+    "blocks": [
+      "b1"
+    ],
+    "text": "Bahria University\n\nIEEE Day 2025 Celebration — BUIC Electrical Engineering Celebrating innovation, teamwork, and technology for humanity! Heartfelt Appreciation The Department of Electrical Engineering extends heartfelt appreciation to the IEEE BU Student Body for their enthusiastic and wholehearted participation in the IEEE Day celebrations. Among all the participating groups, IEEE’s representation from Bahria University H11 Campus stood out as one of the largest and most vibrant — a true reflection of teamwork, passion, and dedication to innovation and learning. Special thanks to Dr. Maryam Iqbal and Engr. Umair Shahid for their outstanding coordination and efforts in making the event a resounding success. A special note of gratitude to Dr. Nowsherwan Shoaib, Chair IEEE Islamabad Section, for gracing the event with his presence and inspiring words. His guidance continues to nurture the spirit of innovation, research, and professional excellence among young engineers. Together, We Inspire and Innovate Together, we continue to inspire, innovate, and advance technology for humanity! #IEEEDay2025 #BahriaUniversity #ElectricalEngineering #IEEEIslamabadSection #Innovation #Leadership #Teamwork #ForHumanity",
+    "meta": {
+      "ocr": false,
+      "url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5524&websiteId=3",
+      "part": 1,
+      "parts": 1,
+      "terms": [],
+      "title": "Bahria University",
+      "campus": null,
+      "recipe": "whole_page",
+      "clauses": null,
+      "language": "en",
+      "page_type": "general",
+      "pdf_pages": null,
+      "department": null,
+      "source_key": "page:5524",
+      "table_rows": null,
+      "term_status": null,
+      "content_hash": "sha256:5ef08fcdd86c35f5494f5fe13a4d1a7a5e8b396db5ded2a04eb367aef0684040",
+      "last_checked": "2026-10-12T13:44:59+00:00",
+      "page_version": 1,
+      "overlap_words": 0
+    }
+  }
+]

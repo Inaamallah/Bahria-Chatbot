@@ -1,0 +1,357 @@
+{
+  "parser_note": null,
+  "notes": [],
+  "parser": "fees",
+  "footnotes": {},
+  "column_map": {
+    "b496": {
+      "amount": "Minor Punishment\na. Grade ’F’ in the course.\nb. Fine Rs5,000.\nc. Letter of Warning.\nMajor Punishment\na. Rustication for one\nSemester.\nb. Grade ‘F’ in the course.\nc. Fine Rs5,000/\nd. Letter of Warning.",
+      "fee_head": "• Refusing to obey the Invigilator or\nHead Invigilator in the Examination Hall\nand misbehaving, resorting to\nmisconduct, or creating any kind of\ndisturbance in or around the\nExamination Hall."
+    },
+    "b1135": {
+      "amount": "Chairperson",
+      "fee_head": "Head of the Department"
+    }
+  },
+  "fact_kinds": {
+    "fee_row": 0,
+    "charge_row": 8
+  },
+  "page_flags": [
+    "empty_page: fee parser found 0 fee rows"
+  ],
+  "tables_parsed": [
+    "b496",
+    "b1135"
+  ],
+  "tables_skipped": [
+    {
+      "block": "b5",
+      "reason": "not a fee or charges table (columns:  |  |  | )"
+    },
+    {
+      "block": "b7",
+      "reason": "not a fee or charges table (columns: Amendment No. | Dated | Article Amended | Authority)"
+    },
+    {
+      "block": "b270",
+      "reason": "not a fee or charges table (columns: Grade | Grade Point | LL% | UL%)"
+    },
+    {
+      "block": "b327",
+      "reason": "not a fee or charges table (columns: Program | Minimum Credit Hours | Maximum Credit Hours)"
+    },
+    {
+      "block": "b340",
+      "reason": "not a fee or charges table (columns: %age of | Timeline for | Timeline For Annual)"
+    },
+    {
+      "block": "b348",
+      "reason": "not a fee or charges table (columns: Time Elapsed since Declaration of the Result | %age of Tuition)"
+    },
+    {
+      "block": "b413",
+      "reason": "not a fee or charges table (columns: Occasion | Penalties)"
+    },
+    {
+      "block": "b493",
+      "reason": "not a fee or charges table (columns: TYPE OF MISCONDUCT | PENALTY)"
+    },
+    {
+      "block": "b495",
+      "reason": "not a fee or charges table (columns: • Giving/receiving assistance or allowing Minor Punishment any other candidate to copy from a. Cancellation of his/her answer books. the relevant paper. b. Fine)"
+    },
+    {
+      "block": "b642",
+      "reason": "not a fee or charges table (columns: Penalty | Penalty | Awarding | Appellate)"
+    },
+    {
+      "block": "b644",
+      "reason": "not a fee or charges table (columns: 6 | Removal from a position Student Advisor / HOD | Director/ Principal | Head of the CU)"
+    },
+    {
+      "block": "b764",
+      "reason": "not a fee or charges table (columns: S.No | Designation | Role)"
+    },
+    {
+      "block": "b767",
+      "reason": "not a fee or charges table (columns: S.No | Designation | Role)"
+    },
+    {
+      "block": "b777",
+      "reason": "not a fee or charges table (columns: The | Central Scholarship Committee will formally review cases of all | )"
+    },
+    {
+      "block": "b796",
+      "reason": "not a fee or charges table (columns: Batch Positions | Scholarships Amount)"
+    },
+    {
+      "block": "b798",
+      "reason": "not a fee or charges table (columns: Batch Positions | Scholarships Amount)"
+    },
+    {
+      "block": "b967",
+      "reason": "not a fee or charges table (columns: Assessment Tool | Engg & CS | All Other)"
+    },
+    {
+      "block": "b979",
+      "reason": "not a fee or charges table (columns: An amount of Rs 3,000 (three thousand rupees) per course | )"
+    },
+    {
+      "block": "b984",
+      "reason": "not a fee or charges table (columns: Grade | Grade Point | LL % | UL %)"
+    },
+    {
+      "block": "b996",
+      "reason": "not a fee or charges table (columns: Program | Minimum GPA)"
+    },
+    {
+      "block": "b1078",
+      "reason": "not a fee or charges table (columns: Degree | Regular | Maximum | Extension to)"
+    },
+    {
+      "block": "b1080",
+      "reason": "not a fee or charges table (columns: MBA, MS, MPhil & LLM | 2.0 | 3.0 | 1 Year (by Rector))"
+    },
+    {
+      "block": "b1131",
+      "reason": "not a fee or charges table (columns: Senior Permanent Faculty Member appointed by the Director of concerned Campus | Chairperson)"
+    },
+    {
+      "block": "b1140",
+      "reason": "not a fee or charges table (columns: Senior most Permanent Faculty Member | Chairperson)"
+    },
+    {
+      "block": "b1144",
+      "reason": "not a fee or charges table (columns: Director (Academics)/DD Academics | President)"
+    },
+    {
+      "block": "b1148",
+      "reason": "not a fee or charges table (columns: Director of the Campus | Chairperson)"
+    },
+    {
+      "block": "b1153",
+      "reason": "not a fee or charges table (columns: Three Senior Faculty Members | Senior most being Chairperson)"
+    },
+    {
+      "block": "b1157",
+      "reason": "not a fee or charges table (columns: Pro-Rector | President)"
+    },
+    {
+      "block": "b1207",
+      "reason": "not a fee or charges table (columns: Library | will receive only one copy of the final Project Report / | )"
+    },
+    {
+      "block": "b1491",
+      "reason": "not a fee or charges table (columns:  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | )"
+    },
+    {
+      "block": "b1496",
+      "reason": "not a fee or charges table (columns: 10 . Tel/MobNo. 11 . Date of Birth(dd/mm/yyyy) 12 . Nationality 13 . CNIC No. 14 . Passport No. (if any) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | )"
+    },
+    {
+      "block": "b1500",
+      "reason": "not a fee or charges table (columns: ACCOUNTS OFFICE Outstanding Due Cleared Date Accounts Officer | DEPUTY DIRECTOR ACADEMICS Recommended and forwarded to Deputy Controller of Examinations for fur)"
+    }
+  ],
+  "facts": {
+    "allied_charge": [
+      {
+        "id": 1,
+        "fee_head": "• Communicating or attempting to",
+        "amount": null,
+        "amount_raw": "a. Cancellation of",
+        "extra": {},
+        "split_from_multiline": true,
+        "terms": [
+          "Spring 2024"
+        ],
+        "page_key": "file:6dcd82fd-6829-4702-885a-66b95189feb5",
+        "page_version": 1,
+        "fact_number": 0,
+        "table_block": "b496",
+        "row_index": 0,
+        "flags": [
+          "not_a_number:a. Cancellation of"
+        ],
+        "validation_outcome": "QUARANTINE",
+        "validation_reasons": [
+          "not_a_number:a. Cancellation of"
+        ],
+        "validation_info": [],
+        "created_at": "2026-09-29T07:47:32.393200+00:00"
+      },
+      {
+        "id": 2,
+        "fee_head": "communicate with Examiners with the",
+        "amount": null,
+        "amount_raw": "relevant paper.",
+        "extra": {},
+        "split_from_multiline": true,
+        "terms": [
+          "Spring 2024"
+        ],
+        "page_key": "file:6dcd82fd-6829-4702-885a-66b95189feb5",
+        "page_version": 1,
+        "fact_number": 1,
+        "table_block": "b496",
+        "row_index": 0,
+        "flags": [
+          "not_a_number:relevant paper."
+        ],
+        "validation_outcome": "QUARANTINE",
+        "validation_reasons": [
+          "not_a_number:relevant paper."
+        ],
+        "validation_info": [],
+        "created_at": "2026-09-29T07:47:32.393200+00:00"
+      },
+      {
+        "id": 3,
+        "fee_head": "intention of influencing them in the",
+        "amount": 5000,
+        "amount_raw": "b. Fine Rs5,000.",
+        "extra": {},
+        "split_from_multiline": true,
+        "terms": [
+          "Spring 2024"
+        ],
+        "page_key": "file:6dcd82fd-6829-4702-885a-66b95189feb5",
+        "page_version": 1,
+        "fact_number": 2,
+        "table_block": "b496",
+        "row_index": 0,
+        "flags": [],
+        "validation_outcome": "PASS",
+        "validation_reasons": [],
+        "validation_info": [],
+        "created_at": "2026-09-29T07:47:32.393200+00:00"
+      },
+      {
+        "id": 4,
+        "fee_head": "award of marks.",
+        "amount": null,
+        "amount_raw": "c. Letter of Warning.",
+        "extra": {},
+        "split_from_multiline": true,
+        "terms": [
+          "Spring 2024"
+        ],
+        "page_key": "file:6dcd82fd-6829-4702-885a-66b95189feb5",
+        "page_version": 1,
+        "fact_number": 3,
+        "table_block": "b496",
+        "row_index": 0,
+        "flags": [
+          "not_a_number:c. Letter of Warning."
+        ],
+        "validation_outcome": "QUARANTINE",
+        "validation_reasons": [
+          "not_a_number:c. Letter of Warning."
+        ],
+        "validation_info": [],
+        "created_at": "2026-09-29T07:47:32.393200+00:00"
+      },
+      {
+        "id": 5,
+        "fee_head": "• Possession of firearms, knives etc. inside and in the close vicinity of Examination Hall",
+        "amount": 5000,
+        "amount_raw": "a. Expulsion from the University. b. Fine Rs5,000. c. Letter of Warning.",
+        "extra": {},
+        "split_from_multiline": false,
+        "terms": [
+          "Spring 2024"
+        ],
+        "page_key": "file:6dcd82fd-6829-4702-885a-66b95189feb5",
+        "page_version": 1,
+        "fact_number": 4,
+        "table_block": "b496",
+        "row_index": 1,
+        "flags": [
+          "multiline_cells_do_not_line_up: col0=3, col1=4"
+        ],
+        "validation_outcome": "QUARANTINE",
+        "validation_reasons": [
+          "multiline_cells_do_not_line_up: col0=3, col1=4"
+        ],
+        "validation_info": [],
+        "created_at": "2026-09-29T07:47:32.393200+00:00"
+      },
+      {
+        "id": 6,
+        "fee_head": "Senior most Permanent Faculty Member of",
+        "amount": null,
+        "amount_raw": "Members",
+        "extra": {},
+        "split_from_multiline": true,
+        "terms": [
+          "Spring 2024"
+        ],
+        "page_key": "file:6dcd82fd-6829-4702-885a-66b95189feb5",
+        "page_version": 1,
+        "fact_number": 5,
+        "table_block": "b1135",
+        "row_index": 0,
+        "flags": [
+          "not_a_number:Members"
+        ],
+        "validation_outcome": "QUARANTINE",
+        "validation_reasons": [
+          "not_a_number:Members"
+        ],
+        "validation_info": [],
+        "created_at": "2026-09-29T07:47:32.393200+00:00"
+      },
+      {
+        "id": 7,
+        "fee_head": "concerned department and one Permanent Faculty",
+        "amount": null,
+        "amount_raw": "Members",
+        "extra": {},
+        "split_from_multiline": true,
+        "terms": [
+          "Spring 2024"
+        ],
+        "page_key": "file:6dcd82fd-6829-4702-885a-66b95189feb5",
+        "page_version": 1,
+        "fact_number": 6,
+        "table_block": "b1135",
+        "row_index": 0,
+        "flags": [
+          "not_a_number:Members"
+        ],
+        "validation_outcome": "QUARANTINE",
+        "validation_reasons": [
+          "not_a_number:Members"
+        ],
+        "validation_info": [],
+        "created_at": "2026-09-29T07:47:32.393200+00:00"
+      },
+      {
+        "id": 8,
+        "fee_head": "Member appointed by Director.",
+        "amount": null,
+        "amount_raw": "Members",
+        "extra": {},
+        "split_from_multiline": true,
+        "terms": [
+          "Spring 2024"
+        ],
+        "page_key": "file:6dcd82fd-6829-4702-885a-66b95189feb5",
+        "page_version": 1,
+        "fact_number": 7,
+        "table_block": "b1135",
+        "row_index": 0,
+        "flags": [
+          "not_a_number:Members"
+        ],
+        "validation_outcome": "QUARANTINE",
+        "validation_reasons": [
+          "not_a_number:Members"
+        ],
+        "validation_info": [],
+        "created_at": "2026-09-29T07:47:32.393200+00:00"
+      }
+    ]
+  }
+}

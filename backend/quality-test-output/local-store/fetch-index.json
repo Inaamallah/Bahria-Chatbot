@@ -1,0 +1,128 @@
+{
+  "https://www.bahria.edu.pk/?s=nccpl+uis+login": {
+    "requested_url": "https://www.bahria.edu.pk/?s=nccpl+uis+login",
+    "final_url": "https://www.bahria.edu.pk/?s=nccpl+uis+login",
+    "status": 200,
+    "hops": [
+      {
+        "url": "https://www.bahria.edu.pk/?s=nccpl+uis+login",
+        "status": 200
+      }
+    ],
+    "content_type": "text/html",
+    "fetched_at": "2026-09-28T16:52:16+05:00",
+    "error": null,
+    "skipped": null,
+    "attempts": 1,
+    "from_cache": false,
+    "raw_location": "local://raw/home-index/e0c7974aa22c83ec.html"
+  },
+  "https://www.bahria.edu.pk/page/JobsPage?websiteId=1&jobContentId=1": {
+    "requested_url": "https://www.bahria.edu.pk/page/JobsPage?websiteId=1&jobContentId=1",
+    "final_url": "https://www.bahria.edu.pk/page/JobsPage?websiteId=1&jobContentId=1",
+    "status": 200,
+    "hops": [
+      {
+        "url": "https://www.bahria.edu.pk/page/JobsPage?websiteId=1&jobContentId=1",
+        "status": 200
+      }
+    ],
+    "content_type": "text/html",
+    "fetched_at": "2026-09-28T16:51:38+05:00",
+    "error": null,
+    "skipped": null,
+    "attempts": 1,
+    "from_cache": false,
+    "raw_location": "local://raw/url-page-jobspage-jobcontentid-1-937b12cf/1da77a1372df7ee8.html"
+  },
+  "https://www.bahria.edu.pk/Home/AcademicRoadmap?programType=UnderGraduate": {
+    "requested_url": "https://www.bahria.edu.pk/Home/AcademicRoadmap?programType=UnderGraduate",
+    "final_url": "https://www.bahria.edu.pk/Home/AcademicRoadmap?programType=UnderGraduate",
+    "status": 200,
+    "hops": [
+      {
+        "url": "https://www.bahria.edu.pk/Home/AcademicRoadmap?programType=UnderGraduate",
+        "status": 200
+      }
+    ],
+    "content_type": "text/html",
+    "fetched_at": "2026-09-28T16:52:26+05:00",
+    "error": null,
+    "skipped": null,
+    "attempts": 1,
+    "from_cache": false,
+    "raw_location": "local://raw/url-home-academicroadmap-programtype-undergraduate-4601caa9/7bf10312eafea32f.html"
+  },
+  "https://www.bahria.edu.pk/Home/Faculty": {
+    "requested_url": "https://www.bahria.edu.pk/Home/Faculty",
+    "final_url": "https://www.bahria.edu.pk/Home/Faculty",
+    "status": 200,
+    "hops": [
+      {
+        "url": "https://www.bahria.edu.pk/Home/Faculty",
+        "status": 200
+      }
+    ],
+    "content_type": "text/html",
+    "fetched_at": "2026-09-28T16:52:38+05:00",
+    "error": null,
+    "skipped": null,
+    "attempts": 1,
+    "from_cache": false,
+    "raw_location": "local://raw/faculty-index/05cf90297ef13748.html"
+  },
+  "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=63": {
+    "requested_url": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=63",
+    "final_url": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=63",
+    "status": 200,
+    "hops": [
+      {
+        "url": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=63",
+        "status": 200
+      }
+    ],
+    "content_type": "text/html",
+    "fetched_at": "2026-09-29T12:05:10+05:00",
+    "error": null,
+    "skipped": null,
+    "attempts": 1,
+    "from_cache": false,
+    "raw_location": "local://raw/url-home-academicroadmapdetails-roadmapid-63-9e59d77f/4f09feb5459610e2.html"
+  },
+  "https://www.bahria.edu.pk/home/campus?campus=karachi": {
+    "requested_url": "https://www.bahria.edu.pk/home/campus?campus=karachi",
+    "final_url": "https://www.bahria.edu.pk/home/campus?campus=karachi",
+    "status": 200,
+    "hops": [
+      {
+        "url": "https://www.bahria.edu.pk/home/campus?campus=karachi",
+        "status": 200
+      }
+    ],
+    "content_type": "text/html",
+    "fetched_at": "2026-09-29T12:05:12+05:00",
+    "error": null,
+    "skipped": null,
+    "attempts": 1,
+    "from_cache": false,
+    "raw_location": "local://raw/campus-karachi/2c160f978d3b1538.html"
+  },
+  "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=3171&websiteId=1": {
+    "requested_url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=3171&websiteId=1",
+    "final_url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=3171&websiteId=1",
+    "status": 200,
+    "hops": [
+      {
+        "url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=3171&websiteId=1",
+        "status": 200
+      }
+    ],
+    "content_type": "text/html",
+    "fetched_at": "2026-09-29T12:05:13+05:00",
+    "error": null,
+    "skipped": null,
+    "attempts": 1,
+    "from_cache": false,
+    "raw_location": "local://raw/page-3171/5816d77c7aa11dd0.html"
+  }
+}

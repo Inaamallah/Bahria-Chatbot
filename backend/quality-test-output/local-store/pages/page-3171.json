@@ -1,0 +1,25 @@
+[
+  {
+    "canonical_key": "page:3171",
+    "content_hash": "sha256:1b53f74017ae04ee0b03427c3607d5aea647b1d39d1a739c7723f052bc87da7b",
+    "run_id": "20260929-122407",
+    "page_type": "general",
+    "terms": [],
+    "fetched_at": "2026-09-29T12:05:13+05:00",
+    "raw_location": "local://raw/page-3171/5816d77c7aa11dd0.html",
+    "table_headers": {
+      "b2": [
+        "OFFICES",
+        "NAME",
+        "EXT.",
+        "EMAIL ADDRESS"
+      ]
+    },
+    "fee_index": {},
+    "stability": null,
+    "aliases": [
+      "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=3171&websiteId=1"
+    ],
+    "version": 1
+  }
+]

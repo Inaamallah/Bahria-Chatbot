@@ -1,0 +1,48 @@
+{
+  "parser_note": null,
+  "notes": [],
+  "parser": "faculty",
+  "footnotes": {},
+  "column_map": {
+    "b36": {
+      "name": "Name",
+      "designation": "Designation"
+    }
+  },
+  "fact_kinds": {
+    "faculty_row": 1
+  },
+  "page_flags": [],
+  "tables_parsed": [
+    "b36"
+  ],
+  "tables_skipped": [],
+  "facts": {
+    "faculty_member": [
+      {
+        "id": 1,
+        "name": "Cdre Arshad Mahmood SI(M) T Bt. & Bar (Retd)",
+        "normalised_name": "arshad mahmood si t bt & bar",
+        "designation": "Director",
+        "department": null,
+        "campus": null,
+        "campus_label_raw": null,
+        "profile_url": null,
+        "page_key": "page:2111",
+        "page_version": 1,
+        "fact_number": 0,
+        "table_block": "b36",
+        "row_index": 0,
+        "flags": [
+          "campus_missing"
+        ],
+        "validation_outcome": "PASS WITH FLAG",
+        "validation_reasons": [
+          "campus_missing"
+        ],
+        "validation_info": [],
+        "created_at": "2026-09-29T07:29:23.281954+00:00"
+      }
+    ]
+  }
+}

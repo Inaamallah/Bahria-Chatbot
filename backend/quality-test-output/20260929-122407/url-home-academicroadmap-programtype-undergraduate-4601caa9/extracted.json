@@ -1,0 +1,2667 @@
+{
+  "doc_id": "url:/home/academicroadmap?programtype=UnderGraduate@v1",
+  "source": {
+    "url": "https://www.bahria.edu.pk/Home/AcademicRoadmap?programType=UnderGraduate",
+    "final_url": "https://www.bahria.edu.pk/Home/AcademicRoadmap?programType=UnderGraduate",
+    "canonical_key": "url:/home/academicroadmap?programtype=UnderGraduate",
+    "content_type": "text/html",
+    "fetched_at": "2026-09-28T16:52:26+05:00",
+    "raw_snapshot": "local://raw/url-home-academicroadmap-programtype-undergraduate-4601caa9/7bf10312eafea32f.html"
+  },
+  "extraction": {
+    "method": "template:bu_standard",
+    "text_source": "html",
+    "ocr": false,
+    "content_hash": "sha256:b401cd20dae08ce2a3b3fbc3b0331b5d1e9de198f1a9695cb4af125dbd95311a",
+    "warnings": []
+  },
+  "title": "Undergraduate Programmes Apply Now",
+  "language": "en",
+  "blocks": [
+    {
+      "id": "b1",
+      "type": "heading",
+      "level": 1,
+      "text": "Undergraduate Programmes Apply Now",
+      "links": [
+        {
+          "text": "Apply Now",
+          "href": "https://cms.bahria.edu.pk/Logins/candidate/Login.aspx"
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "type": "paragraph",
+      "text": "Health Sciences Islamabad Campus +"
+    },
+    {
+      "id": "b3",
+      "type": "nav",
+      "text": "How to apply BUET / Admission Test Subjects Test Exemption Fee Structure Undergraduate BUET Sample/Mock papers",
+      "nav_reason": "link_dense",
+      "links": [
+        {
+          "text": "How to apply",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5550&WebsiteID=1"
+        },
+        {
+          "text": "BUET / Admission Test Subjects",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4663&WebsiteID=1"
+        },
+        {
+          "text": "Test Exemption",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4664&WebsiteID=1"
+        },
+        {
+          "text": "Fee Structure Undergraduate",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4666&WebsiteID=1"
+        },
+        {
+          "text": "BUET Sample/Mock papers",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5038&WebsiteID=1"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "type": "paragraph",
+      "text": "Community Medicine and public health +"
+    },
+    {
+      "id": "b5",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "BS Public Health (BSPH)",
+          "4 Years",
+          "133"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3
+        ],
+        "origin_rows": [
+          1
+        ]
+      },
+      "links": [
+        {
+          "text": "BS Public Health (BSPH)",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=63"
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "type": "paragraph",
+      "text": "Health Sciences Karachi Campus +"
+    },
+    {
+      "id": "b7",
+      "type": "nav",
+      "text": "How to apply BUET / Admission Test Subjects Test Exemption Fee Structure Undergraduate BUET Sample/Mock papers",
+      "nav_reason": "link_dense",
+      "links": [
+        {
+          "text": "How to apply",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5550&WebsiteID=1"
+        },
+        {
+          "text": "BUET / Admission Test Subjects",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4663&WebsiteID=1"
+        },
+        {
+          "text": "Test Exemption",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4664&WebsiteID=1"
+        },
+        {
+          "text": "Fee Structure Undergraduate",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4666&WebsiteID=1"
+        },
+        {
+          "text": "BUET Sample/Mock papers",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5038&WebsiteID=1"
+        }
+      ]
+    },
+    {
+      "id": "b8",
+      "type": "paragraph",
+      "text": "Allied Health Sciences +"
+    },
+    {
+      "id": "b9",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "Bachelor of Science in Human Nutrition and Dietetics",
+          "4 Years",
+          "141"
+        ],
+        [
+          "BS Molecular Medicine",
+          "4 Years",
+          "134"
+        ],
+        [
+          "Post Graduate Diploma (PGD) in Thalassemia Management & Care",
+          "1 Year",
+          "24"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "links": [
+        {
+          "text": "Bachelor of Science in Human Nutrition and Dietetics",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=255"
+        },
+        {
+          "text": "BS Molecular Medicine",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=254"
+        },
+        {
+          "text": "Post Graduate Diploma (PGD) in Thalassemia Management & Care",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=252"
+        }
+      ]
+    },
+    {
+      "id": "b10",
+      "type": "paragraph",
+      "text": "Community Medicine and Public Health +"
+    },
+    {
+      "id": "b11",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "BS Public Health (BSPH)",
+          "4 Years",
+          "133"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3
+        ],
+        "origin_rows": [
+          1
+        ]
+      },
+      "links": [
+        {
+          "text": "BS Public Health (BSPH)",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=64"
+        }
+      ]
+    },
+    {
+      "id": "b12",
+      "type": "paragraph",
+      "text": "Dental Education +"
+    },
+    {
+      "id": "b13",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "BDS",
+          "4 Years",
+          "4"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3
+        ],
+        "origin_rows": [
+          1
+        ]
+      },
+      "links": [
+        {
+          "text": "BDS",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=72"
+        }
+      ]
+    },
+    {
+      "id": "b14",
+      "type": "paragraph",
+      "text": "DPT +"
+    },
+    {
+      "id": "b15",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "DPT – Doctor in Physical Therapy",
+          "5 Years",
+          "188"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3
+        ],
+        "origin_rows": [
+          1
+        ]
+      },
+      "links": [
+        {
+          "text": "DPT – Doctor in Physical Therapy",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=73"
+        }
+      ]
+    },
+    {
+      "id": "b16",
+      "type": "paragraph",
+      "text": "Medical & Dental Sciences +"
+    },
+    {
+      "id": "b17",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "MBBS",
+          "5 Years",
+          "5"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3
+        ],
+        "origin_rows": [
+          1
+        ]
+      },
+      "links": [
+        {
+          "text": "MBBS",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=71"
+        }
+      ]
+    },
+    {
+      "id": "b18",
+      "type": "paragraph",
+      "text": "Medical Lab Technology +"
+    },
+    {
+      "id": "b19",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "BS Medical Laboratory Technology",
+          "4 Year",
+          "4"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3
+        ],
+        "origin_rows": [
+          1
+        ]
+      },
+      "links": [
+        {
+          "text": "BS Medical Laboratory Technology",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=75"
+        }
+      ]
+    },
+    {
+      "id": "b20",
+      "type": "paragraph",
+      "text": "Nursing +"
+    },
+    {
+      "id": "b21",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "BS Nursing",
+          "4 Years",
+          "4"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3
+        ],
+        "origin_rows": [
+          1
+        ]
+      },
+      "links": [
+        {
+          "text": "BS Nursing",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=74"
+        }
+      ]
+    },
+    {
+      "id": "b22",
+      "type": "paragraph",
+      "text": "Islamabad E-8 Campus +"
+    },
+    {
+      "id": "b23",
+      "type": "nav",
+      "text": "How to apply BUET / Admission Test Subjects Test Exemption Fee Structure Undergraduate BUET Sample/Mock papers",
+      "nav_reason": "link_dense",
+      "links": [
+        {
+          "text": "How to apply",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5550&WebsiteID=1"
+        },
+        {
+          "text": "BUET / Admission Test Subjects",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4663&WebsiteID=1"
+        },
+        {
+          "text": "Test Exemption",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4664&WebsiteID=1"
+        },
+        {
+          "text": "Fee Structure Undergraduate",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4666&WebsiteID=1"
+        },
+        {
+          "text": "BUET Sample/Mock papers",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5038&WebsiteID=1"
+        }
+      ]
+    },
+    {
+      "id": "b24",
+      "type": "paragraph",
+      "text": "Accounting & Finance +"
+    },
+    {
+      "id": "b25",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "BS Accounting and Finance",
+          "4 Years",
+          "138"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3
+        ],
+        "origin_rows": [
+          1
+        ]
+      },
+      "links": [
+        {
+          "text": "BS Accounting and Finance",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=18"
+        }
+      ]
+    },
+    {
+      "id": "b26",
+      "type": "paragraph",
+      "text": "Computer Science +"
+    },
+    {
+      "id": "b27",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "BS Artificial Intelligence",
+          "4 Years",
+          "136"
+        ],
+        [
+          "BS Computational Mathematics with Artificial Intelligence",
+          "4 Years",
+          "140"
+        ],
+        [
+          "BS Computer Science",
+          "4 Years",
+          "132"
+        ],
+        [
+          "BS Information Technology",
+          "4 Years",
+          "136"
+        ],
+        [
+          "Post Graduate Diploma in Artificial General Intelligence (PGD-AGI)",
+          "1 Year",
+          "18"
+        ],
+        [
+          "Post Graduate Diploma in Data Engineering and Predictive Analytics",
+          "1 Year",
+          "18"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "links": [
+        {
+          "text": "BS Artificial Intelligence",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=44"
+        },
+        {
+          "text": "BS Computational Mathematics with Artificial Intelligence",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=234"
+        },
+        {
+          "text": "BS Computer Science",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=41"
+        },
+        {
+          "text": "BS Information Technology",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=46"
+        },
+        {
+          "text": "Post Graduate Diploma in Artificial General Intelligence (PGD-AGI)",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=239"
+        },
+        {
+          "text": "Post Graduate Diploma in Data Engineering and Predictive Analytics",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=240"
+        }
+      ]
+    },
+    {
+      "id": "b28",
+      "type": "paragraph",
+      "text": "Economics +"
+    },
+    {
+      "id": "b29",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "BS Economics",
+          "4 Years",
+          "133"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3
+        ],
+        "origin_rows": [
+          1
+        ]
+      },
+      "links": [
+        {
+          "text": "BS Economics",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=20"
+        }
+      ]
+    },
+    {
+      "id": "b30",
+      "type": "paragraph",
+      "text": "Hospitality and Tourism Management (BU-Hashoo School of Hospitality Management) +"
+    },
+    {
+      "id": "b31",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "BS Hospitality and Tourism Management",
+          "4 Years",
+          "138"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3
+        ],
+        "origin_rows": [
+          1
+        ]
+      },
+      "links": [
+        {
+          "text": "BS Hospitality and Tourism Management",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=188"
+        }
+      ]
+    },
+    {
+      "id": "b32",
+      "type": "paragraph",
+      "text": "Humanities & Social Sciences +"
+    },
+    {
+      "id": "b33",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "Bachelor in Social Sciences",
+          "4 Years",
+          "138"
+        ],
+        [
+          "Bachelor of Studies in English",
+          "4 Years",
+          "136"
+        ],
+        [
+          "BS Development Studies",
+          "4 Years",
+          "131"
+        ],
+        [
+          "BS International Relations",
+          "4 Years",
+          "131"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "links": [
+        {
+          "text": "Bachelor in Social Sciences",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=57"
+        },
+        {
+          "text": "Bachelor of Studies in English",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=61"
+        },
+        {
+          "text": "BS Development Studies",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=67"
+        },
+        {
+          "text": "BS International Relations",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=66"
+        }
+      ]
+    },
+    {
+      "id": "b34",
+      "type": "paragraph",
+      "text": "Islamic Studies +"
+    },
+    {
+      "id": "b35",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "BS (Islamic Studies)",
+          "4 Years",
+          "4"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3
+        ],
+        "origin_rows": [
+          1
+        ]
+      },
+      "links": [
+        {
+          "text": "BS (Islamic Studies)",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=81"
+        }
+      ]
+    },
+    {
+      "id": "b36",
+      "type": "paragraph",
+      "text": "Law +"
+    },
+    {
+      "id": "b37",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "Bachelor of Laws",
+          "4 Years",
+          "146"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3
+        ],
+        "origin_rows": [
+          1
+        ]
+      },
+      "links": [
+        {
+          "text": "Bachelor of Laws",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=77"
+        }
+      ]
+    },
+    {
+      "id": "b38",
+      "type": "paragraph",
+      "text": "Management Studies +"
+    },
+    {
+      "id": "b39",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "BS in Business Analytics",
+          "4 Years",
+          "139"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3
+        ],
+        "origin_rows": [
+          1
+        ]
+      },
+      "links": [
+        {
+          "text": "BS in Business Analytics",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=233"
+        }
+      ]
+    },
+    {
+      "id": "b40",
+      "type": "paragraph",
+      "text": "Marketing & Business +"
+    },
+    {
+      "id": "b41",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "Bachelor in Business Administration",
+          "4 Years",
+          "135"
+        ],
+        [
+          "Bachelor in Business Administration",
+          "2 Years",
+          "76"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2
+        ]
+      },
+      "links": [
+        {
+          "text": "Bachelor in Business Administration",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=27"
+        },
+        {
+          "text": "Bachelor in Business Administration",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=29"
+        }
+      ]
+    },
+    {
+      "id": "b42",
+      "type": "paragraph",
+      "text": "Media Studies +"
+    },
+    {
+      "id": "b43",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "Bachelor of Studies in Media & Communication Studies",
+          "4 Years",
+          "136"
+        ],
+        [
+          "BS Television Broadcasting & Digital Media",
+          "4 Years",
+          "4"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2
+        ]
+      },
+      "links": [
+        {
+          "text": "Bachelor of Studies in Media & Communication Studies",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=78"
+        },
+        {
+          "text": "BS Television Broadcasting & Digital Media",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=80"
+        }
+      ]
+    },
+    {
+      "id": "b44",
+      "type": "paragraph",
+      "text": "Project Management & Supply Chain Management +"
+    },
+    {
+      "id": "b45",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "BS Supply Chain Management",
+          "4 Years",
+          "135"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3
+        ],
+        "origin_rows": [
+          1
+        ]
+      },
+      "links": [
+        {
+          "text": "BS Supply Chain Management",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=23"
+        }
+      ]
+    },
+    {
+      "id": "b46",
+      "type": "paragraph",
+      "text": "Psychology +"
+    },
+    {
+      "id": "b47",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "Advance Diploma in Clinical Psychology (ADCP)",
+          "1 Year",
+          "30"
+        ],
+        [
+          "BS Psychology",
+          "4 Years",
+          "134"
+        ],
+        [
+          "BS Psychology (Clinical Psychology)",
+          "4 Years",
+          "134"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "links": [
+        {
+          "text": "Advance Diploma in Clinical Psychology (ADCP)",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=257"
+        },
+        {
+          "text": "BS Psychology",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=56"
+        },
+        {
+          "text": "BS Psychology (Clinical Psychology)",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=225"
+        }
+      ]
+    },
+    {
+      "id": "b48",
+      "type": "paragraph",
+      "text": "Islamabad H-11 Campus +"
+    },
+    {
+      "id": "b49",
+      "type": "nav",
+      "text": "How to apply BUET / Admission Test Subjects Test Exemption Fee Structure Undergraduate BUET Sample/Mock papers",
+      "nav_reason": "link_dense",
+      "links": [
+        {
+          "text": "How to apply",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5550&WebsiteID=1"
+        },
+        {
+          "text": "BUET / Admission Test Subjects",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4663&WebsiteID=1"
+        },
+        {
+          "text": "Test Exemption",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4664&WebsiteID=1"
+        },
+        {
+          "text": "Fee Structure Undergraduate",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4666&WebsiteID=1"
+        },
+        {
+          "text": "BUET Sample/Mock papers",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5038&WebsiteID=1"
+        }
+      ]
+    },
+    {
+      "id": "b50",
+      "type": "paragraph",
+      "text": "Computer Engineering +"
+    },
+    {
+      "id": "b51",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "Bachelor of Computer Engineering (BCE)",
+          "4 Years",
+          "140"
+        ],
+        [
+          "Post Graduate Diploma in IC Design",
+          "1 Year",
+          "18"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2
+        ]
+      },
+      "links": [
+        {
+          "text": "Bachelor of Computer Engineering (BCE)",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=39"
+        },
+        {
+          "text": "Post Graduate Diploma in IC Design",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=246"
+        }
+      ]
+    },
+    {
+      "id": "b52",
+      "type": "paragraph",
+      "text": "Computer Science +"
+    },
+    {
+      "id": "b53",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "Associate Degree - Computing",
+          "2 Years",
+          "74"
+        ],
+        [
+          "BS Artificial Intelligence",
+          "4 Years",
+          "136"
+        ],
+        [
+          "BS Computer Science",
+          "4 Years",
+          "132"
+        ],
+        [
+          "Post Graduate Diploma in Generative Artificial Intelligence",
+          "1 Year",
+          "18"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "links": [
+        {
+          "text": "Associate Degree - Computing",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=183"
+        },
+        {
+          "text": "BS Artificial Intelligence",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=184"
+        },
+        {
+          "text": "BS Computer Science",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=181"
+        },
+        {
+          "text": "Post Graduate Diploma in Generative Artificial Intelligence",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=241"
+        }
+      ]
+    },
+    {
+      "id": "b54",
+      "type": "paragraph",
+      "text": "Earth & Environmental Sciences +"
+    },
+    {
+      "id": "b55",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "BS Environmental Science",
+          "4 Years",
+          "138"
+        ],
+        [
+          "BS Geology",
+          "4 Years",
+          "141"
+        ],
+        [
+          "BS Geophysics",
+          "4 Years",
+          "141"
+        ],
+        [
+          "BS Remote Sensing & GIS",
+          "4 Years",
+          "137"
+        ],
+        [
+          "Post Graduate Diploma in Applied Geospatial Technologies",
+          "1 Year",
+          "18"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "links": [
+        {
+          "text": "BS Environmental Science",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=50"
+        },
+        {
+          "text": "BS Geology",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=53"
+        },
+        {
+          "text": "BS Geophysics",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=52"
+        },
+        {
+          "text": "BS Remote Sensing & GIS",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=182"
+        },
+        {
+          "text": "Post Graduate Diploma in Applied Geospatial Technologies",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=250"
+        }
+      ]
+    },
+    {
+      "id": "b56",
+      "type": "paragraph",
+      "text": "Electrical Engineering +"
+    },
+    {
+      "id": "b57",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "Bachelor of Electrical Engineering (BEE)",
+          "4 Years",
+          "140"
+        ],
+        [
+          "BS Robotics and Intelligent Systems",
+          "4 Years",
+          "137"
+        ],
+        [
+          "Post Graduate Diploma in Electrical Power Systems",
+          "1 Year",
+          "18"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "links": [
+        {
+          "text": "Bachelor of Electrical Engineering (BEE)",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=33"
+        },
+        {
+          "text": "BS Robotics and Intelligent Systems",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=36"
+        },
+        {
+          "text": "Post Graduate Diploma in Electrical Power Systems",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=248"
+        }
+      ]
+    },
+    {
+      "id": "b58",
+      "type": "paragraph",
+      "text": "Psychology +"
+    },
+    {
+      "id": "b59",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "Advance Diploma in Clinical Psychology (ADCP)",
+          "1 Year",
+          "30"
+        ],
+        [
+          "Advanced Diploma in Infant, Child and Adolescent Mental Health",
+          "1 Years",
+          "24"
+        ],
+        [
+          "BS Psychology",
+          "4 Years",
+          "134"
+        ],
+        [
+          "BS Psychology (Clinical Psychology)",
+          "4 Years",
+          "134"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "links": [
+        {
+          "text": "Advance Diploma in Clinical Psychology (ADCP)",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=258"
+        },
+        {
+          "text": "Advanced Diploma in Infant, Child and Adolescent Mental Health",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=133"
+        },
+        {
+          "text": "BS Psychology",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=179"
+        },
+        {
+          "text": "BS Psychology (Clinical Psychology)",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=226"
+        }
+      ]
+    },
+    {
+      "id": "b60",
+      "type": "paragraph",
+      "text": "Software Engineering +"
+    },
+    {
+      "id": "b61",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "Bachelor of Software Engineering (BSE)",
+          "4 Years",
+          "139"
+        ],
+        [
+          "Post Graduate Diploma in DevOps",
+          "1 Year",
+          "18"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2
+        ]
+      },
+      "links": [
+        {
+          "text": "Bachelor of Software Engineering (BSE)",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=37"
+        },
+        {
+          "text": "Post Graduate Diploma in DevOps",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=244"
+        }
+      ]
+    },
+    {
+      "id": "b62",
+      "type": "paragraph",
+      "text": "Karachi Campus +"
+    },
+    {
+      "id": "b63",
+      "type": "nav",
+      "text": "How to apply BUET / Admission Test Subjects Test Exemption Fee Structure Undergraduate BUET Sample/Mock papers",
+      "nav_reason": "link_dense",
+      "links": [
+        {
+          "text": "How to apply",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5550&WebsiteID=1"
+        },
+        {
+          "text": "BUET / Admission Test Subjects",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4663&WebsiteID=1"
+        },
+        {
+          "text": "Test Exemption",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4664&WebsiteID=1"
+        },
+        {
+          "text": "Fee Structure Undergraduate",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4666&WebsiteID=1"
+        },
+        {
+          "text": "BUET Sample/Mock papers",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5038&WebsiteID=1"
+        }
+      ]
+    },
+    {
+      "id": "b64",
+      "type": "paragraph",
+      "text": "Business Studies +"
+    },
+    {
+      "id": "b65",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "ADP Business Administration",
+          "2 Years",
+          "72"
+        ],
+        [
+          "Bachelor in Business Administration",
+          "4 Years",
+          "135"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2
+        ]
+      },
+      "links": [
+        {
+          "text": "ADP Business Administration",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=224"
+        },
+        {
+          "text": "Bachelor in Business Administration",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=28"
+        }
+      ]
+    },
+    {
+      "id": "b66",
+      "type": "paragraph",
+      "text": "Computer Engineering +"
+    },
+    {
+      "id": "b67",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "Bachelor of Computer Engineering (BCE)",
+          "4 Years",
+          "140"
+        ],
+        [
+          "Post Graduate Diploma in IC Design",
+          "1 Year",
+          "18"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2
+        ]
+      },
+      "links": [
+        {
+          "text": "Bachelor of Computer Engineering (BCE)",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=40"
+        },
+        {
+          "text": "Post Graduate Diploma in IC Design",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=247"
+        }
+      ]
+    },
+    {
+      "id": "b68",
+      "type": "paragraph",
+      "text": "Computer Science +"
+    },
+    {
+      "id": "b69",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "Associate Degree - Computing (Evening)",
+          "2 years",
+          "74"
+        ],
+        [
+          "BS Artificial Intelligence",
+          "4 Years",
+          "136"
+        ],
+        [
+          "BS Computer Science",
+          "4 Years",
+          "132"
+        ],
+        [
+          "BS Information Technology",
+          "4 Years",
+          "136"
+        ],
+        [
+          "Post Graduate Diploma in Generative Artificial Intelligence",
+          "1 Year",
+          "18"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "links": [
+        {
+          "text": "Associate Degree - Computing (Evening)",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=238"
+        },
+        {
+          "text": "BS Artificial Intelligence",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=45"
+        },
+        {
+          "text": "BS Computer Science",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=42"
+        },
+        {
+          "text": "BS Information Technology",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=47"
+        },
+        {
+          "text": "Post Graduate Diploma in Generative Artificial Intelligence",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=242"
+        }
+      ]
+    },
+    {
+      "id": "b70",
+      "type": "paragraph",
+      "text": "Earth & Environmental Sciences +"
+    },
+    {
+      "id": "b71",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "BS Environmental Science",
+          "4 Years",
+          "138"
+        ],
+        [
+          "BS Geosciences",
+          "4 Years",
+          "135"
+        ],
+        [
+          "BS Remote Sensing & GIS",
+          "4 Years",
+          "137"
+        ],
+        [
+          "Post Graduate Diploma in Applied Geospatial Technologies",
+          "1 Year",
+          "18"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "links": [
+        {
+          "text": "BS Environmental Science",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=51"
+        },
+        {
+          "text": "BS Geosciences",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=54"
+        },
+        {
+          "text": "BS Remote Sensing & GIS",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=55"
+        },
+        {
+          "text": "Post Graduate Diploma in Applied Geospatial Technologies",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=251"
+        }
+      ]
+    },
+    {
+      "id": "b72",
+      "type": "paragraph",
+      "text": "Electrical Engineering +"
+    },
+    {
+      "id": "b73",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "Bachelor of Electrical Engineering (BEE)",
+          "4 Years",
+          "140"
+        ],
+        [
+          "BS Robotics and Intelligent Systems",
+          "4 Years",
+          "137"
+        ],
+        [
+          "Post Graduate Diploma in Electrical Power Systems",
+          "1 Year",
+          "18"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "links": [
+        {
+          "text": "Bachelor of Electrical Engineering (BEE)",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=35"
+        },
+        {
+          "text": "BS Robotics and Intelligent Systems",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=34"
+        },
+        {
+          "text": "Post Graduate Diploma in Electrical Power Systems",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=249"
+        }
+      ]
+    },
+    {
+      "id": "b74",
+      "type": "paragraph",
+      "text": "Humanities & Social Sciences +"
+    },
+    {
+      "id": "b75",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "Bachelor in Social Sciences",
+          "4 Years",
+          "138"
+        ],
+        [
+          "Bachelor of Studies in English",
+          "4 Years",
+          "136"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2
+        ]
+      },
+      "links": [
+        {
+          "text": "Bachelor in Social Sciences",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=60"
+        },
+        {
+          "text": "Bachelor of Studies in English",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=62"
+        }
+      ]
+    },
+    {
+      "id": "b76",
+      "type": "paragraph",
+      "text": "Islamic Studies +"
+    },
+    {
+      "id": "b77",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "BS (Islamic Studies)",
+          "4 Years",
+          "4"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3
+        ],
+        "origin_rows": [
+          1
+        ]
+      },
+      "links": [
+        {
+          "text": "BS (Islamic Studies)",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=82"
+        }
+      ]
+    },
+    {
+      "id": "b78",
+      "type": "paragraph",
+      "text": "Management Studies +"
+    },
+    {
+      "id": "b79",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "BS Accounting and Finance",
+          "4 Years",
+          "138"
+        ],
+        [
+          "BS in Business Analytics",
+          "4 Years",
+          "139"
+        ],
+        [
+          "BS in Economics and Finance",
+          "4 Years",
+          "144"
+        ],
+        [
+          "BS Supply Chain Management",
+          "4 Years",
+          "135"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "links": [
+        {
+          "text": "BS Accounting and Finance",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=19"
+        },
+        {
+          "text": "BS in Business Analytics",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=22"
+        },
+        {
+          "text": "BS in Economics and Finance",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=21"
+        },
+        {
+          "text": "BS Supply Chain Management",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=24"
+        }
+      ]
+    },
+    {
+      "id": "b80",
+      "type": "paragraph",
+      "text": "Maritime Sciences +"
+    },
+    {
+      "id": "b81",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "BS (Coastal and Marine Sciences)",
+          "4 Years",
+          "135"
+        ],
+        [
+          "BS Maritime Business and Management",
+          "2 Years",
+          "78"
+        ],
+        [
+          "BS Maritime Business and Management",
+          "4 Years",
+          "135"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "links": [
+        {
+          "text": "BS (Coastal and Marine Sciences)",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=70"
+        },
+        {
+          "text": "BS Maritime Business and Management",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=68"
+        },
+        {
+          "text": "BS Maritime Business and Management",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=69"
+        }
+      ]
+    },
+    {
+      "id": "b82",
+      "type": "paragraph",
+      "text": "Media Studies +"
+    },
+    {
+      "id": "b83",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "Bachelor of Studies in Media & Communication Studies",
+          "4 Years",
+          "136"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3
+        ],
+        "origin_rows": [
+          1
+        ]
+      },
+      "links": [
+        {
+          "text": "Bachelor of Studies in Media & Communication Studies",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=79"
+        }
+      ]
+    },
+    {
+      "id": "b84",
+      "type": "paragraph",
+      "text": "Software Engineering +"
+    },
+    {
+      "id": "b85",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "Bachelor of Software Engineering (BSE)",
+          "4 Years",
+          "139"
+        ],
+        [
+          "Post Graduate Diploma in DevOps",
+          "1 Year",
+          "18"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2
+        ]
+      },
+      "links": [
+        {
+          "text": "Bachelor of Software Engineering (BSE)",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=38"
+        },
+        {
+          "text": "Post Graduate Diploma in DevOps",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=245"
+        }
+      ]
+    },
+    {
+      "id": "b86",
+      "type": "paragraph",
+      "text": "Institute of Professional Psychology Karachi Campus +"
+    },
+    {
+      "id": "b87",
+      "type": "nav",
+      "text": "How to apply BUET / Admission Test Subjects Test Exemption Fee Structure Undergraduate BUET Sample/Mock papers",
+      "nav_reason": "link_dense",
+      "links": [
+        {
+          "text": "How to apply",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5550&WebsiteID=1"
+        },
+        {
+          "text": "BUET / Admission Test Subjects",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4663&WebsiteID=1"
+        },
+        {
+          "text": "Test Exemption",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4664&WebsiteID=1"
+        },
+        {
+          "text": "Fee Structure Undergraduate",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4666&WebsiteID=1"
+        },
+        {
+          "text": "BUET Sample/Mock papers",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5038&WebsiteID=1"
+        }
+      ]
+    },
+    {
+      "id": "b88",
+      "type": "paragraph",
+      "text": "IPP +"
+    },
+    {
+      "id": "b89",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "BS Psychology",
+          "4 Years",
+          "134"
+        ],
+        [
+          "BS Psychology (Clinical Psychology)",
+          "4 Years",
+          "134"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2
+        ]
+      },
+      "links": [
+        {
+          "text": "BS Psychology",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=58"
+        },
+        {
+          "text": "BS Psychology (Clinical Psychology)",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=186"
+        }
+      ]
+    },
+    {
+      "id": "b90",
+      "type": "paragraph",
+      "text": "Lahore Campus +"
+    },
+    {
+      "id": "b91",
+      "type": "nav",
+      "text": "How to apply BUET / Admission Test Subjects Test Exemption Fee Structure Undergraduate BUET Sample/Mock papers",
+      "nav_reason": "link_dense",
+      "links": [
+        {
+          "text": "How to apply",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5550&WebsiteID=1"
+        },
+        {
+          "text": "BUET / Admission Test Subjects",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4663&WebsiteID=1"
+        },
+        {
+          "text": "Test Exemption",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4664&WebsiteID=1"
+        },
+        {
+          "text": "Fee Structure Undergraduate",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4666&WebsiteID=1"
+        },
+        {
+          "text": "BUET Sample/Mock papers",
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5038&WebsiteID=1"
+        }
+      ]
+    },
+    {
+      "id": "b92",
+      "type": "paragraph",
+      "text": "Department of Computer Science +"
+    },
+    {
+      "id": "b93",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "Associate Degree - Computing",
+          "2 Years",
+          "74"
+        ],
+        [
+          "BS Artificial Intelligence",
+          "4 Years",
+          "136"
+        ],
+        [
+          "BS Computer Science",
+          "4 Years",
+          "132"
+        ],
+        [
+          "BS Information Technology",
+          "4 Years",
+          "136"
+        ],
+        [
+          "Post Graduate Diploma in Generative Artificial Intelligence",
+          "1 Year",
+          "18"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "links": [
+        {
+          "text": "Associate Degree - Computing",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=49"
+        },
+        {
+          "text": "BS Artificial Intelligence",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=189"
+        },
+        {
+          "text": "BS Computer Science",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=43"
+        },
+        {
+          "text": "BS Information Technology",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=48"
+        },
+        {
+          "text": "Post Graduate Diploma in Generative Artificial Intelligence",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=243"
+        }
+      ]
+    },
+    {
+      "id": "b94",
+      "type": "paragraph",
+      "text": "Department of Management Science +"
+    },
+    {
+      "id": "b95",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "ADP Business Administration",
+          "2 Years",
+          "72"
+        ],
+        [
+          "Bachelor in Business Administration",
+          "4 Years",
+          "135"
+        ],
+        [
+          "Bachelor in Business Administration",
+          "2 Years",
+          "76"
+        ],
+        [
+          "Bachelor in Business and Information Technology",
+          "4 Years",
+          "140"
+        ],
+        [
+          "Bachelor of Studies in English",
+          "4 Years",
+          "136"
+        ],
+        [
+          "BS in Business Analytics",
+          "4 Years",
+          "139"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "links": [
+        {
+          "text": "ADP Business Administration",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=26"
+        },
+        {
+          "text": "Bachelor in Business Administration",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=30"
+        },
+        {
+          "text": "Bachelor in Business Administration",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=31"
+        },
+        {
+          "text": "Bachelor in Business and Information Technology",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=32"
+        },
+        {
+          "text": "Bachelor of Studies in English",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=177"
+        },
+        {
+          "text": "BS in Business Analytics",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=232"
+        }
+      ]
+    },
+    {
+      "id": "b96",
+      "type": "paragraph",
+      "text": "Department of Professional Psychology +"
+    },
+    {
+      "id": "b97",
+      "type": "table",
+      "caption": null,
+      "title_rows": [],
+      "header": [
+        "Program Title",
+        "Duration",
+        "Credit Hours"
+      ],
+      "rows": [
+        [
+          "Advance Diploma in Clinical Psychology (ADCP)",
+          "1 Year",
+          "30"
+        ],
+        [
+          "BS Psychology",
+          "4 Years",
+          "134"
+        ],
+        [
+          "BS Psychology (Clinical Psychology)",
+          "4 Years",
+          "134"
+        ]
+      ],
+      "grid_meta": {
+        "header_rows": 1,
+        "title_rows": 0,
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "full_width_rows": [],
+        "cells_written": [
+          3,
+          3,
+          3
+        ],
+        "origin_rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "links": [
+        {
+          "text": "Advance Diploma in Clinical Psychology (ADCP)",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=259"
+        },
+        {
+          "text": "BS Psychology",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=59"
+        },
+        {
+          "text": "BS Psychology (Clinical Psychology)",
+          "href": "https://www.bahria.edu.pk/Home/AcademicRoadmapDetails?roadmapId=227"
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

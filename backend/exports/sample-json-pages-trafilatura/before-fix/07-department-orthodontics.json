@@ -1,0 +1,38 @@
+{
+  "title": "Bahria University",
+  "blocks": [
+    {
+      "id": "b1",
+      "text": "DEPARTMENT OF ORTHODONTICS\nProfessor Dr. Tabassum Ahsan\nBDS, FCPS\nHead of Orthodontics\nOVERVIEW\nThe study of Orthodontics provides an in-depth education in the biological, biomechanical and surgical treatment principles related to Orthodontics. The subject aims to present a comprehensive understanding of the knowledge and treatment of jaw discrepancies, crowding of teeth, increased space between teeth, extra or missing teeth, thumb sucking, tongue thrusting habits, premature loss of primary or permanent teeth and cleft palate. It would allow the students to diagnose and prepare treatment plans and deliver basic orthodontic health care services.\nThe department includes an orthodontic OPD, reception and waiting area, sufficiently equipped clinical laboratory for appliance construction, plaster work and a cephalometric tracing room. The purpose of teaching this subject at an undergraduate level at BUMDC is to provide students with a balanced academic and clinical experience in the domain of Orthodontics in order to develop comprehensive scientific competence.",
+      "type": "paragraph"
+    }
+  ],
+  "doc_id": "page:4581@v1",
+  "source": {
+    "url": "https://www.bahria.edu.pk/PAGE/PageTemplate4?pageContentId=4581&WEBSITEID=5",
+    "final_url": "https://www.bahria.edu.pk/PAGE/PageTemplate4?pageContentId=4581&WEBSITEID=5",
+    "fetched_at": "2026-10-12T23:01:37+05:00",
+    "content_type": "text/html",
+    "raw_snapshot": "s3://bahria-raw-files/www.bahria.edu.pk/pages/bahria-university__page-4581/2026-10-12_23-01__version-1.html",
+    "canonical_key": "page:4581"
+  },
+  "language": "en",
+  "warnings": [
+    "no_template_match",
+    "fallback_trafilatura_used",
+    "needs_js: empty_section_after_heading: BU Documentary",
+    "rendered_with_playwright"
+  ],
+  "extraction": {
+    "ocr": false,
+    "method": "fallback:trafilatura",
+    "warnings": [
+      "no_template_match",
+      "fallback_trafilatura_used",
+      "needs_js: empty_section_after_heading: BU Documentary",
+      "rendered_with_playwright"
+    ],
+    "text_source": "html",
+    "content_hash": "sha256:00d9fea9f65b4290d963f06045050d5e8fe949564e7f4f278b9c6ce7a34310d7"
+  }
+}

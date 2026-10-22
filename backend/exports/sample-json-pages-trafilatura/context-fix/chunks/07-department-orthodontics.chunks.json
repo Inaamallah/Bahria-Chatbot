@@ -1,0 +1,46 @@
+[
+  {
+    "chunk_id": "page:4581#c1",
+    "position": 1,
+    "kind": "text",
+    "recipe": "whole_page",
+    "breadcrumb": "Karachi Campus > DEPARTMENT OF ORTHODONTICS",
+    "body_words": 148,
+    "blocks": [
+      "b2",
+      "b3",
+      "b4",
+      "b6",
+      "b8"
+    ],
+    "text": "Karachi Campus > DEPARTMENT OF ORTHODONTICS\n\nProfessor Dr. Tabassum Ahsan\nBDS, FCPS\nHead of Orthodontics\nOVERVIEW:\nThe study of Orthodontics provides an in-depth education in the biological, biomechanical and surgical treatment principles related to Orthodontics. The subject aims to present a comprehensive understanding of the knowledge and treatment of jaw discrepancies, crowding of teeth, increased space between teeth, extra or missing teeth, thumb sucking, tongue thrusting habits, premature loss of primary or permanent teeth and cleft palate. It would allow the students to diagnose and prepare treatment plans and deliver basic orthodontic health care services.\nThe department includes an orthodontic OPD, reception and waiting area, sufficiently equipped clinical laboratory for appliance construction, plaster work and a cephalometric tracing room. The purpose of teaching this subject at an undergraduate level at BUMDC is to provide students with a balanced academic and clinical experience in the domain of Orthodontics in order to develop comprehensive scientific competence.",
+    "meta": {
+      "ocr": false,
+      "url": "https://www.bahria.edu.pk/PAGE/PageTemplate4?pageContentId=4581&WEBSITEID=5",
+      "gaps": [],
+      "part": 1,
+      "parts": 1,
+      "terms": [],
+      "title": "DEPARTMENT OF ORTHODONTICS",
+      "campus": "KHI",
+      "recipe": "whole_page",
+      "clauses": null,
+      "campuses": null,
+      "language": "en",
+      "page_type": "general",
+      "pdf_pages": null,
+      "department": null,
+      "source_key": "page:4581",
+      "table_rows": null,
+      "title_from": "page",
+      "term_status": null,
+      "content_hash": "sha256:6ab2f77291ad72058644c195fa1bce0a63fee41355814ceb5c03cb1e8d662c26",
+      "last_checked": "2026-10-12T18:01:37+00:00",
+      "page_version": 2,
+      "campus_source": "sub-site",
+      "overlap_words": 0,
+      "linked_from_campus": null,
+      "table_titles_repeated": null
+    }
+  }
+]

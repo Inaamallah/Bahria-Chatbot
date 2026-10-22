@@ -1,0 +1,59 @@
+{
+  "doc_id": "url:/page/jobspage?jobcontentid=1@v1",
+  "source": {
+    "url": "https://www.bahria.edu.pk/page/JobsPage?websiteId=1&jobContentId=1",
+    "final_url": "https://www.bahria.edu.pk/page/JobsPage?websiteId=1&jobContentId=1",
+    "canonical_key": "url:/page/jobspage?jobcontentid=1",
+    "content_type": "text/html",
+    "fetched_at": "2026-09-28T16:51:38+05:00",
+    "raw_snapshot": "local://raw/url_page_jobspage_jobcontentid_1_937b12cf/1da77a1372df7ee8.html"
+  },
+  "extraction": {
+    "method": "fallback:trafilatura",
+    "text_source": "html",
+    "ocr": false,
+    "content_hash": "sha256:5cbe4a2890dcc6302b689b7efc7ba3db11f35ebd6409599d773c2b1b3edeb423",
+    "warnings": [
+      "failed_safety_checks: has_h1, no_footer_canary",
+      "fallback_trafilatura_used"
+    ]
+  },
+  "title": "Bahria University",
+  "language": "en",
+  "blocks": [
+    {
+      "id": "b1",
+      "type": "paragraph",
+      "text": "Job Title"
+    },
+    {
+      "id": "b2",
+      "type": "paragraph",
+      "text": "Last Date"
+    },
+    {
+      "id": "b3",
+      "type": "paragraph",
+      "text": "12 Oct 2026"
+    },
+    {
+      "id": "b4",
+      "type": "paragraph",
+      "text": "30 Sep 2026"
+    },
+    {
+      "id": "b5",
+      "type": "paragraph",
+      "text": "28 Sep 2026"
+    },
+    {
+      "id": "b6",
+      "type": "paragraph",
+      "text": "Director Human Resource Bahria University E-8 Shangrila Road, Islamabad. Tel: Direct: 051-9263176, Exch: 051-9260002, Ext: 2076"
+    }
+  ],
+  "warnings": [
+    "failed_safety_checks: has_h1, no_footer_canary",
+    "fallback_trafilatura_used"
+  ]
+}

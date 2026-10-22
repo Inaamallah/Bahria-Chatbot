@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import pytest
 
-from data_collection.crawling.link_finder import FoundLink, decide, links_in_html, links_in_pdf
+from ingestion.crawl.link_finder import FoundLink, decide, links_in_html, links_in_pdf
 
 BASE = "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=1&websiteId=1"
 PAGE = """<html><head><meta http-equiv="refresh" content="30; url=/page/PageTemplate4?pageContentId=90">

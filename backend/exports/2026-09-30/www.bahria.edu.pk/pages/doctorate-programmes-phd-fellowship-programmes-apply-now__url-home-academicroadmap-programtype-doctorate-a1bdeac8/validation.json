@@ -1,0 +1,317 @@
+{
+  "rows": [
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 0,
+      "label": "PhD Health Sciences · HSK · Medical & Dental Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 1,
+      "label": "PhD Computer Science · E8 · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 2,
+      "label": "PhD Mathematics · E8 · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 3,
+      "label": "PhD Economics · E8 · Economics",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 4,
+      "label": "PhD Management Sciences · E8 · HR & Management",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 5,
+      "label": "PhD International Relations · E8 · Humanities & Social Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 6,
+      "label": "PhD (Islamic Studies) · E8 · Islamic Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 7,
+      "label": "PhD (Law) · E8 · Law",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 8,
+      "label": "PhD (Media Studies) · E8 · Media Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 9,
+      "label": "PhD in Project Management · E8 · Project Management & Supply Chain Management",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 10,
+      "label": "PhD (Clinical Psychology, Educational Psychology, Organizational Psychology) · E8 · Psychology",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 11,
+      "label": "PhD Computer Engineering · H11 · Computer Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 12,
+      "label": "PhD ARTIFICIAL INTELLIGENCE · H11 · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 13,
+      "label": "PhD (Environmental Sciences) · H11 · Earth & Environmental Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 14,
+      "label": "PhD Geology · H11 · Earth & Environmental Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 15,
+      "label": "PhD Geophysics · H11 · Earth & Environmental Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 16,
+      "label": "PhD Electrical Engineering · H11 · Electrical Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 17,
+      "label": "PhD Software Engineering · H11 · Software Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 18,
+      "label": "PhD Computer Science · KHI · Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 19,
+      "label": "PhD (Environmental Sciences) · KHI · Earth & Environmental Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 20,
+      "label": "PhD Geophysics · KHI · Earth & Environmental Sciences",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 21,
+      "label": "PhD Electrical Engineering · KHI · Electrical Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 22,
+      "label": "PhD (Islamic Studies) · KHI · Islamic Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 23,
+      "label": "PhD · KHI · Management Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 24,
+      "label": "PhD Management Sciences · KHI · Management Studies",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 25,
+      "label": "PhD Software Engineering · KHI · Software Engineering",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 26,
+      "label": "PhD (Professional Psychology, Educational Psychology, Organizational Psychology) · IPP · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 27,
+      "label": "PhD Computer Science · LHR · Department of Computer Science",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "programme_row",
+      "index": 28,
+      "label": "PhD Management Sciences · LHR · Department of Management Science",
+      "outcome": "PASS",
+      "reasons": []
+    }
+  ],
+  "checks": [
+    {
+      "ran": false,
+      "check": "Maths adds up (tuition = rate x credit hours; total = tuition + misc)",
+      "detail": "all fee rows add up",
+      "outcome": null
+    },
+    {
+      "ran": false,
+      "check": "Sensible range (per-credit-hour fee 1,000–50,000)",
+      "detail": "",
+      "outcome": null
+    },
+    {
+      "ran": false,
+      "check": "Big jump (> 30% since last version)",
+      "detail": "no previous version to compare",
+      "outcome": null
+    },
+    {
+      "ran": true,
+      "check": "Empty page (0 rows on a watched page)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Layout changed (expected columns missing / columns differ from last version)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": false,
+      "check": "Duplicate term (two pages claim the same term)",
+      "detail": "",
+      "outcome": null
+    },
+    {
+      "ran": true,
+      "check": "Personal data scan",
+      "detail": "no personal-data pattern found",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Missing values",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Main content from the template rule (not the fallback)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Page does not need JavaScript",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": false,
+      "check": "OCR text: numbers need human approval",
+      "detail": "text came from OCR; 29 fact row(s) held",
+      "outcome": null
+    },
+    {
+      "ran": false,
+      "check": "First version of a new critical page",
+      "detail": "earlier version exists",
+      "outcome": null
+    }
+  ],
+  "searchable": true,
+  "page_outcome": "PASS",
+  "page_reasons": [],
+  "publish_gate": {
+    "needs_one_time_human_approval": false,
+    "first_version_of_new_critical_page": false
+  }
+}

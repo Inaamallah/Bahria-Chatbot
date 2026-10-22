@@ -1,0 +1,134 @@
+{
+  "title": "Vision & Mission",
+  "blocks": [
+    {
+      "id": "b1",
+      "text": "Vision & Mission",
+      "type": "heading",
+      "level": 1
+    },
+    {
+      "id": "b2",
+      "text": "Vision",
+      "type": "heading",
+      "level": 2
+    },
+    {
+      "id": "b3",
+      "text": "To become a knowledge and creativity driven international university that contributes towards the development of society.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b4",
+      "text": "Mission",
+      "type": "heading",
+      "level": 2
+    },
+    {
+      "id": "b5",
+      "text": "To ensure academic excellence through the deliverance of quality education and applied research in a collegiate environment",
+      "type": "paragraph"
+    },
+    {
+      "id": "b6",
+      "text": "having strong linkages with industry and international community to meet the social challenges.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b7",
+      "text": "Core Values",
+      "type": "heading",
+      "level": 2
+    },
+    {
+      "id": "b8",
+      "type": "list",
+      "items": [
+        "Integrity",
+        "Creativity",
+        "Excellence",
+        "Positivity",
+        "Tolerance",
+        "Humanity",
+        "Self Discipline"
+      ],
+      "ordered": true
+    },
+    {
+      "id": "b9",
+      "text": "Mapping of PEOs to university vision and mission",
+      "type": "paragraph"
+    },
+    {
+      "id": "b10",
+      "rows": [
+        [
+          "PEO 1",
+          "✓",
+          "✓"
+        ],
+        [
+          "PEO 2",
+          "✓",
+          "✓"
+        ],
+        [
+          "PEO 3",
+          "✓",
+          "✓"
+        ],
+        [
+          "PEO 4",
+          "✓",
+          "✓"
+        ]
+      ],
+      "type": "table",
+      "header": [
+        "PEOs",
+        "University Vision",
+        "University Mission"
+      ],
+      "caption": null,
+      "grid_meta": {
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "title_rows": 0,
+        "header_rows": 1,
+        "origin_rows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "cells_written": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "full_width_rows": []
+      },
+      "title_rows": []
+    }
+  ],
+  "doc_id": "page:3460@v2",
+  "source": {
+    "url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=3460&WebsiteID=5",
+    "final_url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=3460&WebsiteID=5",
+    "fetched_at": "2026-10-12T23:16:31+05:00",
+    "content_type": "text/html",
+    "raw_snapshot": "s3://bahria-raw-files/www.bahria.edu.pk/pages/bahria-university__page-3460/2026-10-12_23-16__version-2.html",
+    "canonical_key": "page:3460"
+  },
+  "language": "en",
+  "warnings": [],
+  "extraction": {
+    "ocr": false,
+    "method": "template:bu_campus_site",
+    "warnings": [],
+    "text_source": "html",
+    "content_hash": "sha256:1b19286795f9eebd5743ddbf6a1996eeb7054bf785b57f41309fe2ccece85489"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "doc_id": "campus:karachi@v1",
+  "source": {
+    "url": "https://www.bahria.edu.pk/home/campus?campus=karachi",
+    "final_url": "https://www.bahria.edu.pk/home/campus?campus=karachi",
+    "canonical_key": "campus:karachi",
+    "content_type": "text/html",
+    "fetched_at": "2026-09-29T12:05:12+05:00",
+    "raw_snapshot": "local://raw/campus-karachi/2c160f978d3b1538.html"
+  },
+  "extraction": {
+    "method": "fallback:trafilatura",
+    "text_source": "html",
+    "ocr": false,
+    "content_hash": "sha256:aacac9201173b5ee405a6e74c9c590270820049d892143286e3176f0d8161a2a",
+    "warnings": [
+      "no_template_match",
+      "fallback_trafilatura_used",
+      "needs_js: empty_section_after_heading: BU Documentary"
+    ]
+  },
+  "title": "Bahria University",
+  "language": "en",
+  "blocks": [
+    {
+      "id": "b1",
+      "type": "paragraph",
+      "text": "News & Events\nMark your Calendar: Whats Next at Bahria!\n25-SepSCHOLARSHIP NOTICE: Punjab Education Endowment Fund (PEEF) Read More\n24-SepProvisional Merit Scholarship List For Fall 2026 Read More\n16-SepSCHOLARSHIP NOTICE - Financial Assistance Scholarship – Fall 2026 Read More\n09-SepCenter for Islamic and Sustainable Finance (CISF): Professional Trainings Read More\n09-SepCenter for Islamic and Sustainable Finance (CISF): Awareness Sessions Read More\n09-SepCertified Industrial Organizational Psychology (CIOP) Read More\n25-AugOrientation Week Fall 2026 - Media Department Read More\n20-Aug2nd International Seerah Conference 2026 Read More\n23-JulKiCad PCB Design & Bare Metal STM32 Programming Read More\n21-JulCorporate Training Session: SAP S4 HANA FINANCE FICO Read More\n21-JulThe Empowered Therapist: Adlerian Counselling Toolkit for effective change and life transformation Read More\n21-JulNAVIGATING DATA, BEHAVIOR AND AI IN MODERN PSYCHOLOGICAL RESEARCH Read More\n07-JulCertificate Course: TVC Production Read More\n07-JulPrompt Engineering: For Beginner Read More\n07-JulCertified Training on: NEWS ANCHORING & REPORTING Read More\n07-JulIndustrial Automation & Control Read More\n07-JulCertified Training on: Social Network Analysis With Gephi Read More\n07-JulCertified Training: Introduction to Remote Sensing & GIS Read More\n07-JulCertified Training On: Organizational Development Read More\n06-JulFinal Thesis Defense - Mr. Muhammad Waleed Raza Read More\n03-JulHEC's recognition of Bahria Business School's journal Read More\n16-FebField trip of BS English students to Karachi literature festival 2026 Read More\n08-JanClass visit to Adab Literary Festival Read More\n25-NovStudents’ Exchange Programme Opportunity Read More\n21-OctRector Honours List Spring Semester 2025 Read More\n29-SepMerit Scholarship for Fall 2025 Based on Result of Spring 2025 Read More\n23-SepUndergraduate Scholarships for Students of Balochistan and Erstwhile FATA (Phase–III), Batch–IV Read More\n16-SepPEEF Undergraduate Level scholarships At Bahria University For Year 2025-26 Read More\n18-DecPoster Competition Fall 2024 Read More\n19-DecA seminar on \"Mental Wellbeing at Micro and Macro Levels: Role of Mental Health Practitioners.\" Read More\n21-DecChampion of Change event at Alberuni Auditorium Read More\n14-FebBahria University, with Bahria Business School Karachi taking Read More"
+    },
+    {
+      "id": "b2",
+      "type": "paragraph",
+      "text": "Academics\nExplore a Spectrum of Degrees from BS to PhD and Beyond"
+    },
+    {
+      "id": "b3",
+      "type": "paragraph",
+      "text": "Admissions\nAdmissions Preview - Your Path to Excellence Starts Here!"
+    },
+    {
+      "id": "b4",
+      "type": "paragraph",
+      "text": "Why Bahria University?\nDiscovering Excellence, Innovation, and Your Path to Success!\n130 +Programmes in 3 cities\nTop 2%List of scientists in the world\nRankingTop Ranked University"
+    },
+    {
+      "id": "b5",
+      "type": "paragraph",
+      "text": "RESEARCH, INNOVATION & COMMERCIALIZATION\nTransforming Ideas into Impact"
+    }
+  ],
+  "warnings": [
+    "no_template_match",
+    "fallback_trafilatura_used",
+    "needs_js: empty_section_after_heading: BU Documentary"
+  ]
+}

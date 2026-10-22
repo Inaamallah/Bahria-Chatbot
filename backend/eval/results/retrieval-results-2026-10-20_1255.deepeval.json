@@ -1,0 +1,313 @@
+{
+  "results_file": "retrieval-results-2026-10-20_1255.json",
+  "run": {
+    "at": "2026-10-20T12:55:49",
+    "questions": 97,
+    "top": 8,
+    "ai_rewrite": true,
+    "rerank": false,
+    "only_approved": false,
+    "embedded_chunks": 13035,
+    "total_chunks": 13035
+  },
+  "judge": "groq:openai/gpt-oss-120b",
+  "pass_score": 0.5,
+  "at": "2026-10-20T17:31:46",
+  "overall": {
+    "questions": 13,
+    "contextual_recall": {
+      "scored": 13,
+      "mean": 0.6923,
+      "passed": 10
+    },
+    "contextual_precision": {
+      "scored": 13,
+      "mean": 0.6024,
+      "passed": 10
+    }
+  },
+  "by_question_type": {
+    "factual": {
+      "questions": 8,
+      "contextual_recall": {
+        "scored": 8,
+        "mean": 0.75,
+        "passed": 6
+      },
+      "contextual_precision": {
+        "scored": 8,
+        "mean": 0.557,
+        "passed": 6
+      }
+    },
+    "how-to": {
+      "questions": 1,
+      "contextual_recall": {
+        "scored": 1,
+        "mean": 1.0,
+        "passed": 1
+      },
+      "contextual_precision": {
+        "scored": 1,
+        "mean": 0.7333,
+        "passed": 1
+      }
+    },
+    "yes/no": {
+      "questions": 4,
+      "contextual_recall": {
+        "scored": 4,
+        "mean": 0.5,
+        "passed": 3
+      },
+      "contextual_precision": {
+        "scored": 4,
+        "mean": 0.6607,
+        "passed": 3
+      }
+    }
+  },
+  "per_question": [
+    {
+      "id": "q_001",
+      "question": "who heads physiology at the islamabad medical campus?",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because sentence 1 is directly supported by node 2 in the retrieval context."
+      },
+      "contextual_precision": {
+        "score": 0.5,
+        "reason": "The score is 0.50 because the first node (rank 1) is irrelevant – its reason says \"The document only describes the campus facilities and locations without mentioning any faculty, so it does not help answer who heads physiology.\" – while the only relevant node appears at rank 2 with the quote \"It lists \\\"Prof. Dr. Ghulam Mustafa Lodhi; Designation: HOD Physiology\\\"...\". The early irrelevant node prevents a higher precision, keeping the score at 0.50."
+      },
+      "judge": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "id": "q_002",
+      "question": "is the eye anatomy part of first year BDS module 3 at the karachi dental college?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "contextual_recall": {
+        "score": 0.5,
+        "reason": "The score is 0.50 because sentence 1 is linked to node 1 in the retrieval context, yet the exact wording is not found in any node, giving only partial attribution."
+      },
+      "contextual_precision": {
+        "score": 0.6429,
+        "reason": "The score is 0.64 because the first relevant node (rank 1) clearly supports the answer – it says \"The text mentions \\\"MODULE III\\\" and specifically \\\"Describe the microscopic features of eye\\\"\" – but the second relevant node is only at rank 7, after six irrelevant nodes such as rank 2 which \"lists topics like \\\"Cerebral Cortex\\\" ... but does not mention eye anatomy\" and rank 4 which \"only notes \\\"Weekly Schedule of Module III Anatomy\\\" ... without any reference to eye anatomy\". Those lower‑rank irrelevant nodes drag the precision down, preventing a higher score, while the top‑ranked relevant node keeps the score above lower values."
+      },
+      "judge": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "id": "q_003",
+      "question": "nums private sector mbbs open merit 2025-26, candidate 512570 got what aggregate",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 28571,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because sentence 1 aligns perfectly with node 1 in retrieval context, which contains the exact S.No and aggregate value.",
+        "context_cut_to": 15000
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the first node (rank 1) contains the exact entry – \"Document contains the exact entry: \\\"S.No: 5459; CANDIDATE ID _: 512570; Name: Sanila Sajid; ... Aggregate: 75.6259242\\\"\" – while all later nodes (ranks 2‑8) are irrelevant, e.g., rank 2 mentions \"different candidates and aggregates\" and rank 3 \"does not contain the target candidate or aggregate,\" etc. The relevant node is ranked highest and all irrelevant nodes follow, giving perfect contextual precision.",
+        "context_cut_to": 15000
+      },
+      "judge": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "id": "q_004",
+      "question": "2nd year mbbs karachi gut module - do we cover glycolysis and the krebs cycle?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 24753,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because sentence 1 about Module IV A and its metabolic pathways cannot be linked to any node(s) in retrieval context, which only contain unrelated merit‑list entries and no mention of glycolysis, TCA cycle, gluconeogenesis, or the HMP shunt.",
+        "context_cut_to": 20000
+      },
+      "contextual_precision": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because the top‑ranked nodes (1‑8) all contain merit‑list entries unrelated to the gut module, glycolysis or the Krebs cycle, e.g., node 1 says \"The passage only lists merit‑list entries for Bahria University MBBS students (e.g., \\\"Bahria University Medical & Dental College, Karachi Second Merit List for MBBS\\\"), with no mention of the gut module, glycolysis or the Krebs cycle.\" Since irrelevant nodes occupy the highest ranks, no relevant content is ranked above them, resulting in a contextual precision of zero.",
+        "context_cut_to": 20000
+      },
+      "judge": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "id": "q_005",
+      "question": "what's in the chemical pathology course CPT 209 and how many credits",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 16178,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the sole sentence (sentence 1) matches node 1 in the retrieval context, which explicitly lists urea, uric acid, creatinine, blood lipids, hormones, tumour markers and the related practicals.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.7556,
+        "reason": "The score is 0.76 because the top‑ranked nodes (1, 3, 5) contain strong evidence – e.g., node 1 says it \"explicitly describes CPT 209 Chemical Pathology, stating the credit \\\"3 (2+1)\\\"...\", node 3 notes it \"includes \\\"CVM 210: CPT 209; Clinical Virology and Mycology: Chemical Pathology; 2+1\\\"...\", and node 5 \"lists \\\"Course Codes: CPT 209; Courses: Chemical Pathology; Credit Hours: 2+1\\\"\" – but irrelevant nodes appear early (node 2 \"lists courses for Semester V ... does not mention CPT 209\") and later (nodes 4‑8 each \"contains no reference to CPT 209 or chemical pathology\"), pushing useful results down the ranking. Those misplaced irrelevant nodes prevent a perfect score, yet the majority of relevant items are still near the top, yielding a solid 0.76.",
+        "context_cut_to": null
+      },
+      "judge": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "id": "q_006",
+      "question": "bahria dental karachi first BDS merit list 2025-26 what score did position 1389 have",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 24691,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because sentence 1 cannot be linked to any node in retrieval context; no node contains the score 86.78013636 or the name Hafeez U Rehman.",
+        "context_cut_to": 20000
+      },
+      "contextual_precision": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because every node in the retrieval contexts is irrelevant: node 1 says \"The context lists scores like 82.13, 83.72, 89.93, 82.82, 86.88, 83.33, 85.99, 81.69 but does not contain the required score 86.78013636 or the name Hafeez U Rehman.\"; node 2 says \"This segment shows scores in the 83.7 range and no entry matching 86.78013636 or Hafeez U Rehman.\"; node 3 says \"Only high scores around 89.9 are present; the needed 86.78013636 and candidate name are absent.\"; node 4 says \"Entries here have scores around 82.8; the target score and candidate are not mentioned.\"; node 5 says \"Scores around 86.88 are listed, but the exact 86.78013636 and Hafeez U Rehman are not found.\"; node 6 says \"This part contains scores near 83.3; it does not include the required score or candidate.\"; node 7 says \"Scores near 85.99 are shown; the specific 86.78013636 and Hafeez U Rehman are missing.\"; node 8 says \"Only scores in the low 81 range appear; the needed information is not present.\"; with no relevant nodes ranked above any irrelevant ones, the contextual precision remains zero.",
+        "context_cut_to": 20000
+      },
+      "judge": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "id": "q_007",
+      "question": "when is the shipping operations class for BS maritime business 6th semester?",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 16681,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because the sole sentence (sentence 1) cannot be linked to any node in retrieval context; none of the nodes mention Wednesday, the 11:30‑12:30 time slot, room E‑504, or Mr. Moazzam Hassan.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because every retrieved node is irrelevant – node 1’s reason says \"The text only lists elective courses and credit hours for Supply Chain Management and does not mention shipping operations class timing or location.\", node 2 repeats with \"Duplicate of the first document; it also only contains Supply Chain Management course listings without any schedule information for shipping operations.\", node 3 notes \"Mentions the course \\\"Shipping Operations and Management\\\" in Semester‑6 but provides only code and title, no day, time, room or instructor details needed for the answer.\", node 4 states \"Describes maritime law workshops and events; no information about the BS Maritime Business shipping operations class schedule or instructor.\", node 5 says \"Lists Semester‑5 courses such as Port Operations and Management, but does not include the Shipping Operations class or its timing/location.\", node 6 mentions \"Profile of a PhD supervisor and research project; unrelated to class schedules for BS Maritime Business.\", node 7 notes \"Lists elective courses for various maritime subjects; does not contain any schedule or instructor info for the Shipping Operations class.\", and node 8 reports \"Corporate profile and internship information; no mention of the Shipping Operations class timing, venue, or teacher.\" Thus irrelevant nodes occupy all top ranks, leaving no relevant information higher in the list.",
+        "context_cut_to": null
+      },
+      "judge": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "id": "q_008",
+      "question": "what type of questions are in the phd comprehensive exam paper",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 14938,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because node 1 (and duplicate node 2) in retrieval context directly covers every element of the expected sentence, matching it perfectly.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the first two nodes (rank 1 and rank 2) directly cite \"The paper may preferably contain MCQs, SEQs and FIBs...\" confirming the exam question types, while nodes 3‑8 are clearly irrelevant (e.g., node 3 \"does not mention the type of questions for a comprehensive exam paper\" and node 5 \"unrelated to comprehensive exam question types\"), and they appear only after the relevant nodes, giving perfect contextual precision.",
+        "context_cut_to": null
+      },
+      "judge": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "id": "q_009",
+      "question": "my MS thesis involves people as participants, how do i get ethics clearance",
+      "question_type": "how-to",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 17257,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the sole sentence is directly supported by node 4 in the retrieval context, which mentions Ethical Review Form Part‑I and the conditional rule for filling Part‑II and ERC review.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.7333,
+        "reason": "The score is 0.73 because early irrelevant nodes (rank 2: \"It describes the Ethical Review Committee's role but does not mention the Part‑I/Part‑II approval process required by the expected answer.\" and rank 4: \"Provides general research ethics principles without any reference to the Part‑I automatic approval or Part‑II requirement.\") appear before later relevant nodes (rank 3, 5, 6) that contain the exact guidance such as \"If you have answered ‘yes’ to any of these questions, please fill in Part‑II as well. Otherwise, simply submit Part‑I of the form,\" and \"If all questions in this Form are answered ‘No’, ethical approval shall automatically be granted... If any of the questions is answered ‘Yes’, the student shall be required to fill Part‑II of this Form.\" This interleaving of irrelevant nodes lowers precision, preventing a perfect score, but the majority of top‑ranked nodes are relevant, keeping the score relatively high.",
+        "context_cut_to": null
+      },
+      "judge": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "id": "q_010",
+      "question": "does bahria publish its finances every year?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 9003,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because node 1 in retrieval context directly affirms “Yes” and mentions the annual report’s Budget and Finance section, perfectly matching the expected sentence.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the first two nodes (rank 1 and rank 2) directly confirm that Bahria University publishes its finances annually – the reasons quote “Yes, every year Bahria University published Annual report…Financial report…”, while the remaining nodes (ranks 3‑8) are clearly irrelevant, with reasons about net‑zero commitments, scholarship grants, organograms, and marketing overviews that contain no mention of financial reports. The relevant nodes are ranked higher than all irrelevant ones, yielding a perfect contextual precision.",
+        "context_cut_to": null
+      },
+      "judge": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "id": "q_011",
+      "question": "pm laptop scheme phase 4 provisional list, what's the status for H-11 BS CS 2nd semester students",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 23068,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because sentence 1 is directly supported by node 1 in retrieval context, which contains entries ending with \"...; Waiting\" indicating they are marked Waiting on the provisional merit list.",
+        "context_cut_to": 15000
+      },
+      "contextual_precision": {
+        "score": 0.7,
+        "reason": "The score is 0.70 because relevant nodes appear at ranks 1 and 5, but several irrelevant nodes are interleaved, preventing a higher ranking. The second node notes \"Only year 1 Computer Science entries are present ... which does not address 2nd‑semester students,\" and the third and fourth nodes similarly mention year 1 entries, while nodes 6‑8 reference other subjects or year 1 data, all pushing the relevant content down. This mix of irrelevant nodes early in the list limits the precision, resulting in the current 0.70 score.",
+        "context_cut_to": 15000
+      },
+      "judge": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "id": "q_012",
+      "question": "which companies are doing r&d at the PMSTP science park with BU",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 19618,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because sentence 1 is fully supported by node 4 in retrieval context, matching all details perfectly.",
+        "context_cut_to": 15000
+      },
+      "contextual_precision": {
+        "score": 0.5,
+        "reason": "The score is 0.50 because the first node (rank 1) is irrelevant – \"The document only lists course schedules and academic details, with no mention of companies, R&D activities, or the PMSTP science park.\" – and the next irrelevant nodes (ranks 3, 5‑8) still appear before or between the relevant ones. The first relevant node only appears at rank 2 (\"It notes that representatives of \\\"Crystal System Group and Stingray\\\" attended the PMSTP launch...\"), and the second relevant node is at rank 4 (\"It explicitly states that the PMSTP Pilot ... lists \\\"M/s Stingray, KESTRAL, Tapsys, Paysys and Crystal Systems group\\\" as firms conducting RD&D activities.\"). Because irrelevant nodes are not consistently ranked lower than the relevant ones, the contextual precision settles at 0.50.",
+        "context_cut_to": 15000
+      },
+      "judge": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "id": "q_013",
+      "question": "can i pick chinese or french as an elective in the maritime program?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 15975,
+      "contextual_recall": {
+        "score": 0.5,
+        "reason": "The score is 0.50 because sentence 2 (“Elective list includes Arabic (HSS 109), Chinese (HSS 163) and French (HSS 160), 2 credit hours each.”) is directly supported by node 1 in the retrieval context, while sentence 1 (“Yes.”) has no supporting node.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the first node (rank 1) includes \"Course Code: HSS 163; Course Title: Chinese; Credit Hours: 2\" and \"Course Code: HSS 160; Course Title: French; Credit Hours: 2\", and every subsequent node (ranks 2‑8) repeats these same relevant details, so there are no irrelevant nodes to be ranked lower.",
+        "context_cut_to": null
+      },
+      "judge": "groq:openai/gpt-oss-120b"
+    }
+  ]
+}

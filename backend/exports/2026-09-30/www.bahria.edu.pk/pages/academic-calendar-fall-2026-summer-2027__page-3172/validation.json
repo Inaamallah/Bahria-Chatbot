@@ -1,0 +1,2183 @@
+{
+  "rows": [
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 0,
+      "label": "Admissions Open · Fall 2026 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 1,
+      "label": "Admissions Open · Spring 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 2,
+      "label": "Admissions Close · Fall 2026 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 3,
+      "label": "Admissions Close · Spring 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 4,
+      "label": "BU Entrance Test (BUET) · Fall 2026 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 5,
+      "label": "BU Entrance Test (BUET) · Spring 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 6,
+      "label": "BUET Results · Fall 2026 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 7,
+      "label": "BUET Results · Spring 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 8,
+      "label": "Interviews of Shortlisted Candidates · Fall 2026 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 9,
+      "label": "Interviews of Shortlisted Candidates · Spring 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 10,
+      "label": "Fee Submission Deadline · Fall 2026 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 11,
+      "label": "Fee Submission Deadline · Spring 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 12,
+      "label": "Course Registration for Enrolled Students · Fall 2026 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 13,
+      "label": "Course Registration for Enrolled Students · Spring 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 14,
+      "label": "Freshmen Orientation Week · Fall 2026 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 15,
+      "label": "Freshmen Orientation Week · Spring 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 16,
+      "label": "Commencement of Weekend Classes · Fall 2026 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 17,
+      "label": "Commencement of Weekend Classes · Spring 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 18,
+      "label": "Commencement of Regular Classes · Fall 2026 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 19,
+      "label": "Commencement of Regular Classes · Spring 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 20,
+      "label": "Commencement of Regular Classes · Summer 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 21,
+      "label": "Mid-Term Examinations (Weekend Classes) · Fall 2026 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 22,
+      "label": "Mid-Term Examinations (Weekend Classes) · Spring 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 23,
+      "label": "Mid-Term Examinations (Weekend Classes) · Summer 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 24,
+      "label": "Mid-Term Examinations (Regular Classes) · Fall 2026 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 25,
+      "label": "Mid-Term Examinations (Regular Classes) · Spring 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 26,
+      "label": "Mid-Term Examinations (Regular Classes) · Summer 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 27,
+      "label": "Final Examinations (Weekend Classes) · Fall 2026 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 28,
+      "label": "Final Examinations (Weekend Classes) · Spring 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 29,
+      "label": "Final Examinations (Weekend Classes) · Summer 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 30,
+      "label": "Final Examinations (Regular Classes) · Fall 2026 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 31,
+      "label": "Final Examinations (Regular Classes) · Spring 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 32,
+      "label": "Final Examinations (Regular Classes) · Summer 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 33,
+      "label": "Semester Examinations’ Results · Fall 2026 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 34,
+      "label": "Semester Examinations’ Results · Spring 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 35,
+      "label": "Semester Examinations’ Results · Summer 2027 · E8",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 36,
+      "label": "Admissions Open · Fall 2026 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 37,
+      "label": "Admissions Open · Spring 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 38,
+      "label": "Admissions Close · Fall 2026 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 39,
+      "label": "Admissions Close · Spring 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 40,
+      "label": "BU Entrance Test (BUET) · Fall 2026 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 41,
+      "label": "BU Entrance Test (BUET) · Spring 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 42,
+      "label": "BUET Results · Fall 2026 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 43,
+      "label": "BUET Results · Spring 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 44,
+      "label": "Interviews of Shortlisted Candidates · Fall 2026 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 45,
+      "label": "Interviews of Shortlisted Candidates · Spring 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 46,
+      "label": "Fee Submission Deadline · Fall 2026 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 47,
+      "label": "Fee Submission Deadline · Spring 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 48,
+      "label": "Course Registration for Enrolled Students · Fall 2026 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 49,
+      "label": "Course Registration for Enrolled Students · Spring 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 50,
+      "label": "Freshmen Orientation Week · Fall 2026 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 51,
+      "label": "Freshmen Orientation Week · Spring 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 52,
+      "label": "Commencement of Weekend Classes · Fall 2026 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 53,
+      "label": "Commencement of Weekend Classes · Spring 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 54,
+      "label": "Commencement of Regular Classes · Fall 2026 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 55,
+      "label": "Commencement of Regular Classes · Spring 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 56,
+      "label": "Commencement of Regular Classes · Summer 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 57,
+      "label": "Mid-Term Examinations (Weekend Classes) · Fall 2026 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 58,
+      "label": "Mid-Term Examinations (Weekend Classes) · Spring 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 59,
+      "label": "Mid-Term Examinations (Weekend Classes) · Summer 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 60,
+      "label": "Mid-Term Examinations (Regular Classes) · Fall 2026 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 61,
+      "label": "Mid-Term Examinations (Regular Classes) · Spring 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 62,
+      "label": "Mid-Term Examinations (Regular Classes) · Summer 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 63,
+      "label": "Final Examinations (Weekend Classes) · Fall 2026 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 64,
+      "label": "Final Examinations (Weekend Classes) · Spring 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 65,
+      "label": "Final Examinations (Weekend Classes) · Summer 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 66,
+      "label": "Final Examinations (Regular Classes) · Fall 2026 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 67,
+      "label": "Final Examinations (Regular Classes) · Spring 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 68,
+      "label": "Final Examinations (Regular Classes) · Summer 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 69,
+      "label": "Semester Examinations’ Results · Fall 2026 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 70,
+      "label": "Semester Examinations’ Results · Spring 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 71,
+      "label": "Semester Examinations’ Results · Summer 2027 · H11",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 72,
+      "label": "Admissions Open · Fall 2026 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 73,
+      "label": "Admissions Open · Spring 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 74,
+      "label": "Admissions Close · Fall 2026 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 75,
+      "label": "Admissions Close · Spring 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 76,
+      "label": "BU Entrance Test (BUET) · Fall 2026 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 77,
+      "label": "BU Entrance Test (BUET) · Spring 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 78,
+      "label": "BUET Results · Fall 2026 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 79,
+      "label": "BUET Results · Spring 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 80,
+      "label": "Interviews of Shortlisted Candidates · Fall 2026 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 81,
+      "label": "Interviews of Shortlisted Candidates · Spring 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 82,
+      "label": "Fee Submission Deadline · Fall 2026 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 83,
+      "label": "Fee Submission Deadline · Spring 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 84,
+      "label": "Course Registration for Enrolled Students · Fall 2026 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 85,
+      "label": "Course Registration for Enrolled Students · Spring 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 86,
+      "label": "Freshmen Orientation Week · Fall 2026 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 87,
+      "label": "Freshmen Orientation Week · Spring 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 88,
+      "label": "Commencement of Weekend Classes · Fall 2026 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 89,
+      "label": "Commencement of Weekend Classes · Spring 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 90,
+      "label": "Commencement of Regular Classes · Fall 2026 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 91,
+      "label": "Commencement of Regular Classes · Spring 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 92,
+      "label": "Commencement of Regular Classes · Summer 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 93,
+      "label": "Mid-Term Examinations (Weekend Classes) · Fall 2026 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 94,
+      "label": "Mid-Term Examinations (Weekend Classes) · Spring 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 95,
+      "label": "Mid-Term Examinations (Weekend Classes) · Summer 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 96,
+      "label": "Mid-Term Examinations (Regular Classes) · Fall 2026 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 97,
+      "label": "Mid-Term Examinations (Regular Classes) · Spring 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 98,
+      "label": "Mid-Term Examinations (Regular Classes) · Summer 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 99,
+      "label": "Final Examinations (Weekend Classes) · Fall 2026 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 100,
+      "label": "Final Examinations (Weekend Classes) · Spring 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 101,
+      "label": "Final Examinations (Weekend Classes) · Summer 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 102,
+      "label": "Final Examinations (Regular Classes) · Fall 2026 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 103,
+      "label": "Final Examinations (Regular Classes) · Spring 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 104,
+      "label": "Final Examinations (Regular Classes) · Summer 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 105,
+      "label": "Semester Examinations’ Results · Fall 2026 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 106,
+      "label": "Semester Examinations’ Results · Spring 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 107,
+      "label": "Semester Examinations’ Results · Summer 2027 · KHI",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 108,
+      "label": "Admissions Open · Fall 2026 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 109,
+      "label": "Admissions Open · Spring 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 110,
+      "label": "Admissions Close · Fall 2026 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 111,
+      "label": "Admissions Close · Spring 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 112,
+      "label": "BU Entrance Test (BUET) · Fall 2026 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 113,
+      "label": "BU Entrance Test (BUET) · Spring 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 114,
+      "label": "BUET Results · Fall 2026 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 115,
+      "label": "BUET Results · Spring 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 116,
+      "label": "Interviews of Shortlisted Candidates · Fall 2026 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 117,
+      "label": "Interviews of Shortlisted Candidates · Spring 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 118,
+      "label": "Fee Submission Deadline · Fall 2026 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 119,
+      "label": "Fee Submission Deadline · Spring 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 120,
+      "label": "Course Registration for Enrolled Students · Fall 2026 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 121,
+      "label": "Course Registration for Enrolled Students · Spring 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 122,
+      "label": "Freshmen Orientation Week · Fall 2026 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 123,
+      "label": "Freshmen Orientation Week · Spring 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 124,
+      "label": "Commencement of Weekend Classes · Fall 2026 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 125,
+      "label": "Commencement of Weekend Classes · Spring 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 126,
+      "label": "Commencement of Regular Classes · Fall 2026 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 127,
+      "label": "Commencement of Regular Classes · Spring 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 128,
+      "label": "Commencement of Regular Classes · Summer 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 129,
+      "label": "Mid-Term Examinations (Weekend Classes) · Fall 2026 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 130,
+      "label": "Mid-Term Examinations (Weekend Classes) · Spring 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 131,
+      "label": "Mid-Term Examinations (Weekend Classes) · Summer 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 132,
+      "label": "Mid-Term Examinations (Regular Classes) · Fall 2026 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 133,
+      "label": "Mid-Term Examinations (Regular Classes) · Spring 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 134,
+      "label": "Mid-Term Examinations (Regular Classes) · Summer 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 135,
+      "label": "Final Examinations (Weekend Classes) · Fall 2026 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 136,
+      "label": "Final Examinations (Weekend Classes) · Spring 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 137,
+      "label": "Final Examinations (Weekend Classes) · Summer 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 138,
+      "label": "Final Examinations (Regular Classes) · Fall 2026 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 139,
+      "label": "Final Examinations (Regular Classes) · Spring 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 140,
+      "label": "Final Examinations (Regular Classes) · Summer 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 141,
+      "label": "Semester Examinations’ Results · Fall 2026 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 142,
+      "label": "Semester Examinations’ Results · Spring 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 143,
+      "label": "Semester Examinations’ Results · Summer 2027 · LHR",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 144,
+      "label": "Academic Activity · Fall 2026 · HSK",
+      "outcome": "PASS WITH FLAG",
+      "reasons": [
+        "date_unparsed"
+      ]
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 145,
+      "label": "Academic Activity · Fall 2026 · HSK",
+      "outcome": "PASS WITH FLAG",
+      "reasons": [
+        "date_unparsed"
+      ]
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 146,
+      "label": "Academic Activity · Spring 2027 · HSK",
+      "outcome": "PASS WITH FLAG",
+      "reasons": [
+        "date_unparsed"
+      ]
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 147,
+      "label": "Academic Activity · Spring 2027 · HSK",
+      "outcome": "PASS WITH FLAG",
+      "reasons": [
+        "date_unparsed"
+      ]
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 148,
+      "label": "Academic Activity · Summer 2027 · HSK",
+      "outcome": "PASS WITH FLAG",
+      "reasons": [
+        "date_unparsed"
+      ]
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 149,
+      "label": "Admissions Open · Fall 2026 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 150,
+      "label": "Admissions Open · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 151,
+      "label": "Admissions Close · Fall 2026 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 152,
+      "label": "Admissions Close · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 153,
+      "label": "BU Entrance Test (BUET) · Fall 2026 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 154,
+      "label": "BU Entrance Test (BUET) · Fall 2026 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 155,
+      "label": "BU Entrance Test (BUET) · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 156,
+      "label": "BU Entrance Test (BUET) · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 157,
+      "label": "BU Entrance Test (BUET) · Summer 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 158,
+      "label": "BUET Results · Fall 2026 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 159,
+      "label": "BUET Results · Fall 2026 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 160,
+      "label": "BUET Results · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 161,
+      "label": "BUET Results · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 162,
+      "label": "BUET Results · Summer 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 163,
+      "label": "Interviews of Shortlisted Candidates · Fall 2026 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 164,
+      "label": "Interviews of Shortlisted Candidates · Fall 2026 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 165,
+      "label": "Interviews of Shortlisted Candidates · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 166,
+      "label": "Interviews of Shortlisted Candidates · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 167,
+      "label": "Interviews of Shortlisted Candidates · Summer 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 168,
+      "label": "Course Registration for Enrolled Students · Fall 2026 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 169,
+      "label": "Course Registration for Enrolled Students · Fall 2026 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 170,
+      "label": "Course Registration for Enrolled Students · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 171,
+      "label": "Course Registration for Enrolled Students · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 172,
+      "label": "Course Registration for Enrolled Students · Summer 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 173,
+      "label": "Freshmen Orientation Week · Fall 2026 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 174,
+      "label": "Freshmen Orientation Week · Fall 2026 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 175,
+      "label": "Freshmen Orientation Week · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 176,
+      "label": "Freshmen Orientation Week · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 177,
+      "label": "Freshmen Orientation Week · Summer 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 178,
+      "label": "Commencement of Classes · Fall 2026 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 179,
+      "label": "Commencement of Classes · Fall 2026 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 180,
+      "label": "Commencement of Classes · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 181,
+      "label": "Commencement of Classes · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 182,
+      "label": "Commencement of Classes · Summer 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 183,
+      "label": "Mid-Term Examinations · Fall 2026 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 184,
+      "label": "Mid-Term Examinations · Fall 2026 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 185,
+      "label": "Mid-Term Examinations · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 186,
+      "label": "Mid-Term Examinations · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 187,
+      "label": "Mid-Term Examinations · Summer 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 188,
+      "label": "Final Examinations · Fall 2026 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 189,
+      "label": "Final Examinations · Fall 2026 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 190,
+      "label": "Final Examinations · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 191,
+      "label": "Final Examinations · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 192,
+      "label": "Final Examinations · Summer 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 193,
+      "label": "Declaration of Results · Fall 2026 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 194,
+      "label": "Declaration of Results · Fall 2026 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 195,
+      "label": "Declaration of Results · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 196,
+      "label": "Declaration of Results · Spring 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 197,
+      "label": "Declaration of Results · Summer 2027 · HSK",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 198,
+      "label": "Admissions Open · Fall 2026 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 199,
+      "label": "Admissions Open · Spring 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 200,
+      "label": "Admissions Close · Fall 2026 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 201,
+      "label": "Admissions Close · Spring 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 202,
+      "label": "BU Entrance Test (BUET) · Fall 2026 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 203,
+      "label": "BU Entrance Test (BUET) · Spring 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 204,
+      "label": "BUET Results · Fall 2026 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 205,
+      "label": "BUET Results · Spring 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 206,
+      "label": "Interviews of Shortlisted Candidates · Fall 2026 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 207,
+      "label": "Interviews of Shortlisted Candidates · Spring 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 208,
+      "label": "Fee Submission Deadline · Fall 2026 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 209,
+      "label": "Fee Submission Deadline · Spring 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 210,
+      "label": "Course Registration for Enrolled Students · Fall 2026 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 211,
+      "label": "Course Registration for Enrolled Students · Spring 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 212,
+      "label": "Freshmen Orientation Week · Fall 2026 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 213,
+      "label": "Freshmen Orientation Week · Spring 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 214,
+      "label": "Commencement of Weekend Classes · Fall 2026 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 215,
+      "label": "Commencement of Weekend Classes · Spring 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [
+        "past_event"
+      ],
+      "kind": "calendar_row",
+      "index": 216,
+      "label": "Commencement of Regular Classes · Fall 2026 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 217,
+      "label": "Commencement of Regular Classes · Spring 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 218,
+      "label": "Commencement of Regular Classes · Summer 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 219,
+      "label": "Mid-Term Examinations (Weekend Classes) · Fall 2026 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 220,
+      "label": "Mid-Term Examinations (Weekend Classes) · Spring 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 221,
+      "label": "Mid-Term Examinations (Weekend Classes) · Summer 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 222,
+      "label": "Mid-Term Examinations (Regular Classes) · Fall 2026 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 223,
+      "label": "Mid-Term Examinations (Regular Classes) · Spring 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 224,
+      "label": "Mid-Term Examinations (Regular Classes) · Summer 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 225,
+      "label": "Final Examinations (Weekend Classes) · Fall 2026 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 226,
+      "label": "Final Examinations (Weekend Classes) · Spring 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 227,
+      "label": "Final Examinations (Weekend Classes) · Summer 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 228,
+      "label": "Final Examinations (Regular Classes) · Fall 2026 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 229,
+      "label": "Final Examinations (Regular Classes) · Spring 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 230,
+      "label": "Final Examinations (Regular Classes) · Summer 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 231,
+      "label": "Semester Examinations’ Results · Fall 2026 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 232,
+      "label": "Semester Examinations’ Results · Spring 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 233,
+      "label": "Semester Examinations’ Results · Summer 2027 · IPP",
+      "outcome": "PASS",
+      "reasons": []
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 234,
+      "label": "Allama Iqbal Day ·  · ",
+      "outcome": "PASS WITH FLAG",
+      "reasons": [
+        "campus_missing",
+        "term_missing"
+      ]
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 235,
+      "label": "Quaid-e-Azam Day/ Christmas ·  · ",
+      "outcome": "PASS WITH FLAG",
+      "reasons": [
+        "campus_missing",
+        "term_missing"
+      ]
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 236,
+      "label": "Kashmir Day ·  · ",
+      "outcome": "PASS WITH FLAG",
+      "reasons": [
+        "campus_missing",
+        "term_missing"
+      ]
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 237,
+      "label": "Eid-ul-Fitr ·  · ",
+      "outcome": "PASS WITH FLAG",
+      "reasons": [
+        "campus_missing",
+        "term_missing"
+      ]
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 238,
+      "label": "Pakistan Day ·  · ",
+      "outcome": "PASS WITH FLAG",
+      "reasons": [
+        "campus_missing",
+        "term_missing"
+      ]
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 239,
+      "label": "Labour Day ·  · ",
+      "outcome": "PASS WITH FLAG",
+      "reasons": [
+        "campus_missing",
+        "term_missing"
+      ]
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 240,
+      "label": "Eid-ul-Azha ·  · ",
+      "outcome": "PASS WITH FLAG",
+      "reasons": [
+        "campus_missing",
+        "term_missing"
+      ]
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 241,
+      "label": "Youm-e-Takbeer ·  · ",
+      "outcome": "PASS WITH FLAG",
+      "reasons": [
+        "campus_missing",
+        "term_missing"
+      ]
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 242,
+      "label": "Ashoora ·  · ",
+      "outcome": "PASS WITH FLAG",
+      "reasons": [
+        "campus_missing",
+        "term_missing"
+      ]
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 243,
+      "label": "Independence Day ·  · ",
+      "outcome": "PASS WITH FLAG",
+      "reasons": [
+        "campus_missing",
+        "term_missing"
+      ]
+    },
+    {
+      "info": [],
+      "kind": "calendar_row",
+      "index": 244,
+      "label": "Eid Meelad-un-Nabi ·  · ",
+      "outcome": "PASS WITH FLAG",
+      "reasons": [
+        "campus_missing",
+        "term_missing"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "ran": false,
+      "check": "Maths adds up (tuition = rate x credit hours; total = tuition + misc)",
+      "detail": "all fee rows add up",
+      "outcome": null
+    },
+    {
+      "ran": false,
+      "check": "Sensible range (per-credit-hour fee 1,000–50,000)",
+      "detail": "",
+      "outcome": null
+    },
+    {
+      "ran": false,
+      "check": "Big jump (> 30% since last version)",
+      "detail": "no previous version to compare",
+      "outcome": null
+    },
+    {
+      "ran": true,
+      "check": "Empty page (0 rows on a watched page)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Layout changed (expected columns missing / columns differ from last version)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Duplicate term (two pages claim the same term)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": false,
+      "check": "Day of week matches the date",
+      "detail": "0/0 rows matched",
+      "outcome": null
+    },
+    {
+      "ran": true,
+      "check": "Past events marked past, never upcoming",
+      "detail": "36 past event row(s)",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Personal data scan",
+      "detail": "no personal-data pattern found",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Missing values",
+      "detail": "11 row(s) with missing values — answer adds 'please confirm with Admissions'",
+      "outcome": "PASS WITH FLAG"
+    },
+    {
+      "ran": true,
+      "check": "Main content from the template rule (not the fallback)",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": true,
+      "check": "Page does not need JavaScript",
+      "detail": "",
+      "outcome": "PASS"
+    },
+    {
+      "ran": false,
+      "check": "OCR text: numbers need human approval",
+      "detail": "text came from OCR; 245 fact row(s) held",
+      "outcome": null
+    },
+    {
+      "ran": true,
+      "check": "First version of a new critical page",
+      "detail": "no earlier version in the store: one-time human approval before publishing",
+      "outcome": "PASS WITH FLAG"
+    }
+  ],
+  "searchable": true,
+  "page_outcome": "PASS WITH FLAG",
+  "page_reasons": [
+    {
+      "check": "Missing values",
+      "detail": "11 row(s) with missing values — answer adds 'please confirm with Admissions'",
+      "outcome": "PASS WITH FLAG"
+    },
+    {
+      "check": "First version of a new critical page",
+      "detail": "no earlier version in the store: one-time human approval before publishing",
+      "outcome": "PASS WITH FLAG"
+    }
+  ],
+  "publish_gate": {
+    "needs_one_time_human_approval": true,
+    "first_version_of_new_critical_page": true
+  }
+}

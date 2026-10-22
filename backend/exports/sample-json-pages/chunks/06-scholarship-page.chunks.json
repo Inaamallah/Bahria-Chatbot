@@ -1,0 +1,46 @@
+[
+  {
+    "chunk_id": "page:10127#c1",
+    "position": 1,
+    "kind": "text",
+    "recipe": "whole_page",
+    "breadcrumb": "BU Financial Assistance Scholarship Scheme, Fall 2026",
+    "body_words": 148,
+    "blocks": [
+      "b2",
+      "b3",
+      "b5",
+      "b6",
+      "b7"
+    ],
+    "text": "BU Financial Assistance Scholarship Scheme, Fall 2026\n\nBahria University invites applications from students of all batches, including Fall 2026, who demonstrate good academic standing and require financial assistance to continue their higher education. Eligible students may apply through their CMS Student Profile from 15 to 25 September 2026 and are required to upload all requisite supporting documents with their application.\nApplicants will be evaluated through an initial interview conducted by the Campus Scholarship Committee, using the Candidate Evaluation Report available on CMS. For more details about the eligibility criteria, please click here.\nApplication Details and Deadline:\nApplication Portal: CMS Student Profile Application Deadline: 25 September 2026\nStudents are advised to submit complete applications within the stipulated timeline. Applications received after the deadline will not be entertained.\nFor further information, please refer to the CMS portal and respective CU websites. Need-based scholarship applicant and awardee information will be kept confidential and must not be shared publicly.",
+    "meta": {
+      "ocr": false,
+      "url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=10127&websiteId=1",
+      "part": 1,
+      "parts": 1,
+      "terms": [
+        {
+          "term": "Fall 2026",
+          "status": "current",
+          "found_in": "title"
+        }
+      ],
+      "title": "BU Financial Assistance Scholarship Scheme, Fall 2026",
+      "campus": null,
+      "recipe": "whole_page",
+      "clauses": null,
+      "language": "en",
+      "page_type": "scholarship",
+      "pdf_pages": null,
+      "department": null,
+      "source_key": "page:10127",
+      "table_rows": null,
+      "term_status": "current",
+      "content_hash": "sha256:4b4cd1c28b7e0b260d1843a1fcc0ed409e882adefae8c12556061cd75b1d04e4",
+      "last_checked": "2026-09-29T07:27:13+00:00",
+      "page_version": 1,
+      "overlap_words": 0
+    }
+  }
+]

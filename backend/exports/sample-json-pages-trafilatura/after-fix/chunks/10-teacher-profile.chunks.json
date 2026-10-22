@@ -1,0 +1,53 @@
+[
+  {
+    "chunk_id": "url:/home/facultydetails?facultyid=10#c1",
+    "position": 1,
+    "kind": "text",
+    "recipe": "whole_page",
+    "breadcrumb": "SADIA SHERAZI",
+    "body_words": 189,
+    "blocks": [
+      "b2",
+      "b3",
+      "b6",
+      "b8",
+      "b9"
+    ],
+    "text": "SADIA SHERAZI\n\nPERSONAL INFORMATION\nEmail; sadiasherazi.ncmpr@bahria.edu.pk\nPhone Ext.; +92219924002-6\nResearch Areas / Expertise; Port & Shipping Mgt, Custom Procedures, Coastal Zone Management, Shipping Law\nQUALIFICATION\nDegree: MS; Passing Year: 2022; Majors: Maritime Ports & Shipping Management; University: Bahria University, Karachi Campus\nDegree: Master of Business Administration; Passing Year: 2010; Majors: Maritime Studies; University: Bahria University, Karachi Campus\nDegree: Bachelors; Passing Year: 1998; Majors: Arts; University: Govt College for Women\nTEACHING EXPERIENCE\nDegree: Designation; Passing Year: From; Majors: To; University: Organization\nDegree: Senior Lecturer; Passing Year: 10-Jun-2010; Majors: Present; University: Bahria University\nDegree: Assistant Operations Manager; Passing Year: 12-Jan-2007; Majors: 30-Jul-2008; University: BOML\nDegree: Import Data Operator; Passing Year: 01-Sep-2008; Majors: 31-Dec-2009; University: International Impex\nDegree: Import/Export Data Manager; Passing Year: 01-Jan-2006; Majors: 31-Dec-2008; University: STA International\nPublications > Journals:\n• Mechanism of Marine Pollution - The Case of Pakistan | Journal of Nautical Eye and Strategic Studies\n• The Effectiveness of Public Administration in Maritime Management – The Case Study of Pakistan | Pakistan Journal of Humanities and Social Sciences\nPublications > Conferences:\n• Importance of Marine Industry of Pakistan | 2nd Winter School of Maritime Affairs\n← Back to list",
+    "meta": {
+      "ocr": false,
+      "url": "https://www.bahria.edu.pk/Home/FacultyDetails?facultyId=10",
+      "part": 1,
+      "parts": 1,
+      "terms": [],
+      "title": "SADIA SHERAZI",
+      "campus": null,
+      "recipe": "whole_page",
+      "clauses": null,
+      "language": "en",
+      "page_type": "faculty_profile",
+      "pdf_pages": null,
+      "department": null,
+      "source_key": "url:/home/facultydetails?facultyid=10",
+      "table_rows": {
+        "b2": [
+          [
+            2,
+            4
+          ]
+        ],
+        "b3": [
+          [
+            1,
+            9
+          ]
+        ]
+      },
+      "term_status": null,
+      "content_hash": "sha256:d880c513545d2e3b44b9d60c67f38429856746272a3043e4fbec638e659895a6",
+      "last_checked": "2026-10-12T15:58:02+00:00",
+      "page_version": 2,
+      "overlap_words": 0
+    }
+  }
+]

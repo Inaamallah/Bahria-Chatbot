@@ -1,0 +1,64 @@
+{
+  "run_id": "20260928-165215",
+  "today": "2026-09-28",
+  "options": {
+    "follow": 0,
+    "js": false,
+    "embed": false,
+    "refetch": true
+  },
+  "tools": [
+    "tesseract: MISSING — install: winget install UB-Mannheim.TesseractOCR  (then reopen the terminal)",
+    "ocrmypdf: MISSING — pip install ocrmypdf (needs Tesseract + Ghostscript: winget install ArtifexSoftware.GhostScript)"
+  ],
+  "requests_made": 2,
+  "rows": [
+    {
+      "key": "home:index",
+      "url": "https://www.bahria.edu.pk/?s=nccpl+uis+login",
+      "href": "home_index/report.html",
+      "page_type": "general",
+      "method": "fallback:trafilatura",
+      "blocks": 35,
+      "tables": 0,
+      "rows": 0,
+      "outcome": "PASS WITH FLAG",
+      "problems": 6,
+      "worst": "Main content from the template rule (not the fallback): PASS WITH FLAG — fallback used — admin should add a template rule",
+      "fixture": "tests\\fixtures\\general\\home_index.html (no parser for this type)",
+      "problem_list": [
+        {
+          "rank": 2,
+          "category": "lost content",
+          "problem": "Main content from the template rule (not the fallback): PASS WITH FLAG — fallback used — admin should add a template rule"
+        },
+        {
+          "rank": 2,
+          "category": "lost content",
+          "problem": "Page does not need JavaScript: PASS WITH FLAG — needs_js: empty_section_after_heading: BU Documentary"
+        },
+        {
+          "rank": 2,
+          "category": "lost content",
+          "problem": "107 text block(s) (475 words) not kept anywhere (outside header/main/footer)"
+        },
+        {
+          "rank": 2,
+          "category": "lost content",
+          "problem": "warning: no_template_match"
+        },
+        {
+          "rank": 2,
+          "category": "lost content",
+          "problem": "warning: needs_js: empty_section_after_heading: BU Documentary"
+        },
+        {
+          "rank": 3,
+          "category": "junk and noise",
+          "problem": "leak: noise phrase — Pakistan’s premier higher education institutions. Learn More University Pulse: Stay Updated with Bahria News!"
+        }
+      ],
+      "known": []
+    }
+  ]
+}

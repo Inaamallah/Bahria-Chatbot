@@ -1,0 +1,383 @@
+{
+  "title": "Bahria University Policy for Students",
+  "blocks": [
+    {
+      "id": "b1",
+      "ocr": true,
+      "page": 1,
+      "text": "Do you offer support services for people with disabilities?",
+      "type": "paragraph"
+    },
+    {
+      "id": "b2",
+      "ocr": true,
+      "page": 1,
+      "text": "Bahria University has developed policy Disable people. The key content of the policy is given at\nAnnex ‘A’. The Directorate of Student affairs is responsible to facilitate disable people and\nimplement policies and procedures to support for people with disabilities. BU also developed\nHealth, Safety and Environment Policy in 2021. One of the key aspects of the policy is\nAdministration of Persons with Disabilities (PWDs). The details are given in Annex ‘B’.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b3",
+      "ocr": true,
+      "page": 2,
+      "text": "Bahria University Policy for Students",
+      "type": "heading",
+      "level": 1
+    },
+    {
+      "id": "b4",
+      "ocr": true,
+      "page": 2,
+      "text": "with Disabilities",
+      "type": "heading",
+      "level": 1
+    },
+    {
+      "id": "b5",
+      "ocr": true,
+      "page": 2,
+      "text": "(2022)",
+      "type": "heading",
+      "level": 1
+    },
+    {
+      "id": "b6",
+      "ocr": true,
+      "page": 2,
+      "text": "1",
+      "type": "paragraph"
+    },
+    {
+      "id": "b7",
+      "ocr": true,
+      "page": 3,
+      "text": "Table of Contents\n1.\nPreamble ................................................................................................................................. 4",
+      "type": "paragraph"
+    },
+    {
+      "id": "b8",
+      "ocr": true,
+      "page": 3,
+      "text": "2.\nBU Commitment and Observance of HEC Principles........................................................... 4",
+      "type": "paragraph"
+    },
+    {
+      "id": "b9",
+      "ocr": true,
+      "page": 3,
+      "text": "3.\nScope and Applicability ......................................................................................................... 5",
+      "type": "paragraph"
+    },
+    {
+      "id": "b10",
+      "ocr": true,
+      "page": 3,
+      "text": "4.\nConceptual Framework of Supporting Students with Disabilities ..................................... 5",
+      "type": "paragraph"
+    },
+    {
+      "id": "b11",
+      "ocr": true,
+      "page": 3,
+      "text": "5.\nCampus Accessibility Committee and Disability Coordinators .......................................... 6",
+      "type": "paragraph"
+    },
+    {
+      "id": "b12",
+      "ocr": true,
+      "page": 3,
+      "text": "6.\nFacilitation of during Admission, Study Programs and Examinations ............................ 10",
+      "type": "paragraph"
+    },
+    {
+      "id": "b13",
+      "ocr": true,
+      "page": 3,
+      "text": "7.\nFinancial Aid, Quotas, and Age Relaxation requirements ................................................. 10",
+      "type": "paragraph"
+    },
+    {
+      "id": "b14",
+      "ocr": true,
+      "page": 3,
+      "text": "8.\nProcess for Requesting Reasonable Accommodations ..................................................... 11",
+      "type": "paragraph"
+    },
+    {
+      "id": "b15",
+      "ocr": true,
+      "page": 3,
+      "text": "9.\nAwareness and Training on Facilitation of Differently-abled Students .......................... 11",
+      "type": "paragraph"
+    },
+    {
+      "id": "b16",
+      "ocr": true,
+      "page": 3,
+      "text": "10.\nImprovement of Support Infrastructure and Redress of Grievances .............................. 12",
+      "type": "paragraph"
+    },
+    {
+      "id": "b17",
+      "ocr": true,
+      "page": 3,
+      "text": "11.\nAnnual Reports to HEC, Further Advice and Guidance ..................................................... 13",
+      "type": "paragraph"
+    },
+    {
+      "id": "b18",
+      "ocr": true,
+      "page": 3,
+      "text": "12.\nRevision and Amendment of BU Guidelines ...................................................................... 13",
+      "type": "paragraph"
+    },
+    {
+      "id": "b19",
+      "ocr": true,
+      "page": 3,
+      "text": "LIST OF ANNEXES ............................................................................... Error! Bookmark not defined.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b20",
+      "ocr": true,
+      "page": 3,
+      "text": "Annex A ............................................................................................................................................. 14",
+      "type": "paragraph"
+    },
+    {
+      "id": "b21",
+      "ocr": true,
+      "page": 3,
+      "text": "Organizational Framework For Support Of Students With Disabilities .......................................... 14",
+      "type": "paragraph"
+    },
+    {
+      "id": "b22",
+      "ocr": true,
+      "page": 3,
+      "text": "Annex B ............................................................................................................................................. 15",
+      "type": "paragraph"
+    },
+    {
+      "id": "b23",
+      "ocr": true,
+      "page": 3,
+      "text": "Responsibility Matrix For Facilitation Of Students With Disabilities ............................................. 15",
+      "type": "paragraph"
+    },
+    {
+      "id": "b24",
+      "ocr": true,
+      "page": 3,
+      "text": "Annex C ............................................................................................................................................. 24",
+      "type": "paragraph"
+    },
+    {
+      "id": "b25",
+      "ocr": true,
+      "page": 3,
+      "text": "2",
+      "type": "paragraph"
+    },
+    {
+      "id": "b26",
+      "ocr": true,
+      "page": 4,
+      "text": "LETTER OF PROMULGATION\n1.\nThis document is hereby titled as “Bahria University Policy for Students with\nDisabilities– 2022”.\n2.\nBahria University Policy for Students with Disabilities shall come into force with\nimmediate effect at all Constituent and Affiliated Units of Bahria University.\n3.\nThis main document contains 24 pages (including title page), numbered from 1\nto 24 and contains Annexes A, B and C. Master copy of the document is held with the\nRegulation Cell. In the event of any change desired in the document, Director Students\nAffairs will be contacted for processing as per procedure given in these guidelines.\n4. All Bahria University CUs are to be notified for the establishment of Campus\nAccessibility Committee respectively. Manager Student Support Centers are to be\nnotified of their additional charge as Disability Coordinators as per policy.\n5. Directorate of IT shall ensure necessary adjustments to BU; Central Management\nSystem, Websites & all associated BU digital platforms. All cases involving finances,\ndeviations and exemptions from already promulgated academic, examination and\nadmission rules shall be processed through Directorate of Students Affairs for formal\napproval by the honorable Rector.\n6.\nThese policy guidelines are to be read in conjunction with HEC Policy on\nStudents with Disabilities at HEIs in Pakistan 2021 and BU rules / regulations. In\nmatters where this policy is silent, relevant rules, regulations and procedures of BU shall\napply. In addition, any revision, additions or changes made in the original HEC policy\nshall be complied with and incorporated in these guidelines with prior approval of the\nHonorable Rector Bahria University and promulgated through Registrar.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b27",
+      "ocr": true,
+      "page": 4,
+      "text": "SHAFQAT AZAD SI(M), S.Bt\nCommodore (Retd)\nDated: ____ June 2022\nRegistrar",
+      "type": "paragraph"
+    },
+    {
+      "id": "b28",
+      "ocr": true,
+      "page": 4,
+      "text": "3",
+      "type": "paragraph"
+    },
+    {
+      "id": "b29",
+      "ocr": true,
+      "page": 5,
+      "text": "Bahria University Policy for Students with Disabilities",
+      "type": "heading",
+      "level": 2
+    },
+    {
+      "id": "b30",
+      "ocr": true,
+      "page": 5,
+      "text": "1.\nPreamble",
+      "type": "paragraph"
+    },
+    {
+      "id": "b31",
+      "ocr": true,
+      "page": 5,
+      "text": "This document lays down the Bahria University (BU) guidelines for differently-abled\nstudents for the practical implementation of HEC’s Policy for Students with Disabilities\nat HEIs in Pakistan (2021). It is important that all those involved in the academic and\nadministrative functions at Bahria University go through HEC policy and this document\nfor gaining clear insights into the regulatory framework and achieving expected\noutcomes to contribute meaningfully towards well-being of students with disabilities at\nCUs.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b32",
+      "ocr": true,
+      "page": 5,
+      "text": "2.\nBU Commitment and Observance of HEC Principles",
+      "type": "paragraph"
+    },
+    {
+      "id": "b33",
+      "ocr": true,
+      "page": 5,
+      "text": "In line with HEC Policy for Students with Disabilities - 2021, Bahria University affirms\nits commitment to the following laid down principles:\n2.1\nBahria University is committed to the objective that no one should be denied\naccess to higher education, which includes ensuring that people with disabilities have\nequal opportunities to access and attain higher education.\n2.2\nThese guidelines aim at creating an enabling environment for inclusive education\nat all Constituent and Affiliated Units of Bahria University and facilitate the participation\nof students with disabilities in all academic and extra-curricular aspects.\n2.3\nThese guidelines recognize that disability covers a wide range of impairments\nand different disabilities can have varying impacts on study, work, and other aspects of\nlife.\n2.4\nThese guidelines affirm that persons with disabilities are valuable members of\nour society, and it is the obligation of all those involved in academic and administrative\nfunctions at Bahria University to undertake all reasonable actions to enable persons\nwith disabilities to avail the opportunities for higher education available to other\nstudents.\n2.5\nBahria University stands committed to facilitate in academic and career pursuits\nof persons with disabilities and provide students with disabilities with equal\neducational opportunities, recognition of their inherent dignity, and protection of their\nrights.\n2.6\nThese guidelines conform to fulfillment of HEC’s regulatory framework and\nquality standards with respect to facilitation of students with disabilities. It is mandated\nthat no student shall be subjected to discrimination at any stage during their academic\nor professional pursuits on the basis of any disability.\n2.7\nBesides HEC’s Policy for Students with Disabilities 2021, Bahria University shall\nhonor and uphold the rights and privileges of special and differently-abled applicants\nand students enshrined in relevant Federal / Provincial legislations and UN SDGs 2030\nAgenda (Goal 10 related to reducing inequalities).",
+      "type": "paragraph"
+    },
+    {
+      "id": "b34",
+      "ocr": true,
+      "page": 5,
+      "text": "4",
+      "type": "paragraph"
+    },
+    {
+      "id": "b35",
+      "ocr": true,
+      "page": 6,
+      "text": "3.\nScope and Applicability",
+      "type": "paragraph"
+    },
+    {
+      "id": "b36",
+      "ocr": true,
+      "page": 6,
+      "text": "3.1\nApplicability.\nHEC policy guidelines are applicable to both prospective\nstudents with disabilities who seek admissions into academic programs offered by\nBahria University as well as those students who develop any disability or impairments\nduring the course of their studies.\n3.2\nDefinition of Disability.\nThe term “disability” is defined in HEC Policy for\nStudents with Disabilities 2021 as any long-term physical, mental, intellectual, or\nsensory impairment, which may hinder a student’s ability to effectively participate in\nnormal day-to-day activities on an equal basis with others.\n3.3\nDisability Certificate.\nThe term “Disability Certificate” as used in HEC policy\nshall means the disability certificate issued for persons with disabilities from the\nNational/Provincial Council for the Rehabilitation of Disabled Persons or a CNIC with a\ndisability logo or proof of registration in NADRA’s database as a ‘special person’. A\nstudent’s qualification with disabilities shall be verified by the Campus Accessibility\nCommittee after scrutiny of relevant medical documents / certificates, medical and\npsychological assessment as deemed necessary.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b37",
+      "ocr": true,
+      "page": 6,
+      "text": "3.4\nTemporary Disability.\nA student with a temporary disability may receive\naccommodations as needed on a case by case basis upon submission of a medical\ncertificate by a registered medical practitioner and upon recommendation by the\nCampus Accessibility Committee for reasons to be recorded in writing. All such cases\nare to be immediately brought to the notice of Campus Accessibility Committee by the\nrespective Disability Coordinators.\n4.\nConceptual Framework of Supporting Students with Disabilities",
+      "type": "paragraph"
+    },
+    {
+      "id": "b38",
+      "ocr": true,
+      "page": 6,
+      "text": "4.1\nThe Concept. Bahria University has multiple and geographically dispersed\ncampuses. For effective implementation of the HEC policy while retaining\nadministrative flexibility, there shall be a Campus Accessibility Committee at each CU\nunder the chairmanship of respective DG thereby providing local on-site support within\neasy reach of students with disabilities. All matters involving facilitation of students\nwith disabilities requiring approval and / or support from BUHO shall be referred to\nDirector Students Affairs (DSA). Directorate of Student Affairs will act as a focal point at\nBUHO for coordination of all such cases received from CUs and their processing with\ninput from relevant Dtes at BUHO.\n4.2\nAnticipatory and Individual-Focused Support. Students with similar\ndisabilities and impairment affect them in varying degrees. Hence, a generic one-size-\nfits-all solution will not work. It is important that assessment of need of each eligible\nstudent is carried out in working out their unique facilitation needs. While the",
+      "type": "paragraph"
+    },
+    {
+      "id": "b39",
+      "ocr": true,
+      "page": 6,
+      "text": "5",
+      "type": "paragraph"
+    },
+    {
+      "id": "b40",
+      "ocr": true,
+      "page": 7,
+      "text": "infrastructure and teaching methods are improvised and supplemented with\ntechnological aids to suit the individual needs of differently-abled students, all\nfacilitations are to be planned in an anticipatory manner. This implies that necessary\narrangements for providing minimum facilitation to students with disabilities are\nplanned in a way that right support is available at the right time, at the right place and\nwith full visibility to all stakeholders.\n4.3\nConsultative and Cooperative Approach.\nThe assessment of need and\nsubsequent facilitation entails a regular interaction (both formal and informal) among\nfaculty, administrative officials, differently-abled students and their families through an\nopen and cooperative consultation process. The students should be made to feel free in\nconveying their requirements, complaints (if any) and are given suitable options for\nagreement to solutions that would best satisfy their unique needs. The Campus\nAccessibility Committee eat CUs will provide first tier of support in identification of\nstudents with disabilities and assessment of their specific needs requiring facilitation.\n4.4\nMinimum Reasonable Accommodation.\nBahria\nUniversity\nshall\nendeavor to exceed the minimum reasonable facilitation criteria laid down by HEC for\nstudents with disabilities, while ensuring that quality of education and sanctity of the\nassessment processes are not compromised.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b41",
+      "ocr": true,
+      "page": 7,
+      "text": "5.\nCampus Accessibility Committee and Disability Coordinators",
+      "type": "paragraph"
+    },
+    {
+      "id": "b42",
+      "ocr": true,
+      "page": 7,
+      "text": "The composition and charter of duties are covered in the succeeding paragraphs, while\ntheir specific functions are laid down in Annex B and Annex C.\n5.1\nCampus Accessibility Committee.\nComposition\nof\nthe\nCampus\nAccessibility Committee is given below; whereas, their nomination shall be made by\nname and designation through official notification of Secretary of the Committee with\nthe approval of concerned DG. A copy of the notification will be forwarded to Director\nStudent Affairs (DSA) at BUHO:-\n5.1.1 Standing Committee Members:",
+      "type": "paragraph"
+    },
+    {
+      "id": "b43",
+      "ocr": true,
+      "page": 7,
+      "text": "a.\nDirector General of CU / Director BULC\n(Chairperson)\nb.\nConcerned Director CU (except BULC)\n(Member)\nc.\nConcerned Principal(s)of CU (HoDs for BULC)\n(Member)\nd.\nDD (Academics) / DD (Exams)\n(Member)\ne.\nMedical Officer / Psychologist\n(Member)\nf.\nCU Representative of Students with Disabilities (Member)\ng.\nDisability Coordinator of CU\n(Secretary / Non-Voting)",
+      "type": "paragraph"
+    },
+    {
+      "id": "b44",
+      "ocr": true,
+      "page": 7,
+      "text": "5.1.2 In-Attendance Members: Chairperson Campus Accessibility Committee may\nco-opt any other member to attend the proceedings for timely and effective facilitation\nof students with disabilities as per agenda.\n5.1.3 Work of Accessibility Committee: General Provisions for work of the Campus\nAccessibility Committee as mandated by HEC policy is given below:",
+      "type": "paragraph"
+    },
+    {
+      "id": "b45",
+      "ocr": true,
+      "page": 7,
+      "text": "6",
+      "type": "paragraph"
+    },
+    {
+      "id": "b46",
+      "ocr": true,
+      "page": 8,
+      "text": "a.\nIn absence of the Chair, the senior most member shall act as Chair of the\nmeeting.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b47",
+      "ocr": true,
+      "page": 8,
+      "text": "b.\nThe Chair and the members shall hold office during the period of their\ndesignated appointments at BU. Any changes in composition of the committee\nshall be notified by the Secretary of the Committee after approval of the\nChairperson.\nc.\nThe disabled students shall nominate their representative on the Campus\nAccessibility Committee (through a majority vote).\n5.1.4 Roles and Responsibilities of the Campus Accessibility Committee. The\nCampus Accessibility Committee shall be responsible for the following:",
+      "type": "paragraph"
+    },
+    {
+      "id": "b48",
+      "ocr": true,
+      "page": 8,
+      "text": "a.\nDetermining what accommodations and facilitations are needed for\nstudents with disabilities at CU including, where necessary, arranging for\ndisability assessment by a professional Medical specialist / Psychologist.\nb.\nArranging and overseeing the provision of reasonable accommodations in\naccordance with HEC policy and BU guidelines at CU.\nc.\nAssessment of Need of each eligible student with regard to administrative\nand academic facilitation needed at campus at the time of entrance exam and\nduring the course of their studies.\nd.\nScrutinize and validate applications of students with disabilities for\nfinancial aid and purchase of personal aids, assistive technology solutions and\nother arrangements.\ne\nForward cases / applications to the Campus Accessibility Committee\nrequiring financial approval, special provisions, deviations from admission,\nacademic and examination rules for approval of Competent Authority.\nf.\nOverseeing and monitoring of on-site arrangements for facilitation of\nstudents with disabilities as admissible under HEC policy and covered in these\nguidelines.\ng.\nProviding information and advice to students and parents on the facilities\nand support available at the campus for students with disabilities directly and /\nor through Disability Coordinators.\nh.\nAdvising the faculty on the policies and procedures relevant to students\nwith disabilities and how best to facilitate and accommodate such students.",
+      "type": "paragraph"
+    },
+    {
+      "id": "b49",
+      "ocr": true,
+      "page": 8,
+      "text": "7",
+      "type": "paragraph"
+    },
+    {
+      "id": "b50",
+      "ocr": true,
+      "page": 9,
+      "text": "Annex ‘B’",
+      "type": "paragraph"
+    }
+  ],
+  "doc_id": "file:69821e5a-2be7-4d84-8e6d-61ba18478b57@v1",
+  "source": {
+    "url": "https://www.bahria.edu.pk/content/Downloads/69821e5a-2be7-4d84-8e6d-61ba18478b57.pdf",
+    "final_url": "https://www.bahria.edu.pk/content/Downloads/69821e5a-2be7-4d84-8e6d-61ba18478b57.pdf",
+    "fetched_at": "2026-09-29T12:50:51+05:00",
+    "content_type": "application/pdf",
+    "raw_snapshot": "s3://bahria-raw-files/www.bahria.edu.pk/downloads/disable-policies__file-69821e5a-2be7-4d84-8e6d-61ba18478b57/2026-09-29_12-50__version-1.pdf",
+    "canonical_key": "file:69821e5a-2be7-4d84-8e6d-61ba18478b57"
+  },
+  "language": "en",
+  "warnings": [
+    "no_text_layer",
+    "text_layer_is_ocr_trust_numbers_less"
+  ],
+  "extraction": {
+    "ocr": true,
+    "method": "pdf:ocrmypdf+pymupdf",
+    "warnings": [
+      "no_text_layer",
+      "text_layer_is_ocr_trust_numbers_less"
+    ],
+    "text_source": "ocr",
+    "content_hash": "sha256:5533cee849bd354343fa574e74972efff9f09a023b5e6a003b621e49f9074620"
+  }
+}

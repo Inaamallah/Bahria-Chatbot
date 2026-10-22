@@ -1,0 +1,47 @@
+[
+  {
+    "chunk_id": "page:3460#c1",
+    "position": 1,
+    "kind": "text",
+    "recipe": "whole_page",
+    "breadcrumb": "Bahria University",
+    "body_words": 129,
+    "blocks": [
+      "b1",
+      "b2",
+      "b3",
+      "b4",
+      "b6"
+    ],
+    "text": "Bahria University\n\nTo become a knowledge and creativity driven international university that contributes towards the development of society.\nTo ensure academic excellence through the deliverance of quality education and applied research in a collegiate environment\nhaving strong linkages with industry and international community to meet the social challenges.\n• Integrity\n• Creativity\n• Excellence\n• Positivity\n• Tolerance\n• Humanity\n• Self Discipline\nMapping of PEOs to university vision and mission: PEOs: PEO 1; University Vision: ✓; University Mission: ✓\nMapping of PEOs to university vision and mission: PEOs: PEO 2; University Vision: ✓; University Mission: ✓\nMapping of PEOs to university vision and mission: PEOs: PEO 3; University Vision: ✓; University Mission: ✓\nMapping of PEOs to university vision and mission: PEOs: PEO 4; University Vision: ✓; University Mission: ✓",
+    "meta": {
+      "ocr": false,
+      "url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=3460&WebsiteID=5",
+      "part": 1,
+      "parts": 1,
+      "terms": [],
+      "title": "Bahria University",
+      "campus": null,
+      "recipe": "whole_page",
+      "clauses": null,
+      "language": "en",
+      "page_type": "general",
+      "pdf_pages": null,
+      "department": null,
+      "source_key": "page:3460",
+      "table_rows": {
+        "b6": [
+          [
+            1,
+            4
+          ]
+        ]
+      },
+      "term_status": null,
+      "content_hash": "sha256:b2fc7f6dcaef5f95d1e78e1c73bc52ae1018c5321def93f413a7d58de2cc3f14",
+      "last_checked": "2026-10-12T18:16:31+00:00",
+      "page_version": 1,
+      "overlap_words": 0
+    }
+  }
+]

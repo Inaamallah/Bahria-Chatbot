@@ -1,0 +1,40 @@
+{
+  "title": "Chief Minister Merit Scholarship Program",
+  "blocks": [
+    {
+      "id": "b1",
+      "text": "Bahria University Discovering Knowledge About Academics Admissions Research & Innovations International Campus Chief Minister Merit Scholarship Program Will be updated soon.",
+      "type": "paragraph"
+    }
+  ],
+  "doc_id": "page:5337@v1",
+  "source": {
+    "url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5337&WebsiteID=0",
+    "final_url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5337&WebsiteID=0",
+    "fetched_at": "2026-10-12T18:31:28+05:00",
+    "content_type": "text/html",
+    "raw_snapshot": "s3://bahria-raw-files/www.bahria.edu.pk/pages/chief-minister-merit-scholarship-program__page-5337/2026-10-12_18-31__version-1.html",
+    "canonical_key": "page:5337"
+  },
+  "language": "en",
+  "warnings": [
+    "failed_safety_checks: enough_text",
+    "very_little_text",
+    "fallback_trafilatura_used",
+    "needs_js: main_box_nearly_empty (22 chars besides the title)",
+    "rendered_with_playwright"
+  ],
+  "extraction": {
+    "ocr": false,
+    "method": "fallback:trafilatura",
+    "warnings": [
+      "failed_safety_checks: enough_text",
+      "very_little_text",
+      "fallback_trafilatura_used",
+      "needs_js: main_box_nearly_empty (22 chars besides the title)",
+      "rendered_with_playwright"
+    ],
+    "text_source": "html",
+    "content_hash": "sha256:18abbbb986f7fac38763df03668f1d66017a5914216b34a5a5ca0e1bf6103d18"
+  }
+}

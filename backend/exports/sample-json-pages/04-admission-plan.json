@@ -1,0 +1,120 @@
+{
+  "title": "ADMISSION PLAN - SPRING 2027",
+  "blocks": [
+    {
+      "id": "b1",
+      "text": "ADMISSION PLAN - SPRING 2027",
+      "type": "heading",
+      "level": 1
+    },
+    {
+      "id": "b2",
+      "text": "How to apply Scholarships Admission Quota BUET / Admission Test Subjects Test Exemption Quick Contact Offered Programmes",
+      "type": "nav",
+      "links": [
+        {
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5550&WebsiteID=1",
+          "text": "How to apply"
+        },
+        {
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4661&WebsiteID=1",
+          "text": "Scholarships"
+        },
+        {
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4662&WebsiteID=1",
+          "text": "Admission Quota"
+        },
+        {
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4663&WebsiteID=1",
+          "text": "BUET / Admission Test Subjects"
+        },
+        {
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4664&WebsiteID=1",
+          "text": "Test Exemption"
+        },
+        {
+          "href": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=4665&WebsiteID=1",
+          "text": "Quick Contact"
+        },
+        {
+          "href": "https://www.bahria.edu.pk/home/index#admissions_page",
+          "text": "Offered Programmes"
+        }
+      ],
+      "nav_reason": "link_dense"
+    },
+    {
+      "id": "b3",
+      "rows": [
+        [
+          "Admissions Open",
+          "15-Sep-2026",
+          "Tuesday"
+        ],
+        [
+          "Admissions Close",
+          "22-Oct-2026",
+          "Thursday"
+        ],
+        [
+          "BUET at BUKC",
+          "w.e.f 24-Oct-2026",
+          "Saturday"
+        ],
+        [
+          "BUET Result",
+          "30-Oct-2026",
+          "Friday"
+        ]
+      ],
+      "type": "table",
+      "header": [
+        "Event",
+        "Date",
+        "Day"
+      ],
+      "caption": "Doctor of Physical Therapy (DPT) Programme for Spring 2027 semester at BUHS-CK",
+      "grid_meta": {
+        "copied": [],
+        "missing": [],
+        "multiline": [],
+        "title_rows": 1,
+        "header_rows": 1,
+        "origin_rows": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "cells_written": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "full_width_rows": []
+      },
+      "title_rows": [
+        "Doctor of Physical Therapy (DPT) Programme for Spring 2027 semester at BUHS-CK"
+      ]
+    }
+  ],
+  "doc_id": "page:5546@v1",
+  "source": {
+    "url": "https://www.bahria.edu.pk/page/RedirectToPageTemplate?pageContentId=8895&websiteId=1",
+    "final_url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5546&WebsiteID=1",
+    "fetched_at": "2026-09-29T12:27:54+05:00",
+    "content_type": "text/html",
+    "raw_snapshot": "s3://bahria-raw-files/www.bahria.edu.pk/pages/admission-plan-spring-2027__page-5546/2026-09-29_12-27__version-1.html",
+    "canonical_key": "page:5546"
+  },
+  "language": "en",
+  "warnings": [],
+  "extraction": {
+    "ocr": false,
+    "method": "template:bu_standard",
+    "warnings": [],
+    "text_source": "html",
+    "content_hash": "sha256:44a691cc3aea3d1d1bbbb0ee61b5a85129bfcaba65ce94f9acb19172fd28b59a"
+  }
+}

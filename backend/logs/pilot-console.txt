@@ -1,0 +1,26 @@
+BU-InfoBot crawl · 2026-09-29 12:26 PKT · tools {'tesseract': 'C:\\Program Files\\Tesseract-OCR\\tesseract.EXE', 'ocrmypdf': 'C:\\Users\\staff\\Documents\\BUKC Chatbot\\backend\\.venv\\Scripts\\ocrmypdf.EXE', 'ghostscript': 'missing'}
+log file: C:\Users\staff\Documents\BUKC Chatbot\backend\logs\crawl-2026-09-29_1.log
+run 1 (full-sweep) max pages 200
+int.bahria.edu.pk: robots.txt none; sitemap none
+www.bahria.edu.pk: robots.txt none; sitemap none
+ALERT [warning] unknown_layout: Unknown layout (no template rule): div.homepage | div.content_container | div#announcementPopup — first seen on home:index
+ALERT [warning] unknown_layout: Unknown layout (no template rule): div.homepage | div.content_container — first seen on url:/alumni
+ALERT [warning] unknown_layout: Unknown layout (no template rule): div.contentpage | div.container-fluid | div.content_container — first seen on url:/page/jobspage?jobcontentid=1
+ALERT [warning] unknown_layout: Unknown layout (no template rule): form#form1 — first seen on int:home:index
+[12:27:39] done 25/200 · queue 223 · new 25 changed 0 unchanged 0 failed 0 skipped 0 alias 0 dup 0 · images 2 data-urls 0 rendered 3 · requests 65 (0.0% failed) · 2.9 MB
+C:\Users\staff\Documents\BUKC Chatbot\backend\.venv\Lib\site-packages\PIL\Image.py:1136: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+[12:29:15] done 50/200 · queue 1148 · new 46 changed 0 unchanged 0 failed 4 skipped 0 alias 0 dup 0 · images 5 data-urls 0 rendered 12 · requests 156 (0.0% failed) · 6.2 MB
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+[12:35:17] done 75/200 · queue 2225 · new 69 changed 0 unchanged 0 failed 6 skipped 0 alias 0 dup 0 · images 5 data-urls 0 rendered 13 · requests 189 (0.0% failed) · 94.2 MB
+[12:44:20] done 100/200 · queue 2205 · new 94 changed 0 unchanged 0 failed 6 skipped 0 alias 0 dup 0 · images 5 data-urls 0 rendered 13 · requests 214 (0.0% failed) · 261.4 MB
+Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+[12:50:46] done 125/200 · queue 2181 · new 115 changed 0 unchanged 0 failed 6 skipped 0 alias 1 dup 3 · images 5 data-urls 0 rendered 13 · requests 240 (0.0% failed) · 298.9 MB
+Could not get FontBBox from font descriptor because None cannot be parsed as 4 floats
+[12:57:44] done 150/200 · queue 2158 · new 133 changed 0 unchanged 0 failed 6 skipped 0 alias 1 dup 10 · images 5 data-urls 0 rendered 13 · requests 265 (0.0% failed) · 323.1 MB
+ALERT [warning] unknown_layout: Unknown layout (no template rule): div.homepage | div.container-fluid | div.content_container — first seen on page:8108
+[13:00:48] done 175/200 · queue 2150 · new 154 changed 0 unchanged 0 failed 6 skipped 0 alias 1 dup 14 · images 5 data-urls 0 rendered 25 · requests 366 (0.0% failed) · 342.4 MB
+[13:05:22] done 200/200 · queue 2126 · new 179 changed 0 unchanged 0 failed 6 skipped 0 alias 1 dup 14 · images 5 data-urls 0 rendered 25 · requests 391 (0.0% failed) · 361.5 MB
+ALERT [warning] page_limit_hit: The run stopped at the page limit (200); 2126 URLs were still queued.
+run 1 stopped: page limit reached (200); 2126 URLs still queued · [13:05:22] done 200/200 · queue 2126 · new 179 changed 0 unchanged 0 failed 6 skipped 0 alias 1 dup 14 · images 5 data-urls 0 rendered 25 · requests 391 (0.0% failed) · 361.5 MB
+crawl report: C:\Users\staff\Documents\BUKC Chatbot\backend\reports\crawl-2026-09-29_1\crawl-report.html

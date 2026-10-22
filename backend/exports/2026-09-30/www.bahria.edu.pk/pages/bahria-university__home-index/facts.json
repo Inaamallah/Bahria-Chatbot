@@ -1,0 +1,193 @@
+{
+  "parser_note": "no parser for page type 'general' (text search only)",
+  "facts": {
+    "contact": [
+      {
+        "id": 1,
+        "office": "Head Office",
+        "campus": null,
+        "campus_label_raw": "Head Office",
+        "phone": "+92-51-9260002",
+        "email": null,
+        "address": "Shangrila Road, Sector E-8, Islamabad",
+        "page_key": "home:index",
+        "page_version": 1,
+        "fact_number": 0,
+        "table_block": "footer",
+        "row_index": 0,
+        "flags": [
+          "info:from_site_footer",
+          "info:no_campus_code"
+        ],
+        "validation_outcome": "PASS",
+        "validation_reasons": [],
+        "validation_info": [
+          "from_site_footer",
+          "no_campus_code"
+        ],
+        "created_at": "2026-09-29T07:26:41.494408+00:00"
+      },
+      {
+        "id": 2,
+        "office": "E-8, Islamabad Campus",
+        "campus": "E8",
+        "campus_label_raw": "E-8, Islamabad Campus",
+        "phone": "+92-51-9260002",
+        "email": null,
+        "address": "Shangrila Road, Sector E-8, Islamabad",
+        "page_key": "home:index",
+        "page_version": 1,
+        "fact_number": 1,
+        "table_block": "footer",
+        "row_index": 1,
+        "flags": [
+          "info:from_site_footer"
+        ],
+        "validation_outcome": "PASS",
+        "validation_reasons": [],
+        "validation_info": [
+          "from_site_footer"
+        ],
+        "created_at": "2026-09-29T07:26:41.494408+00:00"
+      },
+      {
+        "id": 3,
+        "office": "H-11, Islamabad Campus",
+        "campus": "H11",
+        "campus_label_raw": "H-11, Islamabad Campus",
+        "phone": "051-9259500, 051-9259493",
+        "email": null,
+        "address": "Plot 83, H-11/4, Islamabad",
+        "page_key": "home:index",
+        "page_version": 1,
+        "fact_number": 2,
+        "table_block": "footer",
+        "row_index": 2,
+        "flags": [
+          "info:from_site_footer"
+        ],
+        "validation_outcome": "PASS",
+        "validation_reasons": [],
+        "validation_info": [
+          "from_site_footer"
+        ],
+        "created_at": "2026-09-29T07:26:41.494408+00:00"
+      },
+      {
+        "id": 4,
+        "office": "Lahore Campus",
+        "campus": "LHR",
+        "campus_label_raw": "Lahore Campus",
+        "phone": "042-99233404",
+        "email": null,
+        "address": "47-C, Civic Center, Johar Town Lahore",
+        "page_key": "home:index",
+        "page_version": 1,
+        "fact_number": 3,
+        "table_block": "footer",
+        "row_index": 3,
+        "flags": [
+          "info:from_site_footer"
+        ],
+        "validation_outcome": "PASS",
+        "validation_reasons": [],
+        "validation_info": [
+          "from_site_footer"
+        ],
+        "created_at": "2026-09-29T07:26:41.494408+00:00"
+      },
+      {
+        "id": 5,
+        "office": "Karachi Campus",
+        "campus": "KHI",
+        "campus_label_raw": "Karachi Campus",
+        "phone": "021 99240002-6",
+        "email": null,
+        "address": "13 National Stadium Road, Karachi",
+        "page_key": "home:index",
+        "page_version": 1,
+        "fact_number": 4,
+        "table_block": "footer",
+        "row_index": 4,
+        "flags": [
+          "info:from_site_footer"
+        ],
+        "validation_outcome": "PASS",
+        "validation_reasons": [],
+        "validation_info": [
+          "from_site_footer"
+        ],
+        "created_at": "2026-09-29T07:26:41.494408+00:00"
+      },
+      {
+        "id": 6,
+        "office": "Institute of Professional Psychology, Karachi",
+        "campus": "IPP",
+        "campus_label_raw": "Institute of Professional Psychology, Karachi",
+        "phone": "+92-21-111-111-028",
+        "email": null,
+        "address": "13 National Stadium Road, Karachi",
+        "page_key": "home:index",
+        "page_version": 1,
+        "fact_number": 5,
+        "table_block": "footer",
+        "row_index": 5,
+        "flags": [
+          "info:from_site_footer"
+        ],
+        "validation_outcome": "PASS",
+        "validation_reasons": [],
+        "validation_info": [
+          "from_site_footer"
+        ],
+        "created_at": "2026-09-29T07:26:41.494408+00:00"
+      },
+      {
+        "id": 7,
+        "office": "Health Sciences Campus, Karachi",
+        "campus": "HSK",
+        "campus_label_raw": "Health Sciences Campus, Karachi",
+        "phone": "+92-21-35319491-6",
+        "email": null,
+        "address": "Adjacent to PNS Shifa, Sailor Street, DHA Phase 2, Karachi",
+        "page_key": "home:index",
+        "page_version": 1,
+        "fact_number": 6,
+        "table_block": "footer",
+        "row_index": 6,
+        "flags": [
+          "info:from_site_footer"
+        ],
+        "validation_outcome": "PASS",
+        "validation_reasons": [],
+        "validation_info": [
+          "from_site_footer"
+        ],
+        "created_at": "2026-09-29T07:26:41.494408+00:00"
+      },
+      {
+        "id": 8,
+        "office": "Health Sciences Campus, Islamabad",
+        "campus": "HSI",
+        "campus_label_raw": "Health Sciences Campus, Islamabad",
+        "phone": "+92-51-8855240",
+        "email": null,
+        "address": "Naval Anchorage, Islamabad",
+        "page_key": "home:index",
+        "page_version": 1,
+        "fact_number": 7,
+        "table_block": "footer",
+        "row_index": 7,
+        "flags": [
+          "info:from_site_footer"
+        ],
+        "validation_outcome": "PASS",
+        "validation_reasons": [],
+        "validation_info": [
+          "from_site_footer"
+        ],
+        "created_at": "2026-09-29T07:26:41.494408+00:00"
+      }
+    ]
+  }
+}

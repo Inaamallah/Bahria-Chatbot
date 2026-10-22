@@ -1,0 +1,1928 @@
+{
+  "results_file": "retrieval-results-2026-10-20_1255.json",
+  "run": {
+    "at": "2026-10-20T12:55:49",
+    "questions": 97,
+    "top": 8,
+    "ai_rewrite": true,
+    "rerank": false,
+    "only_approved": false,
+    "embedded_chunks": 13035,
+    "total_chunks": 13035
+  },
+  "judge": "claude:sonnet",
+  "pass_score": 0.5,
+  "at": "2026-10-21T14:35:11",
+  "overall": {
+    "questions": 97,
+    "contextual_recall": {
+      "scored": 97,
+      "mean": 0.8041,
+      "passed": 79
+    },
+    "contextual_precision": {
+      "scored": 97,
+      "mean": 0.6123,
+      "passed": 63
+    }
+  },
+  "by_question_type": {
+    "factual": {
+      "questions": 52,
+      "contextual_recall": {
+        "scored": 52,
+        "mean": 0.8077,
+        "passed": 42
+      },
+      "contextual_precision": {
+        "scored": 52,
+        "mean": 0.6301,
+        "passed": 34
+      }
+    },
+    "how-to": {
+      "questions": 10,
+      "contextual_recall": {
+        "scored": 10,
+        "mean": 1.0,
+        "passed": 10
+      },
+      "contextual_precision": {
+        "scored": 10,
+        "mean": 0.6478,
+        "passed": 8
+      }
+    },
+    "reasoning": {
+      "questions": 11,
+      "contextual_recall": {
+        "scored": 11,
+        "mean": 0.8182,
+        "passed": 9
+      },
+      "contextual_precision": {
+        "scored": 11,
+        "mean": 0.628,
+        "passed": 8
+      }
+    },
+    "yes/no": {
+      "questions": 24,
+      "contextual_recall": {
+        "scored": 24,
+        "mean": 0.7083,
+        "passed": 18
+      },
+      "contextual_precision": {
+        "scored": 24,
+        "mean": 0.5517,
+        "passed": 13
+      }
+    }
+  },
+  "per_question": [
+    {
+      "id": "q_001",
+      "question": "who heads physiology at the islamabad medical campus?",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 16097,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because sentence 1, stating that Prof. Dr. Ghulam Mustafa Lodhi is HOD Physiology at Health Sciences Islamabad Campus, is fully attributed to the 2nd node in retrieval context, which explicitly lists this name and designation under the Physiology section of the Health Sciences Islamabad Campus faculty list. Great job, this is a perfectly supported result!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.5,
+        "reason": "The score is 0.50 because although the correct answer appears in the retrieval contexts, it is not ranked at the top. The first node is irrelevant, as noted in its reason: 'This text only describes the general BUIC campus locations, schools, and student numbers; it does not mention Physiology or its HOD.' The second node is the relevant one, correctly identifying 'Prof. Dr. Ghulam Mustafa Lodhi' as 'HOD Physiology', but it should have been ranked first. The remaining nodes (third through eighth) are all irrelevant, consisting of duplicate general campus descriptions, a profile of an Associate Professor of Physiology who is not the HOD, and a description of the unrelated Anatomy Department and its head. Because the single relevant node is sandwiched among multiple irrelevant nodes rather than appearing first, the contextual precision score is held at 0.50 rather than higher.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_002",
+      "question": "is the eye anatomy part of first year BDS module 3 at the karachi dental college?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 12434,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because neither sentence in the expected output can be attributed to the retrieval context. Sentence 1 ('Yes.') is a bare affirmation with no node containing an explicit confirmation statement to match it to. Sentence 2's claim that Module III covers 'gross anatomical features of the eye with its neurovascular supply' is not supported by any node: the 1st node (MODULE III > IL, PW > OSPE) only references 'microscopic features of eye,' not gross anatomy, and the 7th node (MODULE III > SGIS > OSPE) only mentions identifying extra-ocular and facial muscles on a model, with no mention of gross eye anatomy or neurovascular supply.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.6429,
+        "reason": "The score is 0.64 because although the top-ranked node in retrieval contexts correctly supports the input, explicitly stating 'ANATOMY: 23.; Describe the microscopic features of eye' from Module III, the second-ranked node is irrelevant, only establishing general Module III subject context 'while it doesn't mention \"eye\" directly'. Lower-ranked irrelevant nodes further hurt the score: the third node concerns 'BDS Final Year Module X/XI/XII schedules for Orthodontics and Prosthodontics, unrelated to first year BDS Module III or eye anatomy', the fourth node only confirms 'Module III exists for Anatomy but contains no mention of eye anatomy specifically', the fifth node is about 'BDS Second Year Module V covering Dental Materials, Pathology, and Microbiology topics', and the sixth node again covers 'BDS Final Year Module XII Orthodontics and Prosthodontics schedules'. A relevant node does appear at rank seven, confirming eye-related content via 'Identify the extra-ocular and facial muscles on a given model' within Module III, but by then several irrelevant nodes have already been ranked higher. The final node is also irrelevant, describing 'Module II content... not Module III, and does not mention eye anatomy'. Because relevant nodes are interspersed with and outranked by multiple irrelevant ones rather than being consistently prioritized at the top, the score reflects moderate but imperfect ranking precision.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_003",
+      "question": "nums private sector mbbs open merit 2025-26, candidate 512570 got what aggregate",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 28571,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only sentence in the expected output, the aggregate value with S.No 5459 and name Sanila Sajid, is fully attributed to the 1st node in retrieval context, which exactly matches the aggregate, S.No, and name. Great job, this is a perfect match!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only relevant node, ranked first in retrieval contexts, directly contains the answer with \"Aggregate: 75.6259242\" for candidate 512570, matching the expected output exactly. All subsequent nodes (ranked second through eighth) are correctly placed lower since they contain different candidate ID ranges and aggregates that do not include 512570 or 75.6259242, as noted in their respective reasons. Since the single relevant node is ranked above all irrelevant ones, the retrieval achieves perfect contextual precision.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_004",
+      "question": "2nd year mbbs karachi gut module - do we cover glycolysis and the krebs cycle?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 24753,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because the single sentence in the expected output, describing Module IV A's coverage of glycolysis, TCA cycle, gluconeogenesis, and the HMP shunt, has no basis in the retrieval context. All nodes in the retrieval context consist solely of Bahria University merit list entries (names, roll numbers, percentages), with no mention of Module IV A, GIT & Carbohydrate Metabolism, or any of the specific biochemical pathways named in the expected output.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because all retrieved nodes are irrelevant to the input question about whether glycolysis and the Krebs cycle are covered in the 2nd year MBBS GIT module. Every node in the retrieval contexts consists of university merit list data rather than curriculum content: the first node is described as \"a merit list of admitted students with names and scores\" with \"no information about MBBS curriculum, GIT module content, glycolysis, or Krebs cycle,\" and this pattern continues identically through the second, third, fourth, fifth, sixth, seventh, eighth, and ninth nodes, which are variously noted as parts 158, 146, 31, and 67 of a 253-part merit list containing only \"admitted candidates' scores\" or \"student admission scores.\" Since there are no relevant nodes present anywhere in the ranking to be placed above these irrelevant ones, there is no way for the retrieval to achieve any precision, resulting in the lowest possible score of 0.00.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_005",
+      "question": "what's in the chemical pathology course CPT 209 and how many credits",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 16178,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because every detail in the expected output sentence is fully supported by node 1 in retrieval context, which matches the course title, code, credit hours, content topics (urea, uric acid, creatinine, blood lipids, hormones, tumour markers, inborn errors), and the three listed practicals on kidney function, lipid profile, and hormone/tumour marker tests.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.7556,
+        "reason": "The score is 0.76 because the relevant nodes are not all ranked at the top, even though several highly relevant ones appear early. The first node in the retrieval contexts correctly matches, directly stating the 'Course Title: Chemical Pathology 3 (2+1) Course Code: CPT 209' with full course contents and practicals, making it a strong top result. However, the second node is irrelevant, describing Semester V courses like HGN 203, GPT 205, DMB 207, HMT 208, and CVM 210 without mentioning CPT 209 at all, which lowers precision since it is ranked ahead of other relevant nodes. The third node redeems relevance by confirming the credit hours '2+1' for CPT 209 alongside CVM 210. The fourth node is irrelevant, covering DPT Road Map courses such as Anatomy, Physiology, and Kinesiology with no mention of CPT 209. The fifth node is again relevant, directly listing 'Course Codes: CPT 209; Courses: Chemical Pathology; Credit Hours: 2+1'. The remaining three nodes (sixth, seventh, and eighth) are all irrelevant, covering unrelated DPT Semester 9-10 courses, DPT Semester 5-8 courses, and MPHIL Program Roadmap electives respectively, none of which reference CPT 209 or Chemical Pathology. Because irrelevant nodes are interspersed among the relevant ones rather than being pushed entirely to the bottom, the ranking is imperfect, preventing a score of 1.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_006",
+      "question": "bahria dental karachi first BDS merit list 2025-26 what score did position 1389 have",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 24691,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because the single sentence in the expected output, naming Hafeez U Rehman, candidate 538238, score 86.78013636, and list date 03-Feb-26, cannot be attributed to any node in retrieval context. The nodes contain different candidates and score ranges (e.g. node 1 covers candidates 3167-3180 with scores ~82.08-82.13, and node 7 covers candidates 1679-1692 with scores ~85.97-85.99), with no node matching this name, candidate number, or score.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because none of the retrieved nodes contain the entry for position 1389. The first node covers positions 3167-3180 with scores around 82.08-82.13, the second covers positions 2513-2526 with scores around 83.69-83.73, the third covers positions 373-386 with scores around 89.87-89.93, the fourth covers positions 2888-2901 with scores around 82.79-82.82, the fifth (closest) covers positions 1345-1358 with scores around 86.84-86.89 but stops at '1358; 548514; Noor Fatima; Muhammad Arshad; 86.84831818' without reaching 1389, the sixth covers positions 2680-2692 with scores around 83.30-83.33, the seventh covers positions 1679-1692 with scores around 85.97-85.99, and the eighth covers positions 3345-3358 with scores around 81.66-81.69. Since every node in the retrieval contexts is irrelevant to the queried position 1389 and the expected score of 86.78013636, there are no relevant nodes to rank higher than irrelevant ones, resulting in the lowest possible score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_007",
+      "question": "when is the shipping operations class for BS maritime business 6th semester?",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 16681,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because sentence 1, which states the class meets Wednesday 11:30-12:30 in E-504 taught by Mr. Moazzam Hassan, finds no support in any node in retrieval context. The available nodes cover course lists for Supply Chain Management and Maritime Business, a PhD supervisor profile for Dr. Sumaira Kausar, NIMA events, the MS Maritime roadmap, and BBSK internships—none of which contain any schedule, room number, or reference to this instructor, leaving the entire expected output unattributed to the retrieval context.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.3333,
+        "reason": "The score is 0.33 because the single relevant node, which confirms that 'MTM 306; Course Title: Shipping Operations and Management' appears under 'BS Maritime Business and Management > Semester-6,' is ranked third instead of first, placed behind two irrelevant nodes. The first node in retrieval contexts covers 'BS Supply Chain Management electives and semester-8 details, with no mention of Shipping Operations, BS Maritime Business, or 6th semester scheduling/timing,' and the second node is described as a 'Duplicate of the same BS Supply Chain Management elective list; irrelevant to the Shipping Operations class timing for BS Maritime Business semester 6.' Additionally, five more irrelevant nodes follow the relevant one, covering topics like NIMA workshops, Semester-5 courses, PhD research themes, MS program electives, and internship programs, none of which relate to the query. Because the relevant node is sandwiched after irrelevant content rather than appearing first, the ranking quality is diminished, resulting in the low contextual precision score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_008",
+      "question": "what type of questions are in the phd comprehensive exam paper",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 14938,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because every element of the expected output is fully attributed to the retrieval context: the question types (MCQs, SEQs, FIBs, with descriptive questions allowed), the requirement that the paper be made from the courses taken in coursework, and the submission process (sealed envelope to the HOD, signed by both examiners) are all directly supported by the 1st and 2nd nodes in the retrieval context.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the two relevant nodes, which state that 'The paper may preferably contain MCQs, SEQs and FIBs. The Panel may ask descriptive questions also wherever required' directly answering the question about comprehensive exam question types, are ranked first and second in the retrieval contexts, ahead of all irrelevant nodes. The remaining six nodes, covering thesis formatting (third and fourth nodes) and Ethical Review Form content about blood samples and vulnerable participants (fifth through eighth nodes), are correctly ranked lower since they are unrelated to the exam paper's question types. With all relevant nodes placed above all irrelevant ones, the ranking is optimal.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_009",
+      "question": "my MS thesis involves people as participants, how do i get ethics clearance",
+      "question_type": "how-to",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 17257,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because both sentences in the expected output are fully attributable to the nodes in retrieval context. Sentence 1, regarding filling Ethical Review Form Part-I, is supported by the 5th and 6th nodes which state that any student undertaking research on live human subjects needs to fill this form. Sentence 2, regarding automatic approval for 'No' answers and Part-II review by the Ethical Review Committee for 'Yes' answers, is directly supported by the same 5th and 6th nodes. With no unsupportive reasons identified, the expected output is entirely grounded in the retrieval context.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.7333,
+        "reason": "The score is 0.73 because 6 out of 9 nodes in the retrieval contexts are relevant, but irrelevant nodes are interspersed among relevant ones rather than being ranked lower. The first node correctly ranks high with relevant content about the Part-I/Part-II form logic, and the third node is a 'yes' duplicate. However, the second node is irrelevant, noted as describing 'the Ethical Review Committee's (ERC) role and terms of reference but does not describe the actual process of filling Part-I/Part-II of the form.' The fourth node is also irrelevant, discussing 'general research ethics policy and ERC oversight' without mentioning 'the Part-I/Part-II form mechanism specifically described in the expected output.' These two irrelevant nodes appear ranked above later relevant nodes (fifth and sixth), which explicitly state the key mechanism about automatic approval versus requiring Part-II review. The last two nodes (seventh and eighth) are correctly ranked lowest, as they are irrelevant and cover 'thesis submission requirements, plagiarism testing, and thesis evaluators,' unrelated to ethical clearance. The mixed placement of irrelevant nodes before and between relevant ones prevents a perfect score, though the overall trend still favors relevant content earlier.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_010",
+      "question": "does bahria publish its finances every year?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 9003,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the entire expected output is supported: sentence 1 ('Yes.') and sentence 2 (annual report with a Budget and Finance section presenting financial reports) are both directly attributed to the 1st and 2nd nodes in retrieval context, which state that Bahria University publishes an annual report with Budget and Finance as its 14th chapter covering financial reports. With no unsupportive reasons, the expected output is fully grounded in the retrieval context.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the two relevant nodes are correctly ranked at the top. The first node directly answers the question, stating 'Yes, every year Bahria University published Annual report. Financial report of the university is one the core chapter (14 chapter, Budget and Finance) of Bahria University Annual report,' and the second node repeats this same supporting information. The remaining nodes, ranked third through eighth, are correctly placed lower since they cover unrelated topics such as net-zero commitments and climate finance research centers, general university establishment and enrollment details, the university organogram and mission/vision statements, and promotional information about programs and rankings, none of which mention annual financial report publication.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_011",
+      "question": "pm laptop scheme phase 4 provisional list, what's the status for H-11 BS CS 2nd semester students",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 23068,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by the nodes in retrieval context, which list applicant entries from the Provisional Merit List for PM Youth Laptop Scheme Phase IV (Bahria University) with status 'Waiting', directly confirming the claim.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.7556,
+        "reason": "The score is 0.76 because, although the first node in retrieval contexts correctly surfaces H-11 Campus BS (Hons) Computer Science 'Year of Student 2' entries marked 'Waiting', several lower-ranked nodes still pertain to the correct case while others are mismatches. Specifically, nodes ranked 2nd, 4th, and 8th are irrelevant because 'All entries have Year of Student 1', referring to 1st semester rather than the 2nd semester students asked about. The node ranked 6th is irrelevant because it concerns the 'Earth & Environmental Sciences' department rather than Computer Science despite matching H-11 and year 2. The node ranked 7th is irrelevant because it covers 'Software Engineering' department students in Year 1, matching neither the department nor the semester requested. Meanwhile, the nodes ranked 1st, 3rd, and 5th are correctly relevant, showing H-11 Computer Science Year 2 entries with 'Waiting' (and one 'Selected') statuses that directly address the input. Because several irrelevant nodes are interspersed among the relevant ones rather than all relevant nodes being ranked strictly higher, the score falls short of a perfect 1.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_012",
+      "question": "which companies are doing r&d at the PMSTP science park with BU",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 19618,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by node 4 in the retrieval context, which explicitly states the space exceeds 50,000 sq ft, over 80% is occupied, and names M/s Stingray, KESTRAL, Tapsys, Paysys and Crystal Systems group as the firms conducting activities there. With no unsupportive reasons present, every claim is directly traceable to the retrieval context, fully justifying the perfect score.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.5,
+        "reason": "The score is 0.50 because the relevant nodes are not ranked at the top. The first node in retrieval contexts is irrelevant, described as 'a course timetable listing (MSP 732, FIN 202, etc.) with no mention of PMSTP, R&D, or companies,' which should rank below the relevant ones. The second node is relevant, naming companies tied to the PMSTP launch ceremony including Leonardo, Elettronica, Crystal System Group and Stingray. However, the third node reverts to irrelevant, being 'another unrelated course scheduling list (GSC 110, Ethics, Event Management, etc.)' with no connection to PMSTP or R&D companies. The fourth node is highly relevant, directly matching the expected output by naming 'Stingray, KESTRAL, Tapsys, Paysys and Crystal Systems group' as firms conducting RD&D activities at PMSTP Pilot engaged with BU, and this node should have been ranked much higher. The remaining nodes (fifth, sixth, seventh, and eighth) are all irrelevant, covering unrelated course listings, scholarships and MoUs at Bahria University, and HEC quality assurance topics, none of which mention PMSTP or the specific companies named in the expected output. Since irrelevant nodes are interspersed among and even precede some relevant ones rather than all relevant nodes being ranked first, the score reflects this suboptimal ordering.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_013",
+      "question": "can i pick chinese or french as an elective in the maritime program?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 15975,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by node 1 in retrieval context, which lists the exact 'List of Elective Courses' entries for Arabic (HSS 109), Chinese (HSS 163), and French (HSS 160), each with 2 credit hours, and this is further corroborated by nodes 2 through 8. With no unsupportive reasons present, every claim in the expected output is well attributed to the retrieval context, earning a perfect recall score.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because all eight nodes in the retrieval contexts are relevant and correctly ranked at the top, with no irrelevant nodes present to push down. Every node directly supports the answer, for example the first node confirms 'HSS 163; Course Title: Chinese' and 'HSS 160; Course Title: French' as elective options, the third node ties these to 'Maritime-related electives (MTM courses)', and the seventh node explicitly links them to the 'Program Title: BS (Maritime Business and Management)'. Since there are no 'no' verdicts to rank below the relevant ones, the ordering is perfect.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_014",
+      "question": "how early does a campus have to announce its admission schedule",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 23159,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the entire expected output sentence is directly supported by nodes in retrieval context (nodes 2 and 3), which explicitly state the S-10 weeks admission schedule timing, the requirement to follow the Admission Plan, and that the semester start date shall not change.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because all four relevant nodes are ranked above the irrelevant ones. The first node \"Contains the exact clause: 'advertisement shall be given in print media by S- 10 weeks,' which directly matches the expected answer,\" the second node states the full 'Advertise, by S-10 weeks, the admission schedule in accordance with Admission Plan... without change to Semester start date' clause, the third node repeats this same key clause, and the fourth node includes the full context explaining the admission plan timeline culminating in the S-10 weeks advertisement requirement. These four relevant nodes are correctly positioned ahead of the fifth, sixth, seventh, and eighth nodes, which discuss unrelated topics such as HoD and Admissions Office responsibilities, application outcomes and deadlines, CBT conduct and merit lists, and a different university's deferment policy, none of which mention the S-10 weeks timeline. Great ranking!",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_015",
+      "question": "NUMS BDS overall merit private dental colleges, candidate 513251 aggregate?",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 27166,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only sentence in the expected output is fully supported: node 2 in retrieval context contains the aggregate value 78.64377 along with Merit No. 4470 and the name Syeda Ayesha Mati, matching the expected output exactly. Great job, this is a perfect match!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.5,
+        "reason": "The score is 0.50 because the single relevant node containing the exact answer ('Merit No: 4470; CANDIDATE ID _: 513251; Name: Syeda Ayesha Mati; Fathername: Mohammad Farooque Hassan; Aggregate: 78.64377') is ranked second in retrieval contexts, rather than first. The first node in retrieval contexts is irrelevant, covering 'Merit No. 5048-5076 range, which does not contain candidate ID 513251 or Merit No. 4470', pushing the correct node down one position. Additionally, several irrelevant nodes follow the relevant one, each covering unrelated Merit No. ranges (such as 'Merit No. 5685-5713', 'Merit No. 2030-2058', 'Merit No. 5106-5134', 'Merit No. 5164-5192', 'Merit No. 1537-1565', and 'Merit No. 5743-5771') that do not contain candidate ID 513251. Since the only relevant node is not ranked first, and is surrounded by multiple irrelevant nodes both before and after it, the contextual precision is reduced to a moderate 0.50 rather than a perfect score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_016",
+      "question": "what does the disability law say should happen if a disabled person gets abused",
+      "question_type": "reasoning",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 25375,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the expected output sentence is fully supported by the retrieval context. The sentence states that the agency must immediately investigate and act, and relocate the victim to safe, cost-free protected housing, which directly matches the identical clause found across the 1st, 2nd, 4th, 5th, and 6th nodes in the retrieval context requiring the concerned agency to immediately investigate, curb the act, and lodge the victim in safe housing at no cost. Since there are no unsupportive reasons, every part of the expected output is traceable to the retrieval context, resulting in a perfect recall score.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the two relevant nodes are correctly ranked at the top. The first node contains the exact relevant text stating that 'the concerned agency on receipt of such information shall immediately take necessary action to investigate and curb such act and to take appropriate measures under law to lodge the victim of abuse, violence or intolerance, to a safe place for protected housing,' directly answering the question. The second node is a duplicate with the same key passage, also matching the expected output. All remaining nodes, ranked third through eighth, are correctly placed lower since they are irrelevant: the third and fourth cover registration, assessment, employment quotas, Fund payments, and Council dissolution; the fifth covers special disability courts, rule-making, repeal provisions, and gas leakage safety; the sixth covers Council dissolution, cooperation duties, and public awareness campaigns; the seventh contains only preliminary definitions; and the eighth discusses general health services, independent living, and housing/family rights rather than the specific abuse-response provision. Great job on this one.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_017",
+      "question": "bahria medical karachi second MBBS merit list, what aggregate was at no. 5806",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 24887,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported: node 1 in retrieval context contains the exact entry '5806; 563898; Sahal Sohail; Mian Muhammad Sohail; 74.5107727' dated '07-Jan-26', matching the score, name, and list date stated. Great job, this is a perfectly grounded result!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single relevant node, ranked first, directly contains the entry '5806; 563898; Sahal Sohail; Mian Muhammad Sohail; 74.5107727', which is exactly the expected output. All remaining nodes, ranked second through eighth, are correctly placed lower since they cover unrelated merit number ranges: the second node (part 58) covers entries 3292-3305, the third node (part 241) covers entries 5831-5844, the fourth node (part 244) covers entries 5873-5886, the fifth node (part 242) covers entries 5845-5858, the sixth node (part 240) covers entries 5817-5830, the seventh node (part 59) covers entries 3306-3319, and the eighth node (part 216) covers entries 5483-5496, none of which include merit number 5806. With the only relevant node ranked above all irrelevant ones, this is a perfect retrieval order!",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_018",
+      "question": "who checks the quality of universities in pakistan",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 23031,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by the retrieval context: both node 3 and node 5 state that the Pakistan Quality Assurance Agency (QAA) 'was established in 2005 by the Government of Pakistan through the HEC', directly matching the expected output's claim.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.3333,
+        "reason": "The score is 0.33 because the two relevant nodes confirming the QAA's role are ranked third and sixth in the retrieval contexts, behind and interspersed with irrelevant nodes. The first node is irrelevant, covering 'recommended textbooks, lecture topics, and SPSS data analysis' with no mention of the QAA. The second node discusses 'laptop scheme eligibility criteria' and HEC-recognized universities for laptop distribution, unrelated to quality checks. The third node is the first relevant one, directly stating the QAA 'was established in 2005 by the Government of Pakistan through the HEC' to assure quality in HEIs. However, the fourth node reverts to irrelevance, discussing carbon emissions and data quality for GHG reporting, a different sense of 'quality.' The fifth node is a merit list with 'names, CNICs, and CGPAs' unrelated to the query. The sixth node duplicates the relevant QAA information, but by this point several irrelevant nodes have already appeared above it. The seventh and eighth nodes are again irrelevant, covering another merit list and a QA Framework discussion that 'does not explicitly state that the QAA checks the quality of universities.' Because the relevant nodes are scattered rather than front-loaded, and irrelevant nodes repeatedly outrank them, the contextual precision score remains low despite the presence of correct supporting information.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_019",
+      "question": "how do i prove my disability when applying to BU",
+      "question_type": "how-to",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 21122,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the sentence in the expected output is fully attributable to the retrieval context: the certificate and CNIC with disability logo details are supported by the 5th node (clause 2.23.1c), and the 'proof of registration' aspect is supported by the 1st and 4th nodes describing registration of persons with disabilities in the Council's register. With no unsupportive reasons, every part of the expected output is well-grounded in the retrieval context nodes.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.2,
+        "reason": "The score is 0.20 because the single relevant node, which states that \"The applicant must provide attested copies of disability certificate issued by National/ Provincial Council for the rehabilitation of disabled persons and/or CNIC with disability logo,\" directly answering the proof requirements for applying to BU, is ranked fifth instead of near the top. It is preceded by four irrelevant nodes in the retrieval contexts: the first node covers general employment registration of persons with disabilities rather than BU admissions, the second and third nodes both concern the Campus Accessibility Committee and Disability Coordinator support process for already-enrolled students rather than application-stage proof, and the fourth node addresses the Council's broader legal and institutional functions rather than BU's specific requirements. Additionally, the relevant node is followed by three more irrelevant nodes covering employment/registration provisions, duplicate student support content, and definitional content from the ICT Rights of Persons with Disability Act. Because the relevant node is buried in the middle of a list dominated by irrelevant content both before and after it, the ranking poorly reflects relevance, resulting in a low contextual precision score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_020",
+      "question": "if i already passed a course at another uni do i have to take it again?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 19872,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because the single statement in the expected output ('No. Under Transfer of Credit, a course completed at an HEC-recognised university is credited and need not be repeated.') is entirely unsupported. The retrieval context's nodes (clause 1.24.1 on CGPA-based migration eligibility, and 1.24.2/1.24.2.1 on the TOC application process and form requirements) contain no node addressing whether an HEC-recognised university's completed course is credited or exempt from repetition, so this sentence cannot be attributed to any node in retrieval context.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.2262,
+        "reason": "The score is 0.23 because the two relevant nodes are ranked 6th and 7th, below five irrelevant nodes. The first node is irrelevant because it 'only defines glossary terms... and does not address whether a course passed at another university must be retaken or credited,' and the next three nodes (ranks 2-4) are described as duplicate or near-duplicate glossary content with 'no information about transfer of credit for courses already passed elsewhere' or 'no content on whether a previously passed course must be repeated.' The fifth node is also irrelevant, repeating glossary definitions 'with no explicit statement on crediting courses from another university.' Only the sixth and seventh nodes are relevant, directly addressing 'Migration, Credit Transfers & Exemptions' and the Transfer of Credit (TOC) process, which supports the idea that courses from a recognised university need not be repeated. The last node is again irrelevant, covering LLB program structure and deficiency courses rather than credit transfer. Because the relevant nodes appear only after several irrelevant ones, the contextual precision score is low.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_021",
+      "question": "what's the CHPE course at the karachi health sciences campus",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 18259,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because the single sentence in the expected output cannot be attributed to any node in the retrieval context. While the 1st node discusses the CHPE course covering teaching, learning, curriculum design, and assessment, and references the 2nd batch starting 15th July 2023 with a 5-week face-to-face component plus the 1st batch's 26 participants, it contains no mention of 'case-based training,' a 'first contact session' held '21-25 Aug,' or '38 participants.' Since no node in the retrieval context supports these specific details, the sentence has no basis in the retrieved material, resulting in a contextual recall score of 0.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single relevant node is ranked first in the retrieval contexts, correctly describing CHPE as the 'Certificate Course in Health Professional Education at BUHSCK' with details on induction dates and program purpose. All irrelevant nodes are ranked lower, including the second node which only mentions CHPE in passing within a Periodontology faculty member's credentials, the third node listing CHPE as a qualification for Dr. Hafiza Touseef Sayyar without describing the course, the fourth node about an unrelated PhD-HS Curriculum Map and research lab, the fifth node referencing a differently-located CHPE qualification for Dr. Shizma Junejo from Rawalpindi rather than Karachi, the sixth node covering unrelated MBBS admissions, the seventh node listing CHPE only as a credential abbreviation in a convocation attendee list, and the eighth node citing CHPE merely as a qualification for Dr. Khalid Aziz without course details. Since the only relevant node appears before all irrelevant ones, the ranking is perfect, well done!",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_022",
+      "question": "what happens if i keep breaking the dress code at the karachi medical campus",
+      "question_type": "reasoning",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 19795,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output, describing the 1st/2nd/3rd time penalties for dress code non-compliance, is fully attributed to node 1 in the retrieval context, which states the exact disciplinary progression matching the written warning, Rs 5,000 fine, and barring from classes.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only relevant node, ranked first in the retrieval contexts, directly provides the disciplinary escalation matching the expected output, stating the document gives 'the exact disciplinary escalation for dress code non-compliance' with the warning, fine, and barring sequence verbatim. All remaining nodes, ranked second through eighth, are correctly placed lower since they are irrelevant: the second, third, and fourth nodes cover general code of conduct topics like loyalty and prohibited acts 'with no mention of dress code or its specific penalty escalation', the fifth node discusses general misconduct penalties but 'does not specifically address dress code violations or mention the specific 1st/2nd/3rd occasion escalation', and the sixth, seventh, and eighth nodes describe dress code requirements themselves but 'do not mention any disciplinary penalties or escalation for dress code non-compliance'. Since the single relevant node is ranked above all irrelevant ones, this is a perfect result!",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_023",
+      "question": "if i come first in the CS admission merit list do i get any fee off",
+      "question_type": "reasoning",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 23128,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single statement in the expected output is fully supported by the nodes in retrieval context: the 75%/50%/30% tuition fee waivers for 1st/2nd/3rd position holders are directly confirmed by multiple nodes (e.g., 1st and 7th nodes), and the 70% qualifying threshold is confirmed by the 7th node. Great job, this is a perfectly supported result!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.9583,
+        "reason": "The score is 0.96 because only two irrelevant nodes appear, and both are ranked low (sixth and seventh out of eight nodes in retrieval contexts), after five consecutive relevant nodes. These two nodes are irrelevant since they discuss 'BDS/MBBS merit scholarships with lump sum amounts' and 'study loans', which is unrelated to the CS admission merit list tuition fee waiver question. All other nodes in retrieval contexts, including the eighth and final node which is noted as 'the most directly relevant document' explicitly linking Computer Sciences merit list results to the tuition fee waiver tiers, correctly provide the '1st Position Holder 75% Tuition Fee waiver • 2nd Position Holder 50% Tuition Fee waiver • 3rd Position Holder 30% Tuition Fee waiver' information needed to answer the question. Since the irrelevant nodes are not pushed entirely to the bottom, the score falls just short of a perfect 1.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_024",
+      "question": "how do i qualify for the uni's laptop loan",
+      "question_type": "how-to",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 25194,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because every element of the expected output—the semester 2-6/annual-system year eligibility with CGPA 2.5+ or 50% marks, the financial need assessment, and the two-committee review with final Rector approval—is fully attributed to clauses 4.17.2.1, 4.17.2.2, and 4.17.2.3 found in the 2nd (and matching 4th/6th) node in retrieval context, with no unsupported claims.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.5,
+        "reason": "The score is 0.50 because the relevant nodes are interspersed with irrelevant ones rather than ranked above them. The first node is irrelevant, described as \"just a raw merit list entry row (names, CNICs, CGPA of selected students) with no statement of eligibility criteria,\" while the second node is relevant, stating the loan eligibility criteria including semester range, CGPA requirement, and approval process. However, the third node drops back to irrelevant, being \"another raw merit list excerpt (waiting list entries with CGPA/HSC percentages) that does not state the actual eligibility rules.\" This pattern continues with the fourth node being relevant (a duplicate of the eligibility criteria), the fifth node irrelevant (\"more merit list rows... does not contain any eligibility criteria text\"), the sixth node relevant (another duplicate of the eligibility clause), the seventh node irrelevant (\"another merit list excerpt listing student records... provides no information about the eligibility requirements\"), and the eighth node relevant (yet another duplicate of the eligibility criteria). Because irrelevant merit-list nodes are alternating with and occupying top positions alongside the relevant eligibility-criteria nodes rather than being pushed to the bottom, the precision score is held at a moderate 0.50 instead of a higher value.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_025",
+      "question": "is there a blockchain elective for engineering students?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 16092,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because the expected output sentence (1) claims a course 'CEN 429 Introduction to Block Chain Technologies' with 3 credit hours and no prerequisite, but no node in the retrieval context supports this. The nodes instead reference 'CSC 404; Subject: Blockchain Technologies' (1st and 2nd nodes) and 'ISC 748 Blockchain Essentials' (3rd node), none of which match the course code, title, or prerequisite details asserted in the expected output.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because none of the retrieved nodes relevant to engineering blockchain electives were ranked above irrelevant ones—in fact, all nodes were deemed irrelevant to the expected output. The first node references 'CSC 404; Subject: Blockchain Technologies' but notes this is for Business Analytics, not engineering, and does not mention the expected CEN 429 course. The second node is a duplicate of the first, again tied to Business Analytics rather than engineering. The third node mentions 'ISC 748 Blockchain Essentials' for MS Software Engineering, which is blockchain-related but still a different program and course code than the expected CEN 429. The fourth, sixth, and eighth nodes cover Electrical Engineering curriculum, electives, and IoT courses but contain no mention of blockchain or CEN 429. The fifth node is entirely unrelated, covering medical school electives. The seventh node discusses general student handbook policies without blockchain specifics. Since every node in the retrieval contexts was judged irrelevant, there are no correctly ranked relevant nodes to produce a higher score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_026",
+      "question": "candidate 514302 on bahria dental's second BDS list, what's the position",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 22722,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only sentence in the expected output is fully supported: node 1 in retrieval context contains the exact line '5652; 514302; Mishal Shehzadi; Naseer Ahmed; 75.01077273' along with the list date 09-Feb-26, directly matching the roll number, name, aggregate, and date stated. Great job, this is a complete match!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single relevant node is ranked first in the retrieval contexts, directly containing the matching line '5652; 514302; Mishal Shehzadi; Naseer Ahmed; 75.01077273' which gives the exact position, candidate number, name, father's name, and aggregate matching the expected output. All remaining nodes, ranked second through eighth, are correctly placed lower since they are irrelevant: the second node lists entries 5637-5650 of the Second Merit List which doesn't contain candidate 514302, the third node covers general eligibility and admissions criteria with no merit list entries, the fourth node lists entries 5555-5568 which doesn't match, the fifth node is from an entirely different First Merit List, the sixth node lists entries 5678-5690 which doesn't include the matching data, the seventh node is from a different Fifth Merit List, and the eighth node lists entries 5375-5388 which doesn't match the expected position of 5652. Great result!",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_027",
+      "question": "in 3rd year forensic medicine how do we work out someone's age",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 19042,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the sentence in the expected output is fully supported by node 2 in the retrieval context, which lists the matching learning outcomes on determining age via teeth examination and X-ray bone ossification.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.5,
+        "reason": "The score is 0.50 because the single relevant node is ranked second rather than first, with an irrelevant node placed above it. The first node in retrieval contexts is irrelevant, noted for being 'a general roadmap listing topics... but does not mention age determination methods such as teeth examination or X-rays/bone ossification, which is the specific content of the expected output.' The second node, which is relevant, 'directly supports the expected output, stating the learning objectives' about determining age through teeth examination and X-rays of bone ossification, matching the expected output exactly. However, because an irrelevant node precedes this correct one, and the remaining six nodes (ranks 3 through 8) are all irrelevant—covering topics like module organization, administrative policies, department overviews, and clinical training structure without addressing age determination methods—the overall ranking is not optimal, resulting in the moderate score of 0.50.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_028",
+      "question": "which books are recommended for forensic medicine in 3rd year mbbs",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 24081,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output, listing the three textbooks, is fully and verbatim supported by node 1 in the retrieval context, with no unsupported content.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single relevant node, which directly lists recommended forensic medicine textbooks such as \"Parikh's textbook of Medical Jurisprudence, Forensic Medicine & Toxicology\" and the manuals by Dr. Noreen Farid and Dr. Nasib R. Awan, is ranked first in the retrieval contexts, ahead of all irrelevant nodes. The irrelevant nodes are correctly ranked lower, including the second node covering unrelated subjects like \"Regularity Affairs & Health Care Ethics,\" the third node listing unrelated course codes such as \"Criminal Procedure - I,\" the fourth node discussing general learning methods like \"PBL\" and \"Self-Directed Study,\" the fifth node about unrelated schedules like \"Conflict & Peace,\" the sixth node on forensic learning objectives without textbook mentions, the seventh node on unrelated psychology courses, and the eighth node describing the curriculum structure without listing textbooks. Since the only relevant node appears at the top, the ranking is ideal.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_029",
+      "question": "engineering management masters h-11, what's in semester 2",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 13365,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because sentence 1, which claims EMG 601, EMG 604, and an 'Elective-1' course together total 9 credits, cannot be attributed to the retrieval context. While node 6 does support the course titles for EMG 601 (Engineering Project Management) and EMG 604 (Quality Engineering), no node pairs these with an 'Elective-1' course, and the 9-credit total found in node 3 applies to a different semester's courses (EMG 500, EMG 501, ESC 701), not to EMG 601/EMG 604. Since the specific grouping and credit total in the expected output are not supported by any node, there are no supportive reasons, resulting in a score of 0.00.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.1667,
+        "reason": "The score is 0.17 because only the sixth node in retrieval contexts is relevant, explicitly listing 'EMG 601; Course Title: Engineering Project Management; 03' and 'EMG 604; Course Title: Quality Engineering; 03', matching the expected semester 2 curriculum, yet it is ranked far below several irrelevant nodes. The first and second nodes in retrieval contexts only list 'program titles, durations, and credit hours' without mentioning MS Engineering Management or semester 2 courses, with the second being an identical duplicate. The third node covers only 'Semester 1' courses (EMG 500, EMG 501, ESC 701) rather than semester 2. The fourth node lists unrelated Fall 2026 merit list programs, the fifth node covers Management Science electives for a Bachelor of Software Engineering program, the seventh node gives only a general program introduction without specific course codes, and the eighth node describes a different program's elective list rather than the MS-EM semester 2 core curriculum. Because the single relevant node is outranked by all these irrelevant nodes, the contextual precision score remains low.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_030",
+      "question": "when were single use plastics supposed to get banned on campus",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 15302,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because sentence 1, stating Phase 4's dates as '15 Feb - 15 April 2024', has no supporting node in the retrieval context. While the last node in the retrieval context does mention 'Phases: 4; Implementation' along with a Campaign Aim and Overall Objective, it does not specify any date range for this phase, so the specific dates '15 Feb - 15 April 2024' cannot be attributed to any node.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.125,
+        "reason": "The score is 0.12 because the only relevant node is ranked last (eighth) among eight retrieval contexts, while all seven irrelevant nodes are ranked above it. The first node is irrelevant since it 'describes the Implementation Phase sub-phases (Sub Phase 1, 2, 3) and audit team TORs, but does not mention any specific dates or timeline for when single-use plastics were supposed to be banned.' The second node merely states the project commencement date but 'does not specify the timeline for the Implementation phase (banning single-use plastics).' The third node similarly 'repeats the commencement date of 10th Jan 2024 but does not provide the specific phase dates, particularly the Phase 4 implementation dates.' The fourth node offers 'detailed guidelines for Sub-Phase 1 and 2 implementation... but contains no specific dates or timeline information.' The fifth node references a policy directive date but 'does not provide the specific Phase 4 implementation timeline (15 Feb - 15 April 2024).' The sixth and seventh nodes both describe sub-phases and campaign guidelines but 'lack the specific date range (15 Feb - 15 April 2024) for Phase 4 implementation.' Only the eighth and final node is relevant, as it 'directly identifies Phase 4; Implementation... which corresponds to the Phase 4 implementation phase referenced in the expected output,' even though it still lacks the exact dates. Because this single relevant node is positioned last rather than earlier in the ranking, the score is low.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_031",
+      "question": "does the 8th semester neuro clinical practice in physical therapy cover hip and groin pain screening?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 23666,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because the single sentence in the expected output, which asserts that the material covers screening of the lower quadrant (buttock, hip, groin, thigh, and leg), finds no support in any node in the retrieval context. The available nodes only describe unrelated systems review categories such as 'CARDIOVASCULAR AND PULMONARY SYSTEMS', 'INTEGUMENTARY SYSTEM', 'MUSCULOSKELETAL SYSTEM', and 'NEUROLOGICAL SYSTEM', none of which address a lower quadrant screen or mention buttock, hip, groin, thigh, or leg screening. Since there is no node content attributable to this claim, the sentence is entirely unsupported, resulting in a contextual recall score of 0.00.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because none of the retrieved nodes relevant to the 8th semester neuro clinical practice's coverage of hip and groin pain screening were ranked appropriately—in fact, all nodes were marked irrelevant. The first node, despite discussing the neuro clinical practice course, focuses on \"upper-limb amputations, prosthetics, and clinical decision making/differential diagnosis course description\" rather than hip or groin screening. The second node discusses hip-related content, but it is explicitly from \"the SIXTH SEMESTER 'Systems Review' course, not the eighth semester neuro clinical practice.\" The third node is merely \"a list of course titles and credit hours\" with no screening content. The fourth node, while from the correct course, only covers \"posture tests and gait/locomotion/balance tests\" without mentioning hip or groin screening. The fifth, sixth, and seventh nodes cover unrelated topics like cardiopulmonary labs, prosthetics, orthotic devices, and integumentary therapy, none relevant to the query. The eighth node again returns to the sixth semester course on system screening, not the eighth semester neuro practice. Since every node in the retrieval contexts was judged irrelevant, there are no relevant nodes to rank above the irrelevant ones, resulting in the lowest possible contextual precision score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_032",
+      "question": "which BUCPT student won badminton gold",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 22906,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the entire expected output sentence is fully attributable to node 1 in retrieval context, which explicitly states that Sabiha Laghari won gold in Women's Singles Badminton at the AKU Olympiad on April 27, 2025.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only relevant node, which states that 'BUCPT student Sabiha Laghari triumphed in Women's Singles Badminton at the AKU on April 27, 2025 - Olympiad, earning the gold medal,' is ranked first in the retrieval contexts, ahead of all irrelevant nodes. The remaining nodes are correctly ranked lower, including several merit lists of BBA and BS-TV student names with no mention of badminton or gold medals, a principal's welcome message about BUCPT's academic philosophy, a document on disciplinary policies and attendance rules, and one node describing Sabiha Laghari winning only a silver medal at a different event, the NUST Olympiad 2024, rather than the gold medal at the AKU Olympiad. Since the single relevant node is placed ahead of every irrelevant one, the ranking is ideal, earning a perfect score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_033",
+      "question": "did lahore BS CS 3rd semester students get picked in the laptop scheme list of 9 july?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 24842,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because both sentences of the expected output are fully supported by node 3 in retrieval context. Sentence 1 ('No. The listed Lahore BS CS 3rd-semester students are marked 'Not Selected'') is directly confirmed by node 3, which lists Lahore BS (Hons) Computer Science semester-3 entries explicitly marked 'Not Selected' (e.g., Faizan Ahmad, Mehroz Zaman). There are no unsupportive reasons, so the entire expected output is attributable to the retrieval context.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.3333,
+        "reason": "The score is 0.33 because only the third node in retrieval contexts is relevant, and it is not ranked first. The first node is irrelevant since it shows '1' as the semester indicator, confirming '1st semester students, not 3rd semester'. The second node, though it shows 'Lahore; 3' for semester, lists statuses as 'Waiting', which 'contradicts rather than supports the expected output that 3rd-semester students were marked Not Selected'. Only the third node directly supports the expected output, showing Lahore BS (Hons) Computer Science entries with semester '3' and status 'Not Selected', such as 'Faizan Ahmad...Lahore; 3; 68.72; 2.79; Not Selected'. The remaining nodes (fourth through eighth) are irrelevant, covering 'Selected' and 'Waiting' statuses for 3rd semester, 1st and 2nd semester students, and an unrelated interview shortlist document. Because the single relevant node is ranked third rather than first, the score is not higher.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_034",
+      "question": "can i retake a final if i was in hospital",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 18825,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because both sentences in the expected output are fully supported by the retrieval context. The affirmative 'Yes' aligns with the existence of a retakes provision confirmed across nodes 1-5 in the retrieval context, and the specific conditions and consequences described in the second sentence are directly attributed to clause 5.2.1 and clause 5.1.4.2, both present in nodes 1 through 5. With no unsupportive reasons identified, great job matching the expected output closely to the retrieval context!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because all five relevant nodes are ranked at the top (first through fifth), each grounded in the key clause that \"Retakes shall be allowed to students only in situations of self-hospitalization and a bereavement in the immediate family,\" which directly supports the expected output. The irrelevant nodes are correctly ranked lower, at the sixth, seventh, and eighth positions: the sixth node only discusses BDS examination eligibility and supplementary exams without mentioning hospitalization-based retakes, the seventh node covers exam hall conduct rules like cheating and mobile phone policies with no mention of hospitalization, and the eighth node duplicates this conduct and attendance content while still omitting any retake eligibility details. Since every relevant node precedes every irrelevant node, the ranking is perfect.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_035",
+      "question": "how do i appeal a harassment committee decision",
+      "question_type": "how-to",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 22178,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because every element of the expected output is fully attributable to the retrieval context. The 30-day appeal window in sentence 1 is supported by clause 11.1 in the 1st node (and repeated in the 2nd node), the three-member Appellate Body appointed by the VC is supported by clause 11.3 in both nodes, and the alternative route to the Ombudsman under the 2010 Act is supported by clause 11.2 in both nodes. With no unsupportive reasons present, the expected output is entirely grounded in the retrieval context.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because all retrieval context nodes are relevant and correctly ranked. The first node establishes the core right of appeal, stating the complainant and respondent 'shall have a right to appeal the decision of the Inquiry Committee within a period of 30 days' to the Appellate Body. This is reinforced by the second node's note on the 'option to file an appeal to the Ombudsman in accordance with the provisions of the Protection Against Harassment of Women at the Workplace Act, 2010'. The third node supports the statutory route with 'may within thirty days of written communication of decision prefer an appeal to an Ombudsman', while the fourth node details the Appellate Body's power to 'confirm, set aside, vary or modify the decision within 30 days' and communicate it to all parties. The fifth and sixth nodes reinforce these same timelines and statutory provisions, and the seventh node reiterates the Appellate Body's decision process. Finally, the eighth node adds supporting institutional context, noting that 'Bahria University has constituted Inquiry Committees at all campuses and approved a Standing Appellate Body' that 'hears appeals submitted by students against decisions of campus-level Inquiry Committees'. Since every node is relevant and the most directly responsive ones appear first, there are no irrelevant nodes to rank lower, resulting in a perfect score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_036",
+      "question": "what test score do i need for MS/MPhil and how do i apply",
+      "question_type": "how-to",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 15952,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because every sentence in the expected output is fully attributed to node 5 in retrieval context: sentence 1 (GAT/GRE General or BU test at 50%) matches node 5's eligibility clause, sentence 2 (submitting the prescribed form with documents to the campus Admission Office) matches node 5's clause 12.1, and sentence 3 (the department committee's interview and evaluation of the research proposal) matches node 5's clause 12.3. With no unsupportive reasons present, perfect recall is well earned!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.545,
+        "reason": "The score is 0.54 because irrelevant nodes are ranked ahead of relevant ones. The first node is about \"PhD Health Sciences eligibility (MBBS/BDS, GRE/GAT General for PhD), not MS/MPhil test score requirements or the MS/MPhil application process,\" and the second node is \"a duplicate of the PhD Health Sciences Fellowship eligibility criteria, again focused on PhD admission requirements,\" so both should rank below the MS/MPhil-specific content. The third, fourth, fifth, sixth, and eighth nodes directly support the expected output, with the fifth node stating it \"directly matches the expected output\" by giving the 'GAT (Gen)/GRE (General) passed with minimum 50% marks or BU test' requirement and the application procedure, and the third and fourth nodes giving the weightage table showing the 50% test score figure. However, the seventh node, which \"discusses BU test parity with NTS/GRE and general admission test passing marks percentages... but does not specifically state the MS/MPhil 50% GAT/GRE or BU test requirement,\" is placed among the relevant nodes rather than after them, further disrupting the ideal ordering. This mix of irrelevant nodes (first, second, and seventh) interspersed among relevant ones prevents a higher score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_037",
+      "question": "bs nursing final semester in the new roadmap, how many credits",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 17096,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by node 6 in retrieval context (MoM 47th ACM Appendage 4706), which provides the Summary of Credit Hours table comparing the existing and proposed road maps aligned with the new HEC UG Policy, with totals of 133 CH and 134 CH that closely correspond to the 14 vs 15 credit hour figures referenced in the expected output. With no unsupportive reasons identified, the expected output is well-grounded in the retrieval context.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.125,
+        "reason": "The score is 0.12 because the single relevant node sits at rank 8 (last), while seven irrelevant nodes are ranked above it. The first node discusses the revised BSN roadmap approval 'in general terms' but 'does not state the specific credit hours for the final semester', the second only mentions 'BS Nursing' 'as a program title/duration entry without any credit hour breakdown', the third and fourth give only general program metadata ('Total Duration of Program: 4 YEARS, Total Number of semesters: EIGHT') 'with no credit hour detail for the final semester', and the fifth, sixth, and seventh nodes cover entirely unrelated programs (PhD Media Studies, BS Psychology, MS Medical Lab Sciences, BS Economics) 'with no mention of BS Nursing or its final semester credit hours'. Only the eighth and final node directly contains the 'REVISED BSN ROADMAP FOR IMPLEMENTATION FROM SPRING 2025' with the credit hour comparison table needed to answer the question, but because it is ranked last instead of first, the contextual precision score is very low.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_038",
+      "question": "BDS final year karachi, how do i meet my mentor",
+      "question_type": "how-to",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 17711,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because both sentences in the expected output are fully supported by the retrieval context nodes. Sentence 1 (meeting schedule details) is directly matched by nodes 1, 2, and 3, which all describe the mentor meeting once a month on the third Thursday in their office. Sentence 2 (escalation path) is supported by nodes 1 and 3, which describe the mentor reporting to the head mentor monthly and the head mentor referring cases to the Principal when needed. With no unsupportive reasons identified, great job retrieving all the necessary information!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single relevant node is ranked first in retrieval contexts, directly addressing the question with the Final year mentor meeting schedule and escalation path. All irrelevant nodes are correctly ranked below it: the second node is dismissed for being about 'BDS Second year, not Final year' with a different escalation chain, the third node for being 'for BDS First year, not Final year,' the fourth for covering 'examination eligibility and liaison with parents' with no mentor content, the fifth for discussing 'learning strategies like interactive lectures' without addressing mentor meetings, the sixth for covering 'student award policies' unrelated to mentoring, the seventh for discussing 'behavioral expectations, punctuality, and reporting unacceptable behavior' without describing the meeting schedule, and the eighth for covering 'eligibility criteria for exams, assessment policy, and material usage policy' with no mentor information. Great result!",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_039",
+      "question": "in 4th year mbbs are exam questions just from one subject?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 23350,
+      "contextual_recall": {
+        "score": 0.5,
+        "reason": "The score is 0.50 because the single sentence in the expected output is only partially attributable to the retrieval context. The disciplines named in the sentence (surgery, anatomy, physiology, pathology) are supported by matching subject listings in nodes 5, 6, and 7, though 'genetics' has no direct match in any node. However, the core claim of the sentence — that questions do NOT integrate several disciplines — is not attributable to any node, since the retrieval context only contains class schedules and curriculum/assessment descriptions without any statement about whether questions integrate multiple disciplines. This mix of partial subject-level support but no support for the actual assertion results in a mid-range recall score.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.3194,
+        "reason": "The score is 0.32 because the relevant nodes are ranked low rather than high. The first three nodes in retrieval contexts are irrelevant: the first and third are about 'BS Television Broadcasting and Digital Media course scheduling and thesis codes', and the second only discusses 'PBL methodology and general assessment policy' without naming the specific subjects. The fourth node is the first relevant one, explicitly listing 'FOURTH YEAR MBBS o Special pathology, o Community Health Sciences Ophthalmology o Otorhinolaryngology' as the examining subjects, directly supporting that exams cover multiple subjects. However, this is followed by two more irrelevant nodes (fifth and seventh), covering an 'MS HRM/Organizational Psychology course cross-listing table' and unrelated topics like 'Applied Physics Lab, Arms Control & Disarmament, Artificial Intelligence' for an MS HRM program. The sixth node, about 5th year MBBS subjects, is marked relevant only loosely since it 'refers to final year, not 4th year specifically.' The last relevant node, repeating the same fourth-year subject list, appears last at rank eight. Because several irrelevant nodes are interspersed before and after the relevant ones instead of the relevant nodes being ranked at the top, the contextual precision score is low.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_040",
+      "question": "why does the uni care about students' health",
+      "question_type": "reasoning",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 22400,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the entire sentence in the expected output is directly supported by node 4 in retrieval context, which contains nearly verbatim language about reducing falling behind on curriculum targets, the adverse effect on family, and the goal of a healthy environment at all campuses. There are no unsupportive reasons, so nothing in the expected output lacks attribution. Great job, this is a fully grounded and complete recall!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.25,
+        "reason": "The score is 0.25 because the only relevant node, which states that staying healthy 'reduces the chances of falling behind the class and missing curriculum targets' and 'can have an adverse effect not only on the students but on the family as well,' along with the university's objective to 'create the conditions required for achieving a safe and healthy environment,' appears only at rank 4, behind three irrelevant nodes. The first node ranked above it discusses personal hygiene and health care facility essentials without addressing the 'why' behind the university's concern. The second node ranked above it describes on-campus wellbeing services without explaining the rationale. The third node ranked above it is a near-duplicate of the first, covering hygiene and nutrition without mentioning curriculum or family impact. The remaining nodes ranked below the relevant one, covering mental health policy, food/water/hostel provisions, a DG's academic vision message, and the BSN nursing curriculum, are also unrelated to the specific reasoning requested. Because three irrelevant nodes precede the single relevant node, the ranking is poor, resulting in the low score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_041",
+      "question": "3rd year BDS islamabad, do we learn about drug interactions in dental practice?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 10015,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by the retrieval context: every node repeats the phrase 'Discuss various drug interactions among commonly used drugs in dental practice.' as a listed learning objective (e.g., node 1), directly confirming the claim with no unsupported content.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because all eight nodes in the retrieval contexts are relevant and correctly ranked at the top, with no irrelevant nodes present. The first node confirms the document 'explicitly lists \"Discuss various drug interactions among commonly used drugs in dental practice\" as a learning objective under BDS Third year, directly confirming the expected output,' and this same core topic is consistently reaffirmed across all subsequent nodes, such as the second node noting it appears 'as a topic/objective within BDS Third year,' the third as 'a listed SAQ topic,' the fourth under 'MODULE VII/IX,' the fifth within 'the BDS Third year syllabus,' the sixth as 'an MCQ topic,' the seventh under 'SAQ/OSCE,' and the eighth under 'BCQ/SAQ/OSCE.' Since every node supports the input about drug interactions in BDS Third year dental practice with no lower-ranked irrelevant nodes disrupting the order, the retrieval achieves perfect contextual precision.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_042",
+      "question": "how many people attended the ob/gyn workshop at pns shifa",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 18398,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because none of the sentence's key facts are attributable to the retrieval context nodes. The single sentence in the expected output claims '67 participants, 30-31 August 2024, for MCPS and FCPS residents,' but the nodes in retrieval context only cover MBBS merit lists and descriptions of PNS Shifa departments and teaching hospital status, with general mentions of MCPS/FCPS training rather than this specific event, date, or participant count. Since no node supports any part of the sentence, there are no supportive reasons, resulting in a score of 0.00.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because none of the relevant information appears before irrelevant nodes - in fact, no node contains the actual answer at all. The first node in retrieval contexts is an MBBS merit list with candidate IDs, unrelated to the workshop. The second node describes the Pathology department's sections and training functions, not the OB/GYN workshop. The third, fifth, and seventh nodes are further MBBS merit list excerpts with candidate names and aggregates, entirely irrelevant to attendance figures. The fourth node describes the Accident & Emergency department's facilities, with no reference to the workshop. The sixth node discusses the Anesthesiology department's trainee numbers, noting it 'does not mention the OB/GYN workshop or its attendance of 67 participants on 30-31 August 2024.' The eighth node mentions PNS Shifa's general role in MCPS and FCPS training but explicitly 'does not mention the specific OB/GYN workshop, its dates (30-31 August 2024), or the 67 participant count.' Since every node in the retrieval contexts is irrelevant to the input question, there are no relevant nodes to rank higher, resulting in the lowest possible score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_043",
+      "question": "is there a quota for overseas pakistanis' kids?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 19877,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because both sentences in the expected output are fully supported by the retrieval context. Sentence 1 ('Yes.') and sentence 2 ('5% for children of Overseas Pakistanis, undergraduate programmes only') are directly attributed to the 4th node ('2.21.5 Five percent for children of Overseas Pakistanis UG program only') and the 6th node ('Five percent quota for Children of Overseas Pakistanis'), with the 2nd node further confirming the restriction to undergraduate programmes only. With no unsupportive reasons identified, great job retrieving all the necessary context!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because all seven nodes in the retrieval contexts are relevant and correctly ranked at the top with no irrelevant nodes pulling down the precision. The first node confirms '4. 5% Quota for Children of Overseas Pakistani' is offered, the second explicitly states the '5% quota for children of overseas Pakistanis in BU UG semester-based programmes' is approved and restricted to UG only, the third node's title 'FIVE PERCENT QUOTA FOR THE CHILDREN OF OVERSEAS PAKISTANIS' confirms the quota's existence, the fourth node duplicates the quota listing, the fifth node states 'Five percent quota for Children of Overseas Pakistanis' as an admission quota, the sixth and seventh nodes both cite '2.21.5 Five percent for children of Overseas Pakistanis UG program only' matching the expected wording precisely, and the final node's section header on the '2.26 Five Percent Quota for the Children of Overseas Pakistanis' further confirms the quota. With every node supporting the answer and none ranked lower as irrelevant, this is a perfect result.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_044",
+      "question": "can boys wear sandals at bahria?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 14297,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the sentence in the expected output is fully supported by the retrieval context: the dress code details for male students, including 'Dress/Casual shoes or Joggers with socks (no sandals)', appear in both the 1st node and 2nd node, directly matching the footwear restriction stated in the expected output. Great job, this is a fully grounded and accurate response!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the two relevant nodes are ranked first and second, both directly answering the question via the clause 'Dress/Casual shoes or Joggers with socks (no sandals)' for male students, while all irrelevant nodes are correctly ranked lower. The third node is a generic university overview with no dress code information, the fourth node mentions a dress code generally but 'does not mention sandals or shoes specifically', the fifth node repeats the irrelevant generic overview text, the sixth node covers an ethics policy dress code that 'does not mention sandals or footwear rules for male students', and the seventh and eighth nodes are further duplicates of the irrelevant generic overview/scholarship text. Since both relevant nodes appear before any irrelevant ones, the ranking is ideal.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_045",
+      "question": "how do i submit a bid for the telephone exchange tender for the karachi dental college",
+      "question_type": "how-to",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 18935,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because every sentence in the expected output is fully attributed to nodes in retrieval context. Sentence 1, covering the E-PADS Version 2 submission (ref P125818), the Rs 5,000 non-refundable pay order to Bahria University Islamabad, and the hard copy/original bid security deposit at the listed offices, is directly supported by content in the 1st node (and repeated in the 4th node). Sentence 2, stating the Single Stage One Envelope tendering procedure, is also explicitly supported by the 1st node (and repeated in the 4th node). With no unsupportive reasons identified, the expected output aligns completely with the retrieval context.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.75,
+        "reason": "The score is 0.75 because although the two relevant nodes contain the actual tender submission details - the first node describing that 'Sealed bids are invited on E-PADS Version 2 only' with reference 'P125818', the Rs. 5,000/- pay order, bid security requirements, and the Single Stage One Envelope procedure, and the fourth node duplicating this same tender notice information - they are interspersed with irrelevant nodes ranked between and around them. Specifically, the second and third nodes are BDS merit list entries unrelated to bidding procedures, and these irrelevant nodes appear before the fourth relevant node, breaking up the ideal ordering. The remaining nodes (fifth through ninth) are all irrelevant, consisting of additional merit list entries and descriptions of a dental college building inauguration ceremony that mention no tender submission details. Because irrelevant nodes are ranked in between the two relevant nodes rather than strictly after them, the score falls short of a perfect 1.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_046",
+      "question": "if i fill the startup competition form am i guaranteed a spot?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 21464,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by node 2 in the retrieval context, which explicitly states that registration is complete only after submitting the form with proof of payment, and that submission does not guarantee selection for shortlisting or the final competition. There are no unsupported claims, so the output achieves perfect contextual recall. Great job matching the content precisely to the source material!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.4167,
+        "reason": "The score is 0.42 because the two relevant nodes are ranked low rather than at the top. The first node, an irrelevant 'BDS merit list of candidate names and aggregates,' is ranked first ahead of the relevant content. The second node correctly ranks second, stating that 'Submission of the registration form does not guarantee selection for the shortlisting or final competition,' directly answering the input. However, nodes ranked third, fourth, and fifth are irrelevant, covering a 'BDS merit list,' an alumnus profile unrelated to 'the registration form or selection guarantee,' and an 'HEC Needs Based Scholarship application form,' pushing the second relevant node (ranked sixth) about the 'BU Startup Competition 2026 registration process' further down. The remaining nodes, an MBBS merit list and a job application form, are also irrelevant and ranked at the bottom. Since several irrelevant nodes are interspersed above and between the two relevant ones instead of all relevant nodes being ranked at the top, the score is not higher.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_047",
+      "question": "my application no is 3559, am i on the BS IT list at E-8",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 20247,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the sentence in the expected output is fully supported by the 1st node in retrieval context, which confirms Merit No. 791 on the BS(IT) 6th Merit List for Fall-2026 with an interview scheduled for 07-Sep-2026 at 9:00 AM, matching every detail in the expected output.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single relevant node, ranked first in the retrieval contexts, contains \"Merit No.: 791; App. No.: 3559; Name: SANA GUL\" from the \"BS(IT) 6th Merit List\" at the E-8 campus, which directly matches the input. All subsequent irrelevant nodes are correctly ranked lower: the second node is noted as \"about the BS Computer Science 2nd merit list, not BS(IT)\", and the remaining nodes are various other BS(IT) merit list parts (e.g., parts 13, 4th, 10, 12, 1, and 5 of 15) that \"does not contain App. No. 3559 or Merit No. 791\", with one even noting it \"contains unrelated application numbers like 3560, not 3559.\" Since the one relevant node is placed ahead of all irrelevant nodes, the ranking is ideal.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_048",
+      "question": "who is head of earth and environmental sciences at karachi campus",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 13547,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only sentence in the expected output, 'Dr. Shaista Mahmud, Associate Professor,' is fully attributable to the retrieval context. Node 1 directly states 'Dr. Shaista Mahmud\\n\\nAssociate Professor\\nHead of Department...', and this is corroborated by node 3 ('Name: Dr. Shaista Mahmud; Designation: Associate Professor...') and node 5 ('Dr. Shaista; DESIGNATION: HOD/ Associate Professor'). With no unsupportive reasons present, every piece of information is well-grounded, making this a great result.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.7556,
+        "reason": "The score is 0.76 because although the top-ranked node correctly identifies 'Dr. Shaista Mahmud, Associate Professor, Head of Department Earth and Environmental Sciences, Bahria University Karachi Campus', the second node is irrelevant since it 'lists contact extensions and emails for 'Earth & Environmental Sciences: Head of Department' but does not name the individual'. This irrelevant node is ranked above other relevant nodes (third and fifth), which confirm Dr. Shaista Mahmud's designation and HOD status. Additionally, several irrelevant nodes are interspersed among the relevant ones, including the fourth node which is 'about departmental vision and mission, with no mention of the head of department', the sixth node which discusses 'Dr. Yasmin Nergis as Head of the Environmental Research Center (ERC), a different role', the seventh node which is 'a navigation menu listing page sections like 'Message from HoD' but does not provide the actual name', and the eighth node which 'describes an Earth Week Celebration event and does not mention who the head of department is'. This mixing of relevant and irrelevant nodes throughout the ranking, rather than having all relevant nodes clustered at the top, prevents the score from reaching 1.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_049",
+      "question": "how do i apply for HEC need based scholarship at IPP karachi",
+      "question_type": "how-to",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 13271,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by node 1 in the retrieval context, which states that the form and eligibility criteria can be downloaded from the HEC website and that completed forms with supporting documents must be submitted to the Admission Office IPP by 25th September 2026. There are no unsupportive reasons, so every part of the expected output is attributable to the retrieval context. Great job, this is a fully grounded response!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single relevant node is ranked first, directly answering the question by stating 'Eligible students are to submit the duly completed Scholarship Forms along with the relevant supporting documents in the Admission Office IPP by 25th September 2026' and noting the form can be downloaded from the HEC website. All subsequent nodes (ranked second through eighth) are correctly placed lower, covering unrelated content such as the PEEF scholarship, PhD fellowships, a director's biography, a 'Financial Assistance Scholarship Fall 2026', MBBS merit lists, and general postgraduate programmes, none of which address the HEC Need Based Scholarship application process at IPP Karachi.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_050",
+      "question": "how do i apply for the financial assistance scholarship for fall 2026",
+      "question_type": "how-to",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 13635,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by node 7 in the retrieval context, which describes submitting the completed Scholarship Forms with supporting documents to the IPP Admission Office by 25th September 2026, matching the login, form access, fill, submit, print, and hand-in steps described.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.125,
+        "reason": "The score is 0.12 because the single relevant node is ranked last (eighth) among eight nodes, after seven irrelevant ones. The first node discusses a different 'CMS Student Profile' process with an IPP Admission Office context, but as the reason notes, it refers to a different process/institution than expected. The second node covers Merit Scholarship percentages and FAS eligibility but 'contains no information about the application process.' The third and fourth nodes describe generic HEC application form instructions submitting 'by post or submit by hand to the student financial aid office or admission office or focal person,' but lack the specific Fall 2026 steps. The fifth node is about a Spring 2026 scholarship with a '30th March, 2026' deadline, making it 'irrelevant to the Fall 2026 application process.' The sixth node discusses laptop loan schemes and general eligibility rules unrelated to the application steps. The seventh node details FAS eligibility criteria like GPA/CGPA requirements but 'does not describe the application procedure.' Only the eighth and final node directly matches, confirming the Fall 2026 Need Based Scholarship deadline and submission to the 'Admission Office IPP by 25th September 2026.' Because this correct node appears last instead of first, the score is very low.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_051",
+      "question": "media studies conference at E-8, how much do students pay and when are papers due",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 18993,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by node 4 in the retrieval context, which directly states the student on-site fee of PKR 2500, the submission deadline of 25 October 2026, and the conference dates of 07–08 December 2026.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.25,
+        "reason": "The score is 0.25 because the single relevant node, which 'directly provides the answer' with submission deadline, conference dates, and student registration fee, is ranked fourth in retrieval contexts, behind three irrelevant nodes. The first node in retrieval contexts discusses the Media House's role as a service provider with no mention of conference fees or dates, the second lists the Media Studies Department's programs and faculty with no registration or deadline information, and the third describes guest lectures and global partnerships unrelated to fees or deadlines. Because these three irrelevant nodes precede the only relevant node, and four additional irrelevant nodes (covering E-8 Campus history, admission merit lists, and Media House facilities) follow it, the relevant information is poorly prioritized despite being present in the retrieval contexts.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_052",
+      "question": "lahore campus fall 2026 - last day to apply and when classes begin",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 18322,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because sentence 1, which states admissions close 3 Sep 2026 and classes start 31 Aug 2026 (weekend classes 28 Aug 2026), has no support in the retrieval context. The node(s) in retrieval context only contain Fall 2026 merit/interview list details, specifically an 'INTERVIEW DATE: 10 September 2026' and 'INTERVIEW TIME: 09:00 AM - 12:00 PM', with no mention of admissions deadlines or class start dates. Since none of the dates or facts in the expected output appear anywhere in the retrieval context, there is no attributable overlap, resulting in a contextual recall score of 0.00.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because none of the retrieved nodes contain information relevant to the input question about the last day to apply and when classes begin for the Lahore campus Fall 2026 session. All eight nodes in the retrieval contexts are merit lists for various programs (Lateral Entry BS(CS), BS(AI), BS(CS), BS(IT)) that only contain candidate names, merit numbers, and interview scheduling details such as 'INTERVIEW DATE: 10 September 2026'. For example, the first node notes it 'contains no information about the application deadline or when regular/weekend classes begin,' the third node states it 'does not state the last day to apply or class start dates,' and the fifth node explicitly points out there is 'No mention of \"last day to apply\" (3 Sep 2026) or class start dates (31 Aug/28 Aug 2026).' Since every node from the first to the eighth is irrelevant with no relevant nodes present anywhere in the ranking to be placed higher, the contextual precision score is at its lowest possible value of 0.00.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_053",
+      "question": "who's the dean of humanities and social sciences",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 19279,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only sentence in the expected output, naming Dr. Farrukh Shahzad as the author, is fully supported by node 1 in the retrieval context, which explicitly identifies him as the writer of the Dean's Message and signs off with his title, and is further corroborated by node 8, which lists his name and designation as Dean of the Faculty of Humanities and Social Sciences. With no unsupportive reasons present, every claim in the expected output is well attributed to the retrieval context. Great job!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.625,
+        "reason": "The score is 0.62 because although the first node correctly identifies 'Dr. Farrukh Shahzad, Dean - Faculty of Humanities and Social Sciences, Bahria University' as the exact answer, five irrelevant nodes are ranked above the second relevant node (rank 8). These irrelevant nodes include the second node referencing 'Dr. Adam Saud' who is actually a Senior Professor rather than the Dean, the third node naming 'Dr. Syedah Tehseen Zahra' as HoD/Chair of a Department rather than Dean of the Faculty, the fourth node about 'Dr. Muhammad Habib' as Head of Department at the Karachi Campus, the fifth node listing Senior Lecturers and Lecturers without mentioning the Dean at all, and the sixth and seventh nodes listing various faculty members with designations like Senior Professor and Associate Professor without naming Dr. Farrukh Shahzad or the Dean position. Since five irrelevant nodes are interspersed between the two correct answers, the ranking of relevant nodes above irrelevant ones is imperfect, preventing a higher score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_054",
+      "question": "computer engineering karachi final semester how many credit hours",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 10346,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because none of the nodes in retrieval context support the sentence describing 16 credit hours with courses Project-II, CEDE-III, CEDE-IV, MDEE-II, Social Science Elective-II, and Seerah-II; the available nodes instead cover unrelated topics like PhD Electrical Engineering, BEE, MS Electrical Engineering, BS-Biotechnology, Vision & Mission, and a laptop merit list, none of which reference these course codes or the credit total.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because none of the retrieved nodes are relevant to the input, so there are no relevant nodes to rank above the irrelevant ones. The first node discusses \"PhD Electrical Engineering semester 5/6 credit hours and course lists, not Computer Engineering final semester credit hours,\" the second covers \"PhD Electrical Engineering semester 1-4 credit hours, unrelated to Computer Engineering final semester structure,\" and the third is about \"Bachelors of Electrical Engineering (BEE) total program credit hours (136), not about Computer Engineering's final semester specifically.\" The fourth node describes \"PhD admission criteria and overall PhD program structure (18 credits course work + 36 credits thesis), irrelevant to Computer Engineering final semester credit hours,\" the fifth is about \"MS Electrical Engineering's 30 credit hour requirement, not Computer Engineering's final semester,\" and the sixth covers \"BS Biotechnology's total credit hours (135) and semester structure, unrelated to Computer Engineering.\" The seventh node \"only states the Vision and Mission of the Computer Engineering Department; it contains no information about credit hours or semester structure,\" and the eighth is \"a laptop scheme merit list with student names and CGPAs for Computer Engineering students; it provides no information about credit hours or semester course structure.\" Since every node across all ranks fails to address the specific query about Computer Engineering final semester credit hours, there is no correct ordering of relevant above irrelevant content, resulting in the lowest possible score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_055",
+      "question": "i'm a psychology grad applying for MS, how much of the entry test is my own subject",
+      "question_type": "reasoning",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 20209,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported: both node 1 and node 5 in the retrieval context provide the exact percentage breakdown (50% relevant subject, 25% verbal, 10% quantitative, 15% analytical) for MS Test B taken by Humanities & Social Sciences applicants, along with the matching detail of 100 MCQs in 120 minutes. Great alignment between the expected output and the retrieval context!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.7,
+        "reason": "The score is 0.70 because although the two most relevant nodes (first and fifth in the retrieval contexts) are ranked at the top and correctly provide the MS Test B breakdown with 'Relevant Subject: 50%' for Humanities & Social Sciences Students, several irrelevant nodes are interspersed among them rather than being pushed to the bottom. Specifically, the second node is irrelevant since it covers 'Undergraduate admission test subjects' with different percentages ('50% Verbal Ability 15% Quantitative Reasoning 15% Analytical Reasoning 20% General Knowledge'), and the third and fourth nodes are irrelevant as they describe PhD admission test figures ('Verbal Reasoning: 50%; Quantitative Reasoning: 30%; Analytical Reasoning: 20%') rather than the MS program data. The remaining nodes (sixth, seventh, and eighth) are correctly ranked at the bottom as they discuss general eligibility criteria, course structure, and test validity policies without the needed percentage breakdown. Because irrelevant nodes are mixed in between the two correct ones instead of all relevant nodes clustering at the top, the score is reduced from a perfect 1.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_056",
+      "question": "when do i pay the degree fee",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 15893,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by the retrieval context: the fee details (Rs 10,000 due with the last semester, with 1.5-year programme students paying it in the 1st semester; MPhil Rs 30,000 and PhD Health Sciences Rs 40,000) directly match the 3rd, 4th, and 6th nodes from the 'Fee Structure Fall - 2026 & Spring - 2027' document, with no unsupportive reasons identified.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.4444,
+        "reason": "The score is 0.44 because the relevant nodes are interspersed with irrelevant ones rather than ranked at the top. The first and second nodes in retrieval contexts are irrelevant, since the reasons note they discuss 'refund timelines, freezing of semester, withdrawal, and late fee fines' and mention the degree fee 'only in the context of refunds', not its due timing. The third and fourth nodes are relevant, directly stating the degree fee is 'to be paid with last Semester Fee' with specific figures for different programs. However, the fifth node drops back to irrelevant, covering the 'late fee/BUHS installment chapter' without addressing when the degree fee is due. The sixth node is relevant again, duplicating the correct fee structure details. The seventh and eighth nodes are irrelevant, covering 'conflict resolution in fee refunds, dual majors, and inter-campus transfers' with no mention of the degree fee's timing. This alternating pattern of relevant and irrelevant nodes, rather than relevant nodes being clustered at the top, results in the moderate 0.44 score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_057",
+      "question": "what research areas does the PhD electrical engineering at H-11 cover",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 12407,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by node 1 in the retrieval context, which almost verbatim lists the same fields: digital and analogue electronics, communication, signal processing, multimedia, computer vision, advanced controls for robotics and micro/nano-electronics. There are no unsupportive reasons, so every claim is well attributed to the retrieval context. Great alignment between the expected output and the retrieved node!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single relevant node, which states 'Quality research aims to encompass a broad area covering advanced digital and analogue electronics, communication, signal processing, multimedia, computer vision, advanced controls for robotics and microelectronics/nano-electronics,' is correctly ranked first, ahead of all irrelevant nodes. The irrelevant nodes are properly ranked lower, covering unrelated content such as general program introduction and objectives (node 2), a specific RFID cryptographic research project (node 3), a PhD fellowship on power distribution grids (node 4), program structure and coursework details (node 5), specific core course titles (node 6), MS program specializations rather than PhD (node 7), and a bare list of program titles and durations (node 8). Since the only relevant node appears before every irrelevant one, the ranking is perfect.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_058",
+      "question": "BS english E-8 merit list, when is the interview",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 21260,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the sentence stating the date, time, and 'Fall 2026 merit list' is fully supported by multiple nodes in retrieval context (e.g., the 2nd, 3rd, 4th, 6th, 7th, and 8th nodes), each explicitly stating 'MERIT LIST FALL-2026 SEMESTER ... Date:13-Aug-2026 Time:9:30 AM'. With no unsupportive reasons identified, every detail in the expected output is well attributed to the retrieval context. Great alignment overall!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.6746,
+        "reason": "The score is 0.67 because the first node in retrieval contexts is irrelevant, as it 'refers to a different merit list (Phase II) with 'Date:28-Aug-2026 Time:9:30 AM', which is a different date than the expected output of 13 August 2026', ranking an incorrect date ahead of the correct ones. Nodes 2, 3, 4, 6, 7, and 8 are all relevant, each confirming 'MERIT LIST FALL-2026 SEMESTER ... PROGRAM BS-English (4 YEARS) Date:13-Aug-2026 Time:9:30 AM', which directly supports the expected output. However, the fifth node is also irrelevant, since it 'does not mention the specific interview date of 13 August 2026 for BS English' and instead discusses an unrelated document checklist. Because an irrelevant node appears at the very top of the ranking and another irrelevant node is interspersed among the relevant ones rather than all relevant nodes being ranked first, the score falls short of a perfect result.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_059",
+      "question": "application 5433 on the BS IR second list, what's my merit number",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 20661,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because sentence 1, giving the merit number, name, interview date and time, is fully supported by node 1 in the retrieval context, which contains the matching 'Merit No.: 652', 'Name: ESHALEMAN', 'Date: 18-Aug-2026', and 'Time:9:00 AM' details. With no unsupportive reasons present, every element of the expected output is clearly attributable to the retrieval context, so perfect recall is well deserved.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single relevant node, ranked first, directly states 'Merit No.: 652; App. No.: 5433; Name: ESHALEMAN; Choice No.: 3' under 'PROGRAM BS-IR (4 YEARS)', matching the expected output exactly. All remaining nodes are irrelevant and correctly ranked lower: the second node covers 'PROGRAM BS-INFORMATION TECHNOLOGY (4 YEARS)' and lacks App. No. 5433; the third node is 'part 1 of the BS-IR 2nd list covering Merit No. 501-536' which excludes App. No. 5433 or Merit No. 652; the fourth node discusses unrelated migration and transfer policy clauses; the fifth node lists merit numbers for 'PROGRAM BS-ACCOUNTING AND FINANCE (4 YEARS)'; the sixth node covers general admissions policy without merit list entries; the seventh node is for 'PROGRAM : BS(CS)' at a different campus; and the eighth node duplicates the unrelated policy clauses from the fourth node. Since the only relevant node appears before all irrelevant ones, the ranking is ideal.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_060",
+      "question": "is application 3711 on the accounting and finance third merit list at E-8?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 19643,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because both sentences in the expected output are fully supported. Sentence 1 ('Yes.') is a simple affirmative with no factual claim needing retrieval support, so it is trivially attributable. Sentence 2's details are directly confirmed by node 2 in the retrieval context (3rd Merit List, part 3 of 4), which explicitly lists 'Merit No.: 656', 'Name: NABEEHA FAISAL', and 'Date: 27-Aug-2026 Time: 9:00 AM', matching the merit number, candidate name, interview date, and time stated in the expected output. With no unsupportive reasons present, every claim is grounded in the retrieval context, justifying the perfect score.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.5,
+        "reason": "The score is 0.50 because although the correct answer appears in the retrieval contexts, it is not ranked first. The first node in retrieval contexts is irrelevant, covering the first merit list where 'Merit No. 34-69 ... does not contain App. No. 3711 or any reference to the third merit list.' The relevant node, which confirms '3rd MERIT LIST FALL-2026 SEMESTER ... Merit No.: 656; App. No.: 3711', only appears as the second node in retrieval contexts. The remaining six nodes are all irrelevant, including other parts of the third merit list that lack App. No. 3711, unrelated first merit list and BS Economics entries, and completely off-topic content about CORE-CF collaborations and an MS Information Security course schedule. Because an irrelevant node precedes the single relevant node, the ranking is imperfect, yielding a middling score rather than a perfect one.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_061",
+      "question": "i already have a fee concession, can i also apply for a merit scholarship",
+      "question_type": "reasoning",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 18984,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because both sentences in the expected output are fully attributed to the retrieval context. The 'No' answer and the general rule about students already receiving a scholarship or fee concession being ineligible for another are supported by node 6. The naval wards clause allowing only one benefit at a time is also supported by node 6, and further corroborated by node 3. With no unsupportive reasons identified, every part of the expected output is well-grounded in the retrieval context. Great job!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because all eight nodes in the retrieval contexts were ranked as relevant, with no irrelevant nodes appearing before or interspersed among them. The first node confirms 'Student availing Naval fee concession will also be eligible for Merit scholarship as per policy' alongside the one-benefit rule, the second and fourth through sixth nodes are duplicates containing the same supporting clauses, the third node provides the clearest statement that a student 'can only avail one benefit at a time (i.e. fee reduction or merit scholarship)', the seventh node reinforces this with 'they can only avail one benefit at a time (fee concession or merit scholarship)', and the eighth node supports the broader one-benefit policy context via its reference to 'fee reduction or merit scholarship'. Since every node is relevant and properly ordered, this is a perfect result.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_062",
+      "question": "when is the second IQC meeting at E-8",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 14919,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by the retrieval context: node 4 explicitly states the 2nd IQC Meeting of Bahria University is scheduled for 24 April 2025, conducted per the HEC revised QA framework and attended by all IQC members, and this is further corroborated by node 6 with matching details. Great job capturing all the key facts accurately!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.2917,
+        "reason": "The score is 0.29 because the two relevant nodes are ranked low, at the fourth and sixth positions, below several irrelevant nodes. The first three nodes ranked above them are irrelevant: the first node is 'a faculty profile for Maria Iqbal with qualifications and teaching experience' with nothing about IQC meetings, the second node 'lists PhD Fellowship Programme themes/topics and supervisors' with no mention of IQC meetings or dates, and the third node is 'about the International Conference on Corpus Linguistics (ICCL 2026) on 5th May 2026, unrelated to IQC meetings.' The fourth node, ranked above a fifth irrelevant node repeating ICCL 2026 conference details, is relevant and states the '2nd IQC Meeting of Bahria University' details for April 24, though it notes this 'is for BUHSIC not explicitly E-8.' The sixth node, which is relevant, explicitly confirms this is 'the QA Activities Calendar for Bahria University E-8, Islamabad Campus' with the matching date and details. The remaining two nodes ranked at the bottom are also irrelevant, covering academic year holidays and a psychology program exit meeting. Because the two relevant nodes are interspersed among and outranked by multiple irrelevant nodes rather than appearing at the top, the score remains low.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_063",
+      "question": "is dr hina shakir in karachi's software engineering dept, what's her rank",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 25787,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only sentence in the expected output, 'Yes, Associate Professor,' is fully attributable to node 7 in retrieval context, which explicitly states Dr. Hina Shakir's title as 'Associate Professor', with no unsupportive reasons present.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.125,
+        "reason": "The score is 0.12 because the only relevant node, which \"directly states 'Karachi Campus > Message from HoD Software Engineering (SE) > Dr. Hina Shakir' followed by 'Associate Professor' and 'Head of the Department Software Engineering Bahria University Karachi Campus,' which directly confirms both her department (Software Engineering, Karachi) and her rank (Associate Professor)\", is ranked last (eighth) among the retrieval contexts' nodes. All seven nodes ranked above it are irrelevant, each being part of a laptop scheme merit list of student applicants with no mention of Dr. Hina Shakir, as noted in their reasons (e.g., the first node's reason states it 'contains nothing about Dr. Hina Shakir or her department/rank,' and subsequent nodes repeat that they are 'irrelevant to Dr. Hina Shakir's department or rank' or have 'no relevance to Dr. Hina Shakir's role or rank'). Because the single useful node is placed at the very bottom of the ranking instead of near the top, the contextual precision score is very low.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_064",
+      "question": "bs geology h-11 first semester, how many credits",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 13555,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the sentence in the expected output is fully supported by node 5 in the retrieval context, which lists Semester 1 with its 19 credit hours total and breaks down the exact courses (Functional English, Physics with lab, Introduction to Computers & Programming with lab, Pakistan Studies, and Physical & General Geology) matching the expected output precisely. Great job, this is a clean and complete match!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.2,
+        "reason": "The score is 0.20 because the single relevant node, which 'directly lists Semester 1 (19 Credit Hours) with all the courses matching the expected output' including ENG 101, PHY 103, PHL 103, CSC 102, CSL 102, PAK 105, and GEO 105, is ranked fifth in the retrieval contexts, behind four irrelevant nodes. The first node ranked above it 'covers Semesters 5-7 of BS Geology, not Semester 1', the second 'is about BS Geophysics, a different program', the third 'covers Semesters 2-3 of BS Geology, not Semester 1', and the fourth is 'about the PhD Geology program's semester roadmap, which is unrelated to BS Geology Semester 1 credit hours'. Because these four irrelevant nodes precede the only relevant node, the score is low rather than higher.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_065",
+      "question": "who leads the environmental science research group at h-11",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 21508,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output, naming Dr. Aansa Rukya Saleem as Senior Associate Professor in the Earth and Environmental Sciences department, is directly and exactly matched by node 1 in the retrieval context, which states the same name, designation, and department under 'IV. Name, Designation, and Department of Group Head'. With no unsupportive reasons, full recall is achieved.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single relevant node is correctly ranked first, with its reason showing it explicitly states 'IV. Name, Designation, and Department of Group Head: 1. Dr. Aansa Rukya Saleem, Senior Associate Professor, Earth and environmental science department', directly answering who leads the environmental science research group. All subsequent irrelevant nodes are correctly ranked lower: the second node's reason notes it 'does not mention the group head's name, designation, or department'; the third node's reason indicates it names the head of an unrelated 'Applied Geoscience and Renewable Energy' group; the fourth node's reason points to a different group, the 'Earth Dynamics Research Group'; the fifth node's reason shows it covers program mission and objectives 'with no mention of the research group's leadership'; the sixth node's reason confirms it discusses the Earth Dynamics Research Group 'without naming any group head'; the seventh node's reason shows it lists unrelated Computer Science groups; and the eighth node's reason describes an unrelated 'EVs and Smart Grid Technologies' group. Since the only relevant node appears before all irrelevant ones, the ranking is ideal.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_066",
+      "question": "bs economics E-8 phase 2 list interview date",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 21551,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the sentence 'Date: 28-Aug-2026 Time:9:00 AM' is directly attributed to the 1st and 2nd nodes in the retrieval context, which list the BS Economics 2nd Phase merit list with that exact date and time, and this is further corroborated by the 5th, 6th, 7th, and 8th nodes referencing related BS Economics merit lists.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the two relevant nodes confirming 'MERIT LIST FALL-2026 SEMESTER PHASE - II ... PROGRAM BS ECONOMICS (4 YEARS) Date: 28-Aug-2026 Time:9:00 AM' are ranked first and second in the retrieval contexts, ahead of all irrelevant nodes. The remaining nodes, ranked third through eighth, are correctly placed lower since they either discuss only document checklists and general instructions without mentioning the specific date, or reference a different Phase I list with 'Date:11-Aug-2026 Time:9:00 AM' rather than the expected 28 August 2026 Phase 2 date. Great job, this is a perfect ranking!",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_067",
+      "question": "who can supervise a phd in media studies on AI and society",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 22288,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by node 1 in retrieval context, which explicitly lists Prof. Dr. Shabir Hussain with the email shabir.buic@bahria.edu.pk as Supervisor 1, Dr. Farrukh Shahzad as Supervisor 2, and Dr. Mohsin Hassan Khan as Supervisor 3 — an exact match with no unsupported claims.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the two relevant nodes identifying the PhD supervisors are ranked at the top: the first node directly names \"Prof. Dr. Shabir Hussain... Email: shabir.buic@bahria.edu.pk\" as Supervisor 1 along with Dr. Farrukh Shahzad and Dr. Mohsin Hassan Khan, and the second node corroborates these identities with their designations in the Media Studies Department. All the irrelevant nodes are correctly ranked lower, including the third node which 'only lists course codes and credit hours... and does not mention any supervisor names', the fourth node discussing unrelated guest lectures, the fifth node listing Karachi Campus faculty where 'none of these are the supervisors named in the expected output', and the sixth, seventh, and eighth nodes which are duplicate course roadmap listings with no supervisor information. Since all relevant nodes appear before all irrelevant ones, the ranking is ideal.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_068",
+      "question": "how many credit hours is the MS environmental policy and management and is an internship required",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 15009,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by node 3 in retrieval context, whose 'Summary of Credit Hours' table matches every detail: Core Courses 12, Electives 12, Thesis 6, Total 30, and Internship listed as Mandatory without a credit value, confirming it is required but not counted toward the 30-hour total.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.7333,
+        "reason": "The score is 0.73 because although the top node correctly confirms the 30 credit hours for EPM, the second node is irrelevant since it 'is about MS Environmental Science (a different program with Total Credit Hours summing to 28 across semesters) and does not mention an internship or the EPM program's breakdown,' placing a 'no' verdict ahead of several relevant ones. Nodes 3, 5, and 6 (third, fifth, and sixth) are correctly relevant, providing the core/elective/thesis breakdown and internship mandate for EPM. However, the fourth node is again irrelevant, covering 'MS Environmental Science' with 'Credit Hours: 32,' and the last two nodes (seventh and eighth) are irrelevant as they concern the 'MS IN GOVERNMENT & PUBLIC POLICY' and 'PhD (Environmental Sciences) Fellowship' programs respectively, neither related to EPM's credit hours or internship requirement. This mixing of irrelevant nodes among the relevant ones, rather than having all relevant nodes ranked strictly ahead of irrelevant ones, prevents a perfect score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_069",
+      "question": "is meezan bank one of bahria's corporate partners?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 17551,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only sentence in the expected output, confirming that an entity is listed among the industrial partners, is fully attributable to node 4 in retrieval context, which lists university-industry MOUs with organizations such as SITECH, Inbox Business Technologies Limited, Danubius Consulting, CDA, Air University, Virtual University, Efrotech, Pakistan National Shipping Corporation, Habib Metropolitan Bank Ltd, City of Knowledge (Cok), and Aquahatch International (Pvt) Ltd. Great job matching the expected output to the retrieval context!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because none of the retrieved nodes relevantly address whether Meezan Bank is a corporate partner of Bahria University. The first node is a merit list for BS Business Analytics interviews with no mention of Meezan Bank or partners. The second node discusses faculty cash awards unrelated to the query. The third node is another merit list with no partnership information. The fourth node, despite listing 'University Academia/Industry Linkages' and several named MOU partners such as SITECH, Habib Metropolitan Bank Ltd, and others, explicitly 'does not mention Meezan Bank anywhere in the list.' The fifth node is yet another candidate merit list unrelated to the topic. The sixth node covers scholarship and financial assistance partnerships like HEC and HBL Microfinance Bank but does not reference Meezan Bank. The seventh node is again a merit list with no relevant content. The eighth node is the Rector's message about the university's mission and vision, with no mention of industrial or corporate partners. Since every single node in the retrieval contexts is irrelevant to the input and none confirm or deny Meezan Bank's status as a corporate partner, there are no relevant nodes to rank above irrelevant ones, resulting in the lowest possible contextual precision score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_070",
+      "question": "H-11 electrical engineering merit list, interview date",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 18609,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output, stating the date (6 August 2026) and program (BEE), is fully supported by multiple nodes in retrieval context (nodes 1 through 6), each explicitly containing 'DATE : 6th August 2026' and 'PROGRAM : BEE'. With no unsupportive reasons identified, every part of the expected output is clearly grounded in the retrieval context, making this a well-supported response.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because all six relevant nodes confirming 'Islamabad H-11 Campus', 'PROGRAM : BEE', and 'DATE : 6th August 2026' are ranked at the top (first through sixth nodes in retrieval contexts), while the two irrelevant nodes are correctly ranked lowest. The seventh node is a general congratulatory post noted as containing 'no mention of the merit list, interview date, or Fall 2026 BEE program specifics,' and the eighth node is a broad admissions advertisement that 'does not provide the specific merit list interview date of 6th August 2026.' Since both irrelevant nodes appear only after all relevant ones, the ranking is perfect.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_071",
+      "question": "where is the BS software engineering interview at H-11",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 19215,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by the retrieval context, with node 1 explicitly stating the matching venue 'H-11/4. Level 4. HOD SE Office' and date 'Thursday August 06, 2026', with no unsupported content remaining.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because all 8 nodes in the retrieval contexts are relevant and correctly ranked, each stating 'DATE : Thursday August 06, 2026 Venue: H-11/4. Level 4. HOD SE Office' which directly matches and supports the expected location for the BS software engineering interview at H-11. Since there are no irrelevant nodes present, there is nothing dragging down the ranking order. Great job, this is a perfect result!",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_072",
+      "question": "when did the self review team visit karachi campus for MS and PhD programs",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 21536,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by the retrieval context. Node 3 confirms the Self-Review Team visited BUKC on 3 November 2025 and conducted the Exit Meeting with the DG BUKC on 6 November 2025, directly matching both the overall date and the specific exit meeting date. Node 1 further corroborates this by stating the Self-Review was conducted from 3 to 6 November 2025 for BUKC/IPP. With no unsupportive reasons present, the expected output is entirely attributable to the retrieval context. Great job — this is a clean, fully grounded result!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.3333,
+        "reason": "The score is 0.33 because the single relevant node, which states 'The Self-Review Team visited BUKC on 3 November 2025' and 'On 6 November 2025, the Self-Review Team conducted an Exit Meeting with the DG BUKC,' is ranked only third, behind two irrelevant nodes. The first node in retrieval contexts covers a different self-review (BU Health Sciences, Karachi dated 09 January 2026) and only partially overlaps the 3-6 November 2025 range without explicitly confirming the visit date, while the second node discusses unrelated HEC Postgraduate Program Reviews and Lahore/BU Health Sciences self-reviews with mismatched dates. Because these two irrelevant nodes precede the correctly matching third node, and the remaining nodes (a 2026 undergraduate self-assessment, a 2021 academic audit visit, a 2025 BS MLT self-assessment, a faculty profile with no visit dates, and an unrelated Islamabad E-8 campus assessment) are all correctly ranked below it as irrelevant, the ordering fails to place the most relevant information at the top, resulting in the low precision score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_073",
+      "question": "can i get into masters in government and public policy with a 2.0 cgpa?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 15765,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported: node 1 in the retrieval context directly matches the 16 years education and CGPA 2.0/4.0 or 50% in annual system criteria, with node 2 reinforcing the minimum CGPA requirement. Great job, the retrieval context fully backs up the expected answer!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because all irrelevant nodes are ranked below the relevant ones. The first three nodes in retrieval contexts correctly report the CGPA 2.0 eligibility criteria for the Masters in Government and Public Policy program, matching the input directly. The remaining nodes, ranked fourth through eighth, are irrelevant: the fourth node discusses the \"Masters of Science in Environmental Policy and Management (EPM)\" program rather than Government and Public Policy, the fifth node covers \"MS (HRM and Organizational Psychology)\" eligibility which is unrelated, the sixth node concerns \"Bahria University College of Physical Therapy\" undergraduate CGPA requirements with no relevance, and the seventh and eighth nodes both relate to \"PhD Computer Engineering\" eligibility requiring a different CGPA and degree level, making them irrelevant duplicates. Since all relevant nodes appear before any irrelevant ones, the ranking is optimal.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_074",
+      "question": "mphil pharmacology which electives can i choose",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 13960,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence listing all ten elective courses is fully attributable to node 2 in the retrieval context, which lists the identical ten course titles verbatim, and this is further corroborated by node 9's elective list containing the same ten course titles. Great job retrieving complete and accurate context!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.375,
+        "reason": "The score is 0.38 because the relevant nodes are outranked by irrelevant ones. The first node in retrieval contexts is irrelevant, describing the program's \"vision, mission, objectives, and outcomes\" with no elective information. The second node is relevant, directly listing all ten elective courses. However, this is followed by four consecutive irrelevant nodes: the third node only covers \"eligibility requirements for admission\", the fourth and fifth nodes merely mention \"placeholders\" like 'Elective –I', 'Elective-II', 'Elective-III' without naming actual courses, and the sixth node is a \"general overview of the Pharmacology department\" with no elective list. The seventh node is also irrelevant since it lists electives for \"a different program, 'MS-Medical Lab Sciences'\". Only the eighth node, at the very bottom of the ranking, is relevant, explicitly listing the same elective courses under the 'ELECTIVE LIST' for MPhil Pharmacology. Since relevant nodes (ranked second and eighth) are interspersed with and outnumbered by irrelevant nodes positioned both above and between them, the relevant content is not consistently ranked higher, resulting in a low contextual precision score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_075",
+      "question": "phd geology first semester courses",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 11392,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because every component of the expected output is fully attributable to the retrieval context. Sentence 1 lists GEO 801 Tectonic Evolution of Pakistan, GEO 802 Geosciences Seminar, and an elective course, all of which are directly found in the 1st node under Semester 1, and this same information is corroborated across the 2nd, 3rd, 4th, and 6th nodes. With no unsupportive reasons identified, the expected output is entirely grounded in the retrieval context.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.9267,
+        "reason": "The score is 0.93 because the relevant nodes are mostly ranked ahead of the irrelevant ones, but not perfectly. The first three nodes, fifth node, and sixth node in the retrieval contexts all directly list the first semester courses, such as 'Course Code: GEO 801; Course Title: Tectonic Evolution of Pakistan; Credit Hours: 3' and 'Course Code: GEO 802; Course Title: Geosciences Seminar; Credit Hours: 3', correctly matching the expected output. However, the fourth node in the retrieval contexts is irrelevant, only mentioning general program details like 'All courses at PhD level must be 800 level' without naming actual first semester courses, and it is interspersed among the relevant nodes rather than being ranked lower. Similarly, the seventh and eighth nodes in the retrieval contexts are irrelevant, discussing admission eligibility criteria and common elective courses without identifying first semester-specific courses, though these are at least positioned near the end. This placement of the fourth irrelevant node before later relevant nodes slightly lowers the precision from a perfect score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_076",
+      "question": "is bahria's phd in law focused on commercial law?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 11467,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because the single sentence in the expected output cannot be attributed to any node in the retrieval context. The claim that the university 'studies law in the commercial world with specialist commercial and industrial topics' is not supported: the 4th node merely lists 'Law' among many other disciplines offered, with no mention of commercial or industrial specialization, and the 2nd node discusses commercialization of engineering products and services rather than law studies. Since no node in the retrieval context contains information backing this specific claim, there are no supportive reasons, resulting in a recall score of 0.00.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because none of the retrieved nodes directly address whether Bahria's PhD in Law is focused on commercial law, yet several irrelevant nodes are ranked above or alongside equally irrelevant ones with no relevant node present to rank correctly. The first node only covers the Pro-Rector's general vision and offices, noting it 'says nothing about a PhD in Law or commercial law specifically.' The second node describes BIST's commercialization and AI/cyber security work, which 'does not mention a PhD in Law or commercial law.' The third node is the closest match, mentioning 'Law' as a discipline and a 'Spectrum of Degrees from BS to PhD,' but still 'does not specify that the PhD in Law is focused on commercial law.' The fourth and fifth nodes merely list Law among university programs or disciplines without detailing the PhD's focus. The sixth node covers general prospectus information about campuses with 'no mention of a PhD in Law or commercial law focus,' while the seventh and eighth nodes are an organogram/about section (and its duplicate) describing administrative structure, which likewise contain no relevant information. Since every node in the retrieval contexts is irrelevant to the specific question about commercial law focus, there are no relevant nodes to prioritize, resulting in the lowest possible score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_077",
+      "question": "if i do the ADP in business can i later move to a full BBA",
+      "question_type": "reasoning",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 17237,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because sentence 1 ('ADP students can be admitted to BBA 5th semester under the university's transfer of credit rules') is fully attributable to node 2 in the retrieval context, which explicitly states that ADP students will be allowed admission into BBA 5th semester based on the university's TOC rules. Since every claim in the expected output is supported and there are no unsupportive reasons, the recall is perfect.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.5,
+        "reason": "The score is 0.50 because although the single relevant node (ranked second) explicitly states that 'ADP students will be allowed to be admitted in BBA 5th semester based on the university TOC rules,' directly supporting the input about moving from ADP to a full BBA, it is not ranked first. Instead, the first node in retrieval contexts is irrelevant, describing 'the BBA (2 Years) eligibility and roadmap for candidates with a prior two-year bachelor's degree' without addressing ADP-to-BBA transfer. The remaining nodes (third through eighth) are also irrelevant, covering duplicate BBA eligibility criteria, BBA (4 Years) requirements, a program name list, and a BBA roadmap, none of which mention ADP students or TOC transfer rules. Since the one relevant node is sandwiched among several irrelevant ones rather than appearing at the top, the ranking only partially reflects relevance, resulting in the moderate 0.50 score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_078",
+      "question": "core courses for MS cyber security",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 20805,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by the retrieval context. Node 1 lists all three courses (CYC 701 Data and Software Security, EET 702 Advanced Networks Security, ESC 701 Research Methodology) under Semester 1, each with 3 credit hours, plus a stated total of 9 credit hours, matching the sentence exactly. This information is also corroborated in node 2 under 'Core Courses,' reinforcing the match. With no unsupportive reasons identified, every claim in the expected output is traceable to the retrieval context, justifying the perfect recall score.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because all relevant nodes are ranked above the irrelevant ones. The first node in retrieval contexts directly lists the core courses 'CYC 701; Course Title: Data and Software Security', 'EET 702; Course Title: Advanced Networks Security', and 'ESC 701; Course Title: Research Methodology' with 'Total Credit Hours; Credit Hours: 9', matching the expected output exactly, and the second node repeats this same confirmation under the 'Core Courses' heading. These two relevant nodes are correctly placed at the top, before the remaining irrelevant nodes, which cover unrelated topics such as MS Information Security electives (third, fourth, and sixth nodes), MS-EM core courses like 'EMG 500; Course Title: Principles of Engineering Management' (fifth node), MS Computer Science eligibility and deficiency courses (seventh node), and MS Computer Science's roadmap listing different core courses like CSC 703 and CSC 721 despite mentioning ESC 701 (eighth node). Great job on this retrieval ranking!",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_079",
+      "question": "does the BBA have an elective on tech entrepreneurship?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 16924,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the sole sentence in the expected output, confirming ENT 619 Technology Entrepreneurship, is fully attributed to the 6th and 7th nodes in the retrieval context, both of which explicitly list 'Course Code: ENT 619; Subject: Technology Entrepreneurship.' With no unsupportive reasons present, every claim is well-grounded in the retrieval context.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.2262,
+        "reason": "The score is 0.23 because the two relevant nodes, which explicitly list 'Course Code: ENT 619; Subject: Technology Entrepreneurship' as supporting the expected output, are ranked sixth and seventh, behind five irrelevant nodes. The first five nodes in retrieval contexts cover general BBA elective regulations (clauses 1.20.5–1.20.12 and 1.20.8–1.20.14) but, as noted, do not mention ENT 619 or 'Technology Entrepreneurship' specifically. Additionally, the eighth node, describing the 'Bachelor in Business Administration > Electives' marketing list, is directly relevant to the BBA program itself but still fails to include ENT 619 or 'Technology Entrepreneurship', listing only MKT-coded courses instead. This placement of the two relevant nodes well below several irrelevant ones results in a low contextual precision score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_080",
+      "question": "what do we study in 3rd semester of BS robotics",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 16418,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output listing the 17 credit hours and the six courses (Linear Algebra and Differential Equations, OOP + lab, Embedded Systems Design + lab, Probability and Statistics, Engineering Workshop, and a humanities elective) is fully attributable to the 1st node in the retrieval context, which is the Semester 3 table containing exactly these same courses and the matching 'Total Credit Hours: 17' figure. With no unsupportive reasons identified, every part of the expected output is grounded in the retrieval context, so great job achieving a perfect recall score!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.625,
+        "reason": "The score is 0.62 because the top-ranked node in retrieval contexts is relevant, directly listing the Semester 3 courses and credit hours almost verbatim as described in the first node's reason. However, this is followed by five consecutive irrelevant nodes (ranked second through sixth) covering unrelated content such as general program eligibility and PEOs/PLOs, elective course lists, and even Semester 4 or BS Mathematics curricula, none of which pertain to BS Robotics Semester 3 as noted in their respective reasons. Only at the seventh position does another relevant node appear, which confirms overlapping Semester 3 courses like 'Probability and Statistics' and 'Engineering Workshop' despite some differences in credit hours and composition. Because the two relevant nodes are separated by a long stretch of irrelevant ones rather than being ranked consecutively at the top, the precision score is pulled down from a perfect 1.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_081",
+      "question": "software engineering last semester, how many credits are left",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 15672,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because the single sentence in the expected output, stating that '14 credit hours' comprise 'Final Year Project II, Engineering Electives IV and V, MDEE-II', finds no support in any of the retrieval context nodes. None of the nodes (covering PhD Software Engineering structure in the 1st, 2nd, 4th, and 6th nodes, BSE/Department of Software Engineering core courses in the 3rd and 5th nodes, and MS Software Engineering course listings in the 7th node) mention this credit hour total or these specific course names, so there is no attributable basis for the claim.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because none of the retrieved nodes support the expected answer about undergraduate last semester courses (Final Year Project II, Engineering Electives IV/V, MDEE-II) totaling 14 credit hours. The first node in retrieval contexts describes \"the PhD Software Engineering program structure with research-phase credit hours (THS 900 thesis, electives), which is entirely unrelated\" to the needed undergraduate content, and the second node is \"a duplicate of the PhD Software Engineering Fellowship program structure\" that similarly has no connection. The third node covers an MS program's semester breakdown with courses like 'Advanced Requirement Engineering' that \"none of which match the expected output's last semester courses,\" while the fourth node only gives program introduction and objectives with no mention of the required courses or credit totals. The fifth node, despite describing the Bachelor of Software Engineering program, still \"does not list any semester-wise course breakdown\" needed to support the answer. The remaining nodes (sixth, seventh, and eighth) continue this pattern, covering PhD admission criteria, MS program credit totals, and duplicated PhD admission requirements, none of which reference the specific courses or credit hours in question. Since every node in the retrieval contexts was ranked 'no' with no relevant nodes appearing at any position, the precision score is at its lowest possible value.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_082",
+      "question": "which masters at h-11 has the most credit hours",
+      "question_type": "reasoning",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 14929,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the expected output statement about MS (Clinical Psychology) with 39 credit hours is fully supported by nodes 1 and 2 in the retrieval context, which both explicitly list the program title and matching credit hours under Psychology. Great job retrieving the relevant information!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the two relevant nodes are ranked at the top, with the first node confirming it 'directly lists all masters programs at H-11 Campus with their credit hours, including 'MS (Clinical Psychology); Duration: 2 Years; Credit Hours: 39', which has the highest credit hours and matches the expected output exactly', and the second node being an 'identical duplicate' that also supports this answer. All the irrelevant nodes are correctly ranked lower, including the third node covering 'MS Software Engineering's semester-wise road map' with no mention of Clinical Psychology, the fourth node on 'MS Electrical Engineering's mission, objectives, and specializations' mentioning only a '30 credit hour MSEE program', the fifth node about 'BS Computer Science course credit hours (not masters programs)', the sixth node on a 'Software Engineering academic council decision' with 'Total Program Credit Hours; 30', the seventh node summarizing 'MS Computer Engineering (totaling 30)', and the eighth node describing the 'PhD Software Engineering program structure with 54 total credits', which is explicitly 'a doctoral program, not a masters program'. Great job, this is a perfect ranking!",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_083",
+      "question": "how many credit hours is BS CS at E-8",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 14073,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because the single sentence in the expected output, stating a total of 132 credit hours over 4 years, is not attributed to any node in the retrieval context. The nodes only provide separate sub-category totals (e.g. General Education 30, Computing Core 49, Computer Science Core 18, Elective Courses 21 credit hours), which sum to 118, not 132, and none of the nodes mention a 4-year program duration or state a combined 132 credit hour figure.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.9429,
+        "reason": "The score is 0.94 because most relevant nodes are ranked ahead of the irrelevant ones, but two 'no' nodes still appear before some 'yes' content. The first, third, fourth, and seventh nodes in retrieval contexts correctly surface BS CS credit components, such as the 'General Education Courses (30 credit hours)', 'Computing Core Courses (49 credit hours)' and 'Computer Science Core Courses (18 credit hours)', and the 'List of Computer Science Elective Courses (21 credit hours)', all directly needed to compute the 132-hour total. However, the fifth and sixth nodes are ranked higher than they should be, since they concern the Bachelor of Information Technology rather than BS CS, with the fifth node noting its 'Computing Core Courses (48 credit hours)' figure is 'irrelevant/misleading for the BS CS total' and the sixth node covering IT's general education courses which 'does not contribute to the BS CS credit hour total.' The eighth node is also irrelevant, as it merely continues elective course listings 'without summary totals relevant to computing the 132 figure.' These three misplaced nodes keep the score just below perfect.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_084",
+      "question": "does the MBA marketing track have a digital marketing course?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 22650,
+      "contextual_recall": {
+        "score": 0.5,
+        "reason": "The score is 0.50 because sentence 1 ('Yes.') is fully supported by the 5th node in retrieval context, which confirms MKT 689 is offered as 'Digital Marketing' course. However, sentence 2's parenthetical attribution is only partially supported: while the 5th node verifies 'MKT 689' as 'Digital Marketing,' it never mentions 'Social Media Marketing' anywhere in the context, and although 'Digital Analytics' does appear in the 5th node, it is linked there to a different course code (MKT 605/MIS 608) rather than MKT 689, so that part of the claim cannot be attributed to the retrieval context.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.7,
+        "reason": "The score is 0.70 because the two relevant nodes confirming MKT 724 as the MBA Digital Marketing course appear at ranks 1 and 5, separated by irrelevant nodes. The second retrieval context node is irrelevant since it covers the BS Visual Communications 'Marketing and outreach course' rather than the MBA track. The third node discusses general courses without mentioning MKT 689 or any MBA digital marketing course. The fourth node describes an unrelated training session at a Business Incubation Center rather than curriculum content. The sixth node again references the visual communication 'Marketing Strategy and Outreach course,' not the MBA track. The seventh node references MKT 689 but labels it 'Marketing Research' for BBA rather than Digital Marketing for MBA, making it only tangentially related. The eighth node is an alumna success story unrelated to the curriculum. Because several irrelevant nodes are interspersed among and before the relevant ones (ranks 2, 3, 4, and 6 appear before or between the yes-verdict nodes at ranks 1 and 5, with more irrelevant nodes following), the ranking is not perfectly ordered, preventing a score of 1.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_085",
+      "question": "has dr khalil ullah mohammad published anything on covid and banks?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 22426,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only sentence in the expected output, the example publication title 'Bank Capital Structure Dynamics and Covid-19: Evidence from South Asia', is directly supported by the 5th node in retrieval context, which explicitly lists this exact title under DR. KHALIL ULLAH MOHAMMAD's Publications > Journals section. Since there are no unsupportive reasons, every part of the expected output is fully attributable to the retrieval context. Great job retrieving the exact match needed!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.25,
+        "reason": "The score is 0.25 because the single relevant node, which explicitly lists \"Bank Capital Structure Dynamics and Covid-19: Evidence from South Asia\" and other Covid/bank-related publications by Dr. Khalil Ullah Mohammad, is ranked fourth, behind three irrelevant nodes. The first and third nodes are described as unrelated BDS merit list admission entries with no connection to the question, and the second node only provides profile information confirming his research areas without listing any actual publication. Since irrelevant nodes occupy the top three positions ahead of the one directly matching node, the ranking poorly prioritizes relevant information, resulting in the low score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_086",
+      "question": "dr huma rao's email and what she researches",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 22520,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because every element of the expected output is fully supported. The email 'humarao.buhsck@bahria.edu.pk' and the full list of expertise areas (biotechnology, molecular biology, genetic diversity analysis, molecular diagnostics, plant tissue culture, mushroom cultivation) are directly attributable to node 1 in the retrieval context, and this is further corroborated by matching information in node 5. Great job, this is a complete and well-supported match!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.7,
+        "reason": "The score is 0.70 because the two relevant nodes (ranked first and fifth in retrieval contexts) correctly surface Dr. Huma Rao's email and research areas, with the reasons noting the first node 'directly provides the answer, stating \"Email; humarao.buhsck@bahria.edu.pk\"' and the fifth node 'confirms Dr. Huma Rao's research areas, stating \"Name: Dr. Huma Rao; Designation: Assistant Professor; Research Areas/Areas of expertise: Biotechnology; Molecular Biology...\"'. However, these are interspersed with several irrelevant nodes ranked above and between them, including the second node described as 'a course scheduling list for various academic programs...and contains no mention of Dr. Huma Rao', the third node about unrelated candidates who 'only coincidentally share name fragments with \"Huma Rao\" but are unrelated individuals', and the fourth node, 'another course scheduling list...with no reference to Dr. Huma Rao'. This interleaving of irrelevant nodes, especially the second node appearing before the first relevant node's full value is established and more irrelevant nodes between the two relevant ones, lowers the ranking quality and keeps the score below 1.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_087",
+      "question": "which faculty member studied depression in new mothers in pakistan",
+      "question_type": "reasoning",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 20918,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output, attributing the publication to Dr. Urooj Sadiq and citing the title 'Perceived lack of social support and depression among postnatal women in Pakistan', is fully supported by node 2 in the retrieval context, which is headed 'DR. UROOJ SADIQ > Publications > Journals (part 1 of 2)' and lists this exact publication title. Since every claim is backed by the retrieval context, there are no unsupportive reasons. Great job matching the expected output precisely to the source material!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.5,
+        "reason": "The score is 0.50 because although the correct node appears early, it is not ranked first. The second node in retrieval contexts is correctly ranked and relevant, directly supporting the expected output by listing Dr. Urooj Sadiq's publications on postnatal depression in Pakistan, matching the expected answer exactly. However, the first node in retrieval contexts is irrelevant, as its reason states it covers Dr. Zainab Hussain Bhutto's work on 'child marriage, parenting styles, and cardiac depression' with no mention of postnatal depression or Pakistan-specific maternal studies, meaning an irrelevant node is ranked above the relevant one. The remaining nodes (third through eighth) are also irrelevant and correctly ranked lower, covering unrelated topics such as 'distress tolerance, cyberbullying, and nightmare distress', antenatal (not postnatal) depression in pregnant women, depression in nurses and malnutrition in children, academic stress and trauma-focused therapy, and other topics like 'sexual response, gratitude, bullying coping' and 'prisoner coping strategies'. Because the single relevant node is preceded by one irrelevant node rather than appearing first, the ranking is not optimal, resulting in the moderate score of 0.50.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_088",
+      "question": "when did dr afsheen nazar become assistant professor",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 13516,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by node 1 in the retrieval context, which shows the career progression from Senior Lecturer to Assistant Professor at BUHSCK with the exact transition date of 26-Aug-2025, directly matching the claim that she has been at BUHSCK since 26 August 2025 and was a Senior Lecturer before that. Great alignment between the expected output and the retrieved node!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single relevant node, which states 'Degree: Assistant Professor; Passing Year: 26-Aug-2025...matching the expected output exactly', is ranked first in the retrieval contexts, ahead of all irrelevant nodes. The remaining nodes (ranked second through eighth) are correctly placed lower, as they concern unrelated individuals or topics, such as the second node discussing 'Dr. Afsheen Maqsood, a different person, with no mention of Dr. Syeda Hafiza Afsheen Nazar', the third and fourth nodes listing unrelated Anatomy and Computer Science faculty, the fifth node about 'Dr. Farheen Anwar, an unrelated individual', the sixth node listing Nursing faculty, the seventh node describing 'a Stripe and Lamp Lighting Ceremony and guest lectures', and the eighth node again referencing a different 'Dr. Afsheen Maqsood' rather than the person in question. Since the only relevant node appears at the top with no irrelevant nodes ranked above it, the ranking is perfect.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_089",
+      "question": "who wrote about fluoride being harmful in the bahria medical journal",
+      "question_type": "reasoning",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 18856,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because the single sentence in the expected output attributing 'Keep Away from Fluoride: A Toxin for Human Health' to Dr. Inayat Hussain Thaver cannot be matched to any node in the retrieval context. The context contains publication lists for other faculty members and fluoride-related content in the 1st and 5th nodes, but none of these nodes mention Dr. Inayat Hussain Thaver or this specific publication title, leaving the sentence entirely unsupported.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because none of the retrieval contexts are relevant, so no 'yes' nodes exist to be ranked above the 'no' nodes. The first node lists Dr. Saman Hakeem's publications on dental topics but, per its reason, 'does not mention fluoride being harmful or the Bahria Medical Journal article in question.' The second node covers Prof. Dr. Farzeen Tanwir's unrelated work with 'no mention of fluoride toxicity or the expected author Dr. Inayat Hussain Thaver.' The third node on Dr. Saifullah Shaikh is irrelevant since it has 'no relevance to fluoride toxicity or the Bahria Medical Journal article mentioned.' The fourth node on Dr. Fareeha Shahid similarly has 'no mention of fluoride or the specific article.' The fifth node, despite mentioning 'fluoride overdosage/toxicity' as a curriculum objective, 'does not identify who wrote about fluoride being harmful in the Bahria Medical Journal.' The sixth node discusses fluoride in fish biology, which 'is not published in the Bahria Medical Journal, nor is it authored by Dr. Inayat Hussain Thaver.' The seventh and eighth nodes, on Dr. Noreen Farid and Dr. Saeed Zaman respectively, also have no connection to the queried article or author. Since every node in the retrieval contexts is marked irrelevant, there is no correct ranking to achieve, resulting in the lowest possible score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_090",
+      "question": "which islamabad teacher presented on spotting plant diseases with deep learning",
+      "question_type": "reasoning",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 22829,
+      "contextual_recall": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because sentence 1, which attributes a specific publication ('Image Based Plant Disease Detection - A deep Learning Approach' by Dr. Muhammad Asfand-e-Yar at Intellisys, Amsterdam) to the author, finds no matching node in the retrieval context. The nodes instead cover unrelated topics such as LPDC training sessions, faculty lists, environment/health policy clauses, and journal publications by a different author, Dr. Syed Muhammad Usman, so none of them support this specific person or conference paper.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.0,
+        "reason": "The score is 0.00 because none of the retrieved nodes are relevant, so no 'yes' verdicts exist to be ranked above the 'no' ones. The first node covers AI's negative influence and horticulture therapy training with no mention of deep learning plant disease detection. The second node is noted as 'a duplicate of similar training session content about AI influence and sustainability' with no relevant presenter. The third node lists Computer Science faculty at the Islamabad H-11 Campus with Deep Learning research areas but 'does not mention Dr. Muhammad Asfand-e-Yar or any presentation on plant disease detection.' The fourth node concerns Environment Health and Safety Policy on foodborne diseases, unrelated to the topic. The fifth node is closest in subject, citing a cotton disease detection deep learning publication, but it is 'attributed to Engr. Dr. Syed Muhammad Usman, not Dr. Muhammad Asfand-e-Yar, and doesn't match the expected' paper. The sixth node covers communicable disease prevention (COVID-19, dengue, malaria) with no connection to the query. The seventh node lists unrelated faculty training sessions like CV writing and drug prevention. The eighth node lists Islamabad E-8 Campus faculty with agriculture-related AI research but 'does not mention Dr. Muhammad Asfand-e-Yar or the specific paper on plant disease detection.' Since every node in the retrieval contexts is irrelevant regardless of rank, the contextual precision score is at its lowest possible value.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_091",
+      "question": "has dr ghazala jawwad done covid research?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 18950,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because sentence 1 (examples on obesity/COVID-19 and Omicron outcomes) is fully attributable to node 7 in retrieval context, which lists both the obesity/COVID-19 outcomes publication and the Omicron outcome prediction publication, matching exactly.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.625,
+        "reason": "The score is 0.62 because the single most relevant node, which lists Dr. Ghazala Jawwad's actual COVID-19 publications confirming she has done COVID research, is ranked last (8th) instead of near the top. The first node is relevant since it 'identifies Dr. Ghazala Jawwad's general research areas... confirming her identity as a faculty member, though it does not mention COVID specifically,' but it is followed by six irrelevant nodes discussing other faculty members' COVID research (Dr. Shazia Fakhir Musharraf, Dr. Noshi Iram Zaman, Dr. Salman Hameed, Dr. Munaza Bibi, and Dr. Khalid Aziz) or Dr. Jawwad's unrelated personal and teaching background, all of which are 'unrelated to Dr. Ghazala Jawwad''s COVID research. This heavy cluster of irrelevant nodes between the two relevant ones significantly lowers the score, since ideal ranking would place both relevant nodes, especially the direct publication evidence in the last node, ahead of the unrelated content.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_092",
+      "question": "did engineer muhammad saim publish work on detecting eye disease?",
+      "question_type": "yes/no",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 25624,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output, confirming the publication 'Fundus Image-Based Detection and Grading of Macular Edema Using Robust Macula Localization' in IEEE Access, is fully supported by the retrieval context. The 1st node attributes this title to Engineer Muhammad Saim's journal publications, and the 5th node independently confirms the same title and journal under Engr. Dr. Adeel M Syed's publications. With both nodes aligning on the title and journal, every part of the expected output is well attributed, so great job!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only relevant node, ranked first, directly confirms Engineer Muhammad Saim's IEEE Access publication on 'Fundus Image-Based Detection and Grading of Macular Edema Using Robust Macula Localization.' All irrelevant nodes are correctly ranked below it: the second node is a laptop merit list mentioning an unrelated 'Saim Chishti,' the third lists his conference papers which 'none of the listed conference papers relate to eye disease detection,' the fourth involves a different person 'Muhammad Saim Azhar,' the fifth attributes a similarly titled paper to a different author 'ENGR. DR. ADEEL M SYED,' and the sixth, seventh, and eighth are unrelated merit lists or faculty paper listings with no mention of Engineer Muhammad Saim or eye disease. Great job!",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_093",
+      "question": "how can i contact dr adil ali raja",
+      "question_type": "how-to",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 15679,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by node 1 in the retrieval context, which provides the matching email, phone extension, and job title for Dr. Adil Ali Raja.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.625,
+        "reason": "The score is 0.62 because although two relevant nodes appear in the retrieval contexts, they are not ranked at the very top, with several irrelevant nodes interspersed between and around them. The first node correctly provides Dr. Adil Ali Raja's actual contact details, matching 'Email; adilali.buic@bahria.edu.pk' and 'Phone Ext.; 9259500 Ext3215', so it is ranked appropriately high. However, the second node is irrelevant since it concerns 'ALI RAZA' from a different campus with a different email and department. The third node is also irrelevant, being a generic admissions 'Quick Contact' list unrelated to Dr. Adil Ali Raja specifically. The fourth node irrelevantly discusses 'DR. ADIL KHAN', a different individual with expertise in AI. The fifth node is irrelevant, covering 'DR RIDA ALI', a pediatrician unrelated to Dr. Adil Ali Raja. The sixth node is also irrelevant, discussing 'DR. MUHAMMAD ALI RAZA', a different faculty member specializing in English Language Teaching. The seventh node is irrelevant as it discusses Community Service Program requirements and the Alumni Association, entirely unrelated to Dr. Adil Ali Raja's contact information. The eighth and final node is relevant, confirming his designation as 'Sr. Assistant Professor' with research areas in 'Telecommunicaiton', corroborating the expected output, but its placement at the very end after five irrelevant nodes further lowers the precision score.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_094",
+      "question": "what has dr bakhtiar ali presented on innovation",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 14556,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output, listing both the 'Impacts of Innovation on organizational resilience and economic growth' conference entry and the 'Innovation through Knowledge Sharing Process' hosiery entry, is fully attributable to the 6th node in retrieval context, which contains both items verbatim under DR. BAKHTIAR ALI's Publications/Conferences list. Great job, the retrieval context fully supports the expected output!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 0.1667,
+        "reason": "The score is 0.17 because only one of the eight retrieval context nodes is relevant, and it is ranked near the bottom (sixth), well below several irrelevant nodes. The sixth node correctly identifies Dr. Bakhtiar Ali's innovation-related conference presentations, stating it \"directly lists Dr. Bakhtiar Ali's conference publications, including 'Impacts of Innovation on organizational resilience and economic growth...' and 'Innovation through Knowledge Sharing Process...'\". However, this node is preceded by five irrelevant nodes: the first node discusses \"a speaker session with Mr. Zia Husnain about his career and NVIDIA innovation\" with no mention of Dr. Bakhtiar Ali, the second covers an Iqbal conference and digital literacy webinar unrelated to him, the third and fourth are generic messages from a Pro-Rector and director about research culture with \"no mention of Dr. Bakhtiar Ali or his specific presentations on innovation,\" and the fifth describes a general research framework also lacking any reference to him. Additionally, the two nodes ranked after the relevant one are also irrelevant, with one referring to \"a different person named 'Bakhtiar Ali'\" unrelated to the professor, and the other only noting his role and research areas without mentioning innovation presentations. Because the single relevant node is ranked well below multiple irrelevant ones, the contextual precision score remains low.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_095",
+      "question": "where did dr noshi iram zaman do her phd and in what",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 17685,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by node 1 in the retrieval context, which states Dr. Noshi Iram Zaman's degree details as Clinical Psychology, 2015, Institute of Clinical Psychology, University of Karachi, directly matching the claim. Great job, this is a perfect match!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only relevant node is ranked first, retrieving a document that directly states 'Degree: P.hD; Passing Year: 2015; Majors: Clinical Psychology; University: Institute of Clinical Psychology(ICP), University of Karachi', matching the expected answer exactly. All irrelevant nodes are correctly ranked below it: the second node concerns 'DR. IRAM NOREEN', a different person with a PhD in Computer Science; the third node mentions Dr. Noshi Iram Zaman's PhD but states the field as 'Professional Psychology' without corroborating the university or year; the fourth node is about Dr. Nida Aman's PhD in Finance; the fifth and seventh nodes are laptop scheme merit lists unrelated to her PhD; the sixth node is about Dr. Sadia Nazim's PhD in Computer Science; and the eighth node is a faculty list with only her name and designation, lacking PhD details. Since the single relevant node is perfectly positioned ahead of all irrelevant ones, this is a great result!",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_096",
+      "question": "what does bibi amna research",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 18850,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the single sentence in the expected output is fully supported by nodes in the retrieval context: node 1 confirms the AI and deep learning expertise for bioinformatics, agriculture, and healthcare along with the Lecturer designation and 15-Jan-2025 passing year at E-8 Islamabad, and node 2 independently corroborates the same expertise and Lecturer role at the E-8 Islamabad campus.",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the two relevant nodes are ranked at the top: the first node directly states Bibi Amna's 'Research Areas / Expertise; Artificial Intelligence and Deep Learning for Bioinformatics, Agriculture, and Healthcare Applications' matching the expected output, and the second node corroborates this via the faculty list entry confirming her role and research focus. All the irrelevant nodes are correctly ranked below these, including the third node about a PhD CS merit list candidate with no research details, the fourth and sixth nodes about an unrelated 'Amna Waris' in BDS and MBBS merit lists, the fifth node about a different person 'ENGR. DR AMNA WAHEED', the seventh node about 'AMNA IFTIKHAR' with a different research area, and the eighth node mentioning only a generic 'Amna' candidate with no connection to Bibi Amna. Since all relevant nodes appear before all irrelevant ones, the ranking is optimal.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    },
+    {
+      "id": "q_097",
+      "question": "where did dr asif qureshi get his phd",
+      "question_type": "factual",
+      "status": "needs_review",
+      "chunks": 8,
+      "context_chars": 11471,
+      "contextual_recall": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because sentence 1, covering 'Universiti Utara Malaysia, 2018 (HRM)', is fully attributed to node 1 in the retrieval context, which lists the matching degree, passing year, major, and university details for Dr. Muhammad Asif Qureshi. There are no unsupportive reasons, so every claim in the expected output is well-grounded in the retrieval context. Great job!",
+        "context_cut_to": null
+      },
+      "contextual_precision": {
+        "score": 1.0,
+        "reason": "The score is 1.00 because the only relevant node is ranked first, where the reason notes the document 'directly states Degree: Ph.D; Passing Year: 2018; Majors: HRM; University: Universiti Utara Malaysia, which matches the expected output exactly' for Dr. Muhammad Asif Qureshi. All subsequent nodes (ranked second through eighth) are correctly placed lower since each pertains to a different person entirely unrelated to the query, such as the second node about 'Dr. Nasurullah Qureshi, a different person,' the third node about 'Dr Junaid Nasir Qureshi, a different person,' and similarly the fourth, fifth, sixth, seventh, and eighth nodes covering Hiba Qureshi, Dr. Ayesha Aleem Qureshi, Dr. Afreen Wajid, a repeated Ayesha Aleem Qureshi entry, and Dr. Zaid Habib Qureshi respectively, none of whom are Dr. Asif Qureshi. This perfect ordering, with the single relevant node appearing before all irrelevant ones, is why the score is at its maximum.",
+        "context_cut_to": null
+      },
+      "judge": "claude:sonnet"
+    }
+  ]
+}

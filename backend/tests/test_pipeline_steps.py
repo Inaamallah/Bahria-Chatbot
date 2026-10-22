@@ -9,15 +9,15 @@ from datetime import date
 import pytest
 from bs4 import BeautifulSoup
 
-from data_collection.crawling.page_keys import canonical_key, safe_name
-from data_collection.page_classification.classify_page import classify, term_status
-from data_collection.fact_parsers.bu_date_grammar import parse_bu_date, timing, weekday_check
-from data_collection.extraction import content_hash
-from data_collection.extraction.html_pages import extract_html, strip_private
-from data_collection.extraction.html_tables import table_block
-from data_collection.crawling.polite_fetcher import url_refusal
-from data_collection.fact_parsers import run_parser
-from data_collection.fact_parsers.admission_plan import parse_caption
+from ingestion.crawl.page_keys import canonical_key, safe_name
+from ingestion.classify.classify_page import classify, term_status
+from ingestion.facts.bu_date_grammar import parse_bu_date, timing, weekday_check
+from ingestion.extract import content_hash
+from ingestion.extract.html_pages import extract_html, strip_private
+from ingestion.extract.html_tables import table_block
+from ingestion.crawl.polite_fetcher import url_refusal
+from ingestion.facts import run_parser
+from ingestion.facts.admission_plan import parse_caption
 
 TODAY = date(2026, 9, 28)
 FOOTER = """
@@ -165,13 +165,28 @@ def test_term_status():
     assert term_status("fall", 2025, TODAY) == "archived"
 
 
-def test_merit_list_is_pii_blocked():
+def test_merit_list_is_public_and_kept_unless_blocking_is_switched_on(monkeypatch):
     rows = "".join(f"<tr><td>{i}</td><td>Student {i}</td><td>Father {i}</td><td>{70 + i % 20}</td></tr>" for i in range(30))
     html = page(f"<h1>Merit List BS (CS) Fall 2026</h1><table><tr><th>S.No</th><th>Name</th><th>Father Name</th>"
                 f"<th>Aggregate</th></tr>{rows}</table>")
     res = extract_html(html, "https://www.bahria.edu.pk/x")
     cl = classify(res.title, strip_private(res.blocks), "https://www.bahria.edu.pk/x", TODAY)
-    assert cl.pii_blocked and cl.page_type == "merit_list"
+    # owner's rule: what BU publishes openly is public, so a merit list is kept and chunked
+    assert cl.page_type == "merit_list" and not cl.pii_blocked and cl.pii_reasons
+    monkeypatch.setattr("ingestion.settings.BLOCK_PERSONAL_DATA_PAGES", True)
+    assert classify(res.title, strip_private(res.blocks), "https://www.bahria.edu.pk/x", TODAY).pii_blocked
+
+
+def test_cnic_numbers_are_hidden_but_names_and_marks_stay():
+    from ingestion.extract.text_cleaning import hide_cnic_numbers
+    blocks = [{"id": "b1", "type": "paragraph", "text": "Ali Khan, CNIC 35202-1234567-1, merit 3"},
+              {"id": "b2", "type": "table", "header": ["Name", "CNIC", "Marks"], "caption": None,
+               "rows": [["Sara", "3520212345671", "88"], ["Omar", "42101-7654321-9", "91"]]},
+              {"id": "b3", "type": "table", "header": ["Name", "Phone"], "caption": None, "rows": [["Office", "0519260002123"]]}]
+    assert hide_cnic_numbers(blocks, "[CNIC hidden]") == 3
+    assert blocks[0]["text"] == "Ali Khan, CNIC [CNIC hidden], merit 3"
+    assert blocks[1]["rows"] == [["Sara", "[CNIC hidden]", "88"], ["Omar", "[CNIC hidden]", "91"]]
+    assert blocks[2]["rows"] == [["Office", "0519260002123"]]          # 13 digits outside a CNIC column are left alone
 
 
 # --- A5 parse: fees ----------------------------------------------------------
@@ -281,3 +296,27 @@ def test_nested_junk_tags_do_not_crash():
     html = page("<h1>T</h1><noscript><iframe src='https://x'></iframe><img src='a.png'></noscript><p>" + "text " * 40 + "</p>")
     res = extract_html(html, "https://www.bahria.edu.pk/x")
     assert res.method == "template:bu_standard"
+
+
+def test_a_teachers_own_page_is_a_faculty_profile_not_the_directory():
+    profile = [{"id": "b1", "type": "heading", "level": 1, "text": "SADIA SHERAZI"},
+               {"id": "b2", "type": "table", "header": ["PERSONAL INFORMATION"], "caption": None,
+                "rows": [["sadia@bahria.edu.pk"], ["Phone Ext.", "+92219924002-6"]]},
+               {"id": "b3", "type": "table", "header": ["QUALIFICATION"], "caption": None,
+                "rows": [["Degree", "Passing Year", "Majors", "University"], ["MS", "2022", "Shipping", "Bahria University"]]}]
+    cl = classify("Bahria University", profile, "https://www.bahria.edu.pk/Home/FacultyDetails?facultyId=10", date(2026, 10, 1))
+    assert cl.page_type == "faculty_profile"
+    # a profile the backup reader flattened to plain text is still recognised by its link
+    flat = [{"id": "b1", "type": "paragraph", "text": "PhD 2018 Computer Science"}]
+    assert classify("Bahria University", flat, "https://www.bahria.edu.pk/Home/FacultyDetails?facultyId=956",
+                    date(2026, 10, 1)).page_type == "faculty_profile"
+    result, note = run_parser("faculty_profile", {"blocks": profile}, "url:/home/facultydetails?facultyid=10", [], date(2026, 10, 1))
+    assert result is None and "profile" in note
+
+
+def test_the_faculty_list_is_still_the_directory():
+    listing = [{"id": "b1", "type": "heading", "level": 1, "text": "Faculty Members"},
+               {"id": "b2", "type": "table", "caption": None,
+                "header": ["Name", "Campus", "Department", "Designation", "Research Areas"],
+                "rows": [["Dr. A", "BUKC", "Computer Science", "Professor", "AI"]]}]
+    assert classify("Faculty Members", listing, "https://www.bahria.edu.pk/Home/Faculty", date(2026, 10, 1)).page_type == "faculty_directory"

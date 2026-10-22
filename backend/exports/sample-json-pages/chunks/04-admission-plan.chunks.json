@@ -1,0 +1,49 @@
+[
+  {
+    "chunk_id": "page:5546#c1",
+    "position": 1,
+    "kind": "text",
+    "recipe": "whole_page",
+    "breadcrumb": "ADMISSION PLAN - SPRING 2027",
+    "body_words": 42,
+    "blocks": [
+      "b3"
+    ],
+    "text": "ADMISSION PLAN - SPRING 2027\n\nDoctor of Physical Therapy (DPT) Programme for Spring 2027 semester at BUHS-CK\nEvent: Admissions Open; Date: 15-Sep-2026; Day: Tuesday\nEvent: Admissions Close; Date: 22-Oct-2026; Day: Thursday\nEvent: BUET at BUKC; Date: w.e.f 24-Oct-2026; Day: Saturday\nEvent: BUET Result; Date: 30-Oct-2026; Day: Friday",
+    "meta": {
+      "ocr": false,
+      "url": "https://www.bahria.edu.pk/page/PageTemplate4?pageContentId=5546&WebsiteID=1",
+      "part": 1,
+      "parts": 1,
+      "terms": [
+        {
+          "term": "Spring 2027",
+          "status": "upcoming",
+          "found_in": "title"
+        }
+      ],
+      "title": "ADMISSION PLAN - SPRING 2027",
+      "campus": null,
+      "recipe": "whole_page",
+      "clauses": null,
+      "language": "en",
+      "page_type": "admission_plan",
+      "pdf_pages": null,
+      "department": null,
+      "source_key": "page:5546",
+      "table_rows": {
+        "b3": [
+          [
+            1,
+            4
+          ]
+        ]
+      },
+      "term_status": "upcoming",
+      "content_hash": "sha256:44a691cc3aea3d1d1bbbb0ee61b5a85129bfcaba65ce94f9acb19172fd28b59a",
+      "last_checked": "2026-09-29T07:27:54+00:00",
+      "page_version": 1,
+      "overlap_words": 0
+    }
+  }
+]

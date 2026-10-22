@@ -1,0 +1,90 @@
+{
+  "page_outcome": "PASS WITH FLAG",
+  "page_reasons": [
+    {
+      "check": "Main content from the template rule (not the fallback)",
+      "outcome": "PASS WITH FLAG",
+      "detail": "fallback used — admin should add a template rule"
+    }
+  ],
+  "publish_gate": {
+    "first_version_of_new_critical_page": false,
+    "needs_one_time_human_approval": false
+  },
+  "searchable": true,
+  "checks": [
+    {
+      "check": "Maths adds up (tuition = rate x credit hours; total = tuition + misc)",
+      "ran": false,
+      "outcome": null,
+      "detail": "all fee rows add up"
+    },
+    {
+      "check": "Sensible range (per-credit-hour fee 1,000–50,000)",
+      "ran": false,
+      "outcome": null,
+      "detail": ""
+    },
+    {
+      "check": "Big jump (> 30% since last version)",
+      "ran": false,
+      "outcome": null,
+      "detail": "no previous version to compare"
+    },
+    {
+      "check": "Empty page (0 rows on a watched page)",
+      "ran": false,
+      "outcome": null,
+      "detail": ""
+    },
+    {
+      "check": "Layout changed (expected columns missing / columns differ from last version)",
+      "ran": false,
+      "outcome": null,
+      "detail": ""
+    },
+    {
+      "check": "Duplicate term (two pages claim the same term)",
+      "ran": false,
+      "outcome": null,
+      "detail": ""
+    },
+    {
+      "check": "Personal data scan",
+      "ran": true,
+      "outcome": "PASS",
+      "detail": "no personal-data pattern found"
+    },
+    {
+      "check": "Missing values",
+      "ran": false,
+      "outcome": null,
+      "detail": ""
+    },
+    {
+      "check": "Main content from the template rule (not the fallback)",
+      "ran": true,
+      "outcome": "PASS WITH FLAG",
+      "detail": "fallback used — admin should add a template rule"
+    },
+    {
+      "check": "Page does not need JavaScript",
+      "ran": true,
+      "outcome": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "OCR text: numbers need human approval",
+      "ran": false,
+      "outcome": null,
+      "detail": "text came from OCR"
+    },
+    {
+      "check": "First version of a new critical page",
+      "ran": false,
+      "outcome": null,
+      "detail": "earlier version exists"
+    }
+  ],
+  "rows": []
+}

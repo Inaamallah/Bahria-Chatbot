@@ -1,0 +1,23 @@
+[
+  {
+    "canonical_key": "home:index",
+    "content_hash": "sha256:48f0d3e315698d1343747ced9811fe39a7961e28c72c0482eebf9ecd6a9c40f8",
+    "run_id": "20260928-165215",
+    "page_type": "general",
+    "terms": [],
+    "fetched_at": "2026-09-28T16:52:16+05:00",
+    "raw_location": "local://raw/home-index/e0c7974aa22c83ec.html",
+    "table_headers": {},
+    "fee_index": {},
+    "stability": {
+      "tested": true,
+      "stable": true,
+      "fp1": "sha256:48f0d3e315698d1343747ced9811fe39a7961e28c72c0482eebf9ecd6a9c40f8",
+      "fp2": "sha256:48f0d3e315698d1343747ced9811fe39a7961e28c72c0482eebf9ecd6a9c40f8"
+    },
+    "aliases": [
+      "https://www.bahria.edu.pk/?s=nccpl+uis+login"
+    ],
+    "version": 1
+  }
+]

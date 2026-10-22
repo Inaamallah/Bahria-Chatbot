@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from datetime import date
 
-from data_collection.readable_export import export
+from ingestion.readable_export import export
 
 PAGE = {"key": "page:5546", "website": "www.bahria.edu.pk", "section": "pages", "title_slug": "admission-plan-spring-2027",
         "title": "ADMISSION PLAN - SPRING 2027", "page_type": "admission_plan", "status": "active", "fetch_outcome": "ok",

@@ -7,8 +7,8 @@ import time
 import httpx
 import pytest
 
-from data_collection import settings
-from data_collection.crawling.polite_fetcher import Fetcher, RateLimiter
+from ingestion import settings
+from ingestion.crawl.polite_fetcher import Fetcher, RateLimiter
 
 BASE = "https://www.bahria.edu.pk"
 

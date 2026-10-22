@@ -2,7 +2,7 @@
 
 Runs the production extract -> classify -> parse on every saved fixture that has
 a human-approved `<key>.expected.json` next to it. Candidates written by
-`python -m data_collection test-extract` are `<key>.candidate.json`; rename one to
+`python -m ingestion test-extract` are `<key>.candidate.json`; rename one to
 `.expected.json` only after checking it by hand.
 """
 from __future__ import annotations
@@ -13,7 +13,7 @@ from pathlib import Path
 
 import pytest
 
-from data_collection.page_pipeline import extract_classify_parse
+from ingestion.page_pipeline import extract_classify_parse
 
 FIXTURES = Path(__file__).parent / "fixtures"
 EXPECTED = sorted(FIXTURES.glob("*/*.expected.json"))

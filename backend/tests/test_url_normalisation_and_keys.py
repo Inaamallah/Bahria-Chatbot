@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import pytest
 
-from data_collection.crawling.page_keys import canonical_key, fetchable_url, normalise_url
+from ingestion.crawl.page_keys import canonical_key, fetchable_url, normalise_url
 
 B = "https://www.bahria.edu.pk"
 
