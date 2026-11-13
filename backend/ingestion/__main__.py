@@ -17,7 +17,7 @@ COMMANDS = {
     "crawl-report": ("ingestion.commands.crawl_report", "write the crawl report for a run again"),
     "chunk": ("ingestion.commands.chunk_pages", "cut the stored pages into search chunks (chunk table)"),
     "embed": ("ingestion.commands.embed_chunks", "embed the chunks with bge-m3 (embedding columns of the chunk table)"),
-    "ask": ("ingestion.commands.ask_question", "ask a question and see the chunks retrieval finds (Gemini/Groq key optional)"),
+    "ask": ("ingestion.commands.ask_question", "ask a question and see the chunks retrieval finds, or the answer (--generate)"),
     "reread": ("ingestion.commands.reread_pages", "read stored pages again after an extraction rule changed (no download)"),
     "reclassify": ("ingestion.commands.reclassify_pages", "apply a changed classifier rule to the stored pages"),
     "export": ("ingestion.commands.export", "write the readable export (exports/<date>/)"),

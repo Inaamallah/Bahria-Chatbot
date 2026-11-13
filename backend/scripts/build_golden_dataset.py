@@ -8,8 +8,8 @@ Two steps, run from backend/:
     (write golden_dataset/questions.json: one question per sampled chunk, or a skip reason)
 
     .venv\\Scripts\\python scripts\\build_golden_dataset.py build
-        adds near-duplicate chunk IDs -> golden_dataset/golden_dataset.json
-                                       -> golden_dataset/golden-dataset-review.md
+        adds near-duplicate chunk IDs -> golden_dataset/retrieval-golden-dataset.json
+                                       -> golden_dataset/retrieval-golden-dataset.md
 
 questions.json looks like:
     {"<chunk_id>": {"question": "...", "expected_answer": "...", "question_type": "factual"}}
@@ -53,8 +53,8 @@ QUESTION_TYPES = ("factual", "how-to", "yes/no", "reasoning")
 
 SAMPLED_FILE = OUTPUT_FOLDER / "sampled_chunks.json"
 QUESTIONS_FILE = OUTPUT_FOLDER / "questions.json"
-GOLDEN_FILE = OUTPUT_FOLDER / "golden_dataset.json"
-REVIEW_FILE = OUTPUT_FOLDER / "golden-dataset-review.md"
+GOLDEN_FILE = OUTPUT_FOLDER / "retrieval-golden-dataset.json"
+REVIEW_FILE = OUTPUT_FOLDER / "retrieval-golden-dataset.md"
 PREVIEW_FILE = OUTPUT_FOLDER / "chunks-preview.md"
 
 CHUNK_COLUMNS = ("chunk_id, page_key, page_version, position, kind, recipe, breadcrumb, text, "
@@ -224,7 +224,7 @@ def write_review(chunks, entries, skipped, duplicates) -> None:
     lines = ["# Golden dataset: chunks to review", "",
              f"{len(chunks)} chunks sampled (seed {RANDOM_SEED}), {len(entries)} questions, {len(skipped)} skipped.",
              "", "For each one, check: does the chunk really answer the question, is the expected answer right, "
-             "and would a real student ask it this way? Then set `status` in golden_dataset.json "
+             "and would a real student ask it this way? Then set `status` in retrieval-golden-dataset.json "
              "(for example `approved` or `rejected`).", "", "## Contents", ""]
     for number, chunk in enumerate(chunks, 1):
         entry = by_chunk.get(chunk["chunk_id"])

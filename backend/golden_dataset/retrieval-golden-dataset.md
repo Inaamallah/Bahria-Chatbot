@@ -2,7 +2,7 @@
 
 100 chunks sampled (seed 20261015), 97 questions, 3 skipped.
 
-For each one, check: does the chunk really answer the question, is the expected answer right, and would a real student ask it this way? Then set `status` in golden_dataset.json (for example `approved` or `rejected`).
+For each one, check: does the chunk really answer the question, is the expected answer right, and would a real student ask it this way? Then set `status` in retrieval-golden-dataset.json (for example `approved` or `rejected`).
 
 ## Contents
 

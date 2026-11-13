@@ -170,6 +170,41 @@ RETRIEVE_CAMPUS_BOOST = 1.25         # score x this for a chunk of the asked cam
 RETRIEVE_OTHER_CAMPUS_FACTOR = 0.6   # score x this for a chunk that names a different campus
 RERANK_MODEL = "BAAI/bge-reranker-v2-m3"
 
+# --- Generator: writes the reply from the retrieved chunks (guide Step 10, §8.6) ----------------
+# Tried in this order; an error, a timeout or broken JSON moves on to the next model. IDs checked on 2026-11-04
+# against the model lists of both keys. Each model has its own free quota (3.1 Flash-Lite is kept for Understand).
+# Each entry: (provider, model, extra request settings that keep thinking off or low).
+GENERATOR_MODELS = (
+    ("gemini", "gemini-3.5-flash-lite", {"thinkingConfig": {"thinkingLevel": "minimal"}}),
+    ("groq", "qwen/qwen3.8-27b", {"reasoning_effort": "none"}),                          # better Urdu; no thinking tokens
+    ("groq", "openai/gpt-oss-120b", {"reasoning_effort": "low", "include_reasoning": False}),
+)
+GENERATOR_TIMEOUT_SECONDS = 20
+GENERATOR_MAX_OUTPUT_TOKENS = 1024      # replies are a few sentences; the cap stops a runaway reply eating quota
+GENERATOR_SOURCES_MAX_CHARS = 16000     # all chunk text sent to the writer (~4k tokens; Groq free tier: 8,000 tokens a minute)
+GENERATOR_SOURCE_MIN_CHARS = 300        # a source that would get less room than this is left out
+GENERATOR_HISTORY_TURNS = 3
+GENERATOR_FALLBACK_LINKS = 3            # pages listed when no checked answer could be written
+GENERATOR_HELP_URL = "https://www.bahria.edu.pk/"
+
+# --- Chat API: what the React frontend calls (chat_api/, `python -m chat_api`) ----------------
+CAMPUS_NAMES = {                        # the campus picker in the frontend; codes as in CAMPUS_CODES
+    "KHI": "Karachi Campus", "LHR": "Lahore Campus", "ISB": "Islamabad Campus",
+    "E8": "Islamabad E-8 Campus", "H11": "Islamabad H-11 Campus",
+    "IPP": "Institute of Professional Psychology, Karachi",
+    "HSI": "Health Sciences Campus, Islamabad", "HSK": "Health Sciences Campus, Karachi",
+}
+CHAT_API_HOST = "127.0.0.1"
+CHAT_API_PORT = 8000
+# The reranker scored best in the evaluations, but on this PC (CPU, torch 4 threads) it needs ~440 s for its
+# 50 candidates (measured 2026-11-08; the rest of retrieval takes under 1 s), far too slow for a chat. Turn it on
+# with a GPU or a faster CPU.
+CHAT_API_RERANK = False
+CHAT_API_HISTORY_MESSAGES = 6           # earlier messages (questions and replies) passed on for follow-ups
+CHAT_API_MAX_QUESTION_CHARS = 1000
+CHAT_API_SOURCE_PREVIEW_CHARS = 400     # chunk text shown under a source in the frontend
+CHAT_API_ALLOWED_ORIGINS = ("http://localhost:5173", "http://127.0.0.1:5173")   # the Vite dev server
+
 # --- Evaluation: DeepEval contextual recall / precision with a Groq judge (eval/evaluate_with_deepeval.py)
 EVAL_JUDGE_MODEL = "openai/gpt-oss-120b"   # Groq model name; key: GROQ_API_KEY in .env
 EVAL_CONTEXT_STEPS_CHARS = (20000, 15000, 11000, 8000)   # when Groq says 413 (free tier: 8,000 tokens a minute per model), the chunks are cut to these total sizes in turn
@@ -183,6 +218,9 @@ EVAL_CLAUDE_TIMEOUT_SECONDS = 300
 EVAL_CLAUDE_RETRIES = 4
 EVAL_WORKERS = 1                     # questions judged at the same time (--workers); 3 suits --judge claude
 EVAL_PASS_SCORE = 0.5                # a question passes a metric at this score or above
+# Generator evaluation (eval/run_generator.py): pause after each question so the free tier is not refused.
+# Groq allows 8,000 tokens a minute per model and one question sends ~2-5k (twice after a rewrite).
+EVAL_GENERATOR_PAUSE_SECONDS = {"gemini": 5, "groq": 40}
 
 # --- Crawl: finding every page (guide §6.3, §6.4; limits set by the project owner) ----------
 START_URL = "https://www.bahria.edu.pk/home/index"     # the only starting point

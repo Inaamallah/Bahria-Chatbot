@@ -7,7 +7,7 @@ Run from backend/:
     .venv\\Scripts\\python eval\\run_retrieval.py --rerank --top 10
     .venv\\Scripts\\python eval\\run_retrieval.py --only-approved  skip questions whose status is not "approved"
 
-Reads golden_dataset/golden_dataset.json and the chunk table (never writes to it).
+Reads golden_dataset/retrieval-golden-dataset.json and the chunk table (never writes to it).
 Writes eval/results/retrieval-results-<date>_<time>.json: one entry per question with the question,
 how it was understood, the expected chunk IDs, and the ranked chunks retrieval returned.
 """
@@ -24,7 +24,7 @@ from pathlib import Path
 BACKEND = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(BACKEND))
 
-GOLDEN = BACKEND / "golden_dataset" / "golden_dataset.json"
+GOLDEN = BACKEND / "golden_dataset" / "retrieval-golden-dataset.json"
 RESULTS = BACKEND / "eval" / "results"
 
 
